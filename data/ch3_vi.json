@@ -1,0 +1,340 @@
+{
+ "chapter": 3,
+ "title_en": "Prevention & Management of COPD",
+ "title_vi": "Dự phòng và điều trị COPD",
+ "pages": "50–91",
+ "overview": [
+  "Mục tiêu điều trị COPD: giảm triệu chứng hiện tại và giảm nguy cơ tương lai (đợt cấp, tiến triển bệnh, tử vong).",
+  "Khái niệm mới nhấn mạnh: “hoạt động bệnh” (disease activity) – mục tiêu là không đợt cấp, không nặng thêm triệu chứng, không sụt chức năng phổi nhanh.",
+  "Bỏ thuốc lá là can thiệp quan trọng nhất; kết hợp tư vấn + thuốc cho hiệu quả cao nhất. Chưa có bằng chứng ủng hộ thuốc lá điện tử để cai.",
+  "Tiêm phòng đầy đủ: cúm hằng năm, phế cầu (ưu tiên PCV20 hoặc PCV21), RSV, COVID-19, Tdap, zona.",
+  "Thuốc khởi đầu theo nhóm ABE: A – một thuốc giãn phế quản; B – LABA+LAMA; E – LABA+LAMA, cân nhắc LABA+LAMA+ICS nếu bạch cầu ái toan (BCAT) ≥ 300/µL.",
+  "Theo dõi: Xem lại → Đánh giá (kỹ thuật hít, tuân thủ) → Điều chỉnh, dựa trên triệu chứng nổi trội (khó thở hay đợt cấp). Không khuyến khích LABA+ICS.",
+  "Còn đợt cấp dù đã dùng LABA+LAMA+ICS: cân nhắc dupilumab/mepolizumab (BCAT ≥ 300), azithromycin (người không hút thuốc), roflumilast (FEV1 < 50% + viêm phế quản mạn).",
+  "Phục hồi chức năng hô hấp 6–8 tuần cải thiện gắng sức, triệu chứng, chất lượng sống ở mọi mức độ bệnh.",
+  "Oxy dài hạn (LTOT) khi PaO2 ≤ 55 mmHg / SaO2 ≤ 88% (hoặc 55–60 mmHg kèm tăng áp phổi, phù, đa hồng cầu). Thông khí không xâm nhập (NIV) tại nhà cho bệnh nhân tăng CO2 rõ sau nhập viện.",
+  "Biện pháp giảm tử vong: cai thuốc lá, phục hồi chức năng sau nhập viện, LTOT, NIV, phẫu thuật giảm thể tích phổi (chọn lọc), ghép phổi, và phác đồ ba thuốc cố định (LABA+LAMA+ICS).",
+  "Chăm sóc giảm nhẹ không chỉ dành cho giai đoạn cuối: kiểm soát khó thở, lo âu, trầm cảm, mệt mỏi, dinh dưỡng; lập kế hoạch chăm sóc trước.",
+  "Khí phế thũng nặng kháng trị: cân nhắc van một chiều nội phế quản, phẫu thuật giảm thể tích phổi, cắt bóng khí, ghép phổi."
+ ],
+ "titles": {
+  "key-points": "Điểm chính",
+  "intro": "Giới thiệu",
+  "disease-activity": "Hoạt động bệnh",
+  "risk": "Giảm nguy cơ, lối sống và giáo dục bệnh nhân",
+  "risk-reduction": "Giảm yếu tố nguy cơ",
+  "smoking": "Cai thuốc lá",
+  "counseling": "Tư vấn và can thiệp",
+  "air-pollution": "Ô nhiễm không khí trong nhà và ngoài trời",
+  "occupational": "Phơi nhiễm nghề nghiệp",
+  "climate": "Biến đổi khí hậu và COPD",
+  "vaccines": "Tiêm chủng",
+  "flu": "Vắc xin cúm",
+  "pneumo": "Vắc xin phế cầu",
+  "rsv": "Vắc xin virus hợp bào hô hấp (RSV)",
+  "other-vaccines": "Các vắc xin khác",
+  "education": "Giáo dục và tự quản lý bệnh",
+  "pharma": "Điều trị duy trì bằng thuốc",
+  "algorithms": "Lưu đồ điều trị thuốc ban đầu và theo dõi",
+  "initial": "Điều trị thuốc ban đầu",
+  "followup": "Điều trị thuốc khi theo dõi",
+  "laba-ics": "Bệnh nhân đang dùng LABA+ICS",
+  "inhalers": "Quản lý thuốc hít",
+  "inhaler-ability": "Khả năng dùng dụng cụ hít đúng cách",
+  "inhaler-choice": "Lựa chọn dụng cụ hít",
+  "nonpharma": "Điều trị không dùng thuốc",
+  "nonpharma-alg": "Lưu đồ điều trị không dùng thuốc",
+  "rehab": "Phục hồi chức năng",
+  "rehab-assess": "Đánh giá và theo dõi phục hồi chức năng hô hấp",
+  "oxygen-vent": "Liệu pháp oxy và hỗ trợ thông khí",
+  "oxygen": "Liệu pháp oxy",
+  "ventilation": "Hỗ trợ thông khí",
+  "mortality": "Các can thiệp làm giảm tử vong",
+  "mort-nonpharma": "Không dùng thuốc",
+  "mort-pharma": "Dùng thuốc",
+  "palliative": "Chăm sóc hỗ trợ, giảm nhẹ, cuối đời",
+  "symptom-control": "Kiểm soát triệu chứng và chăm sóc giảm nhẹ",
+  "therapy-all": "Điều trị áp dụng cho mọi bệnh nhân COPD",
+  "pall-dyspnea": "Điều trị giảm nhẹ khó thở",
+  "nutrition": "Hỗ trợ dinh dưỡng",
+  "anxiety": "Hoảng sợ, lo âu, trầm cảm",
+  "fatigue": "Mệt mỏi",
+  "end-of-life": "Chăm sóc cuối đời",
+  "interventional": "Điều trị can thiệp và phẫu thuật",
+  "lung-surgery": "Phẫu thuật phổi cho khí phế thũng",
+  "bullectomy": "Cắt bóng khí",
+  "lvrs": "Phẫu thuật giảm thể tích phổi (LVRS)",
+  "bronchoscopic": "Can thiệp qua nội soi phế quản giảm ứ khí",
+  "ebv": "Van một chiều nội phế quản (EBV)",
+  "stents": "Stent bắc cầu đường thở",
+  "sealants": "Chất bịt kín (sealant)",
+  "vapor": "Đốt bằng hơi nước nóng",
+  "coils": "Cuộn xoắn tự kích hoạt (coil)",
+  "sequential": "LVRS/ELVR nối tiếp với ghép phổi",
+  "airway": "Điều trị ưu thế đường thở",
+  "edac": "Xẹp đường thở động quá mức",
+  "cryospray": "Phun lạnh nitơ lỏng",
+  "denervation": "Cắt dây thần kinh phổi",
+  "transplant": "Ghép phổi"
+ },
+ "sum": {
+  "key-points": [
+   "Mọi người hút thuốc cần được khuyến khích và hỗ trợ cai. Thuốc thay thế nicotine và thuốc cai làm tăng tỷ lệ cai lâu dài; chưa có bằng chứng ủng hộ thuốc lá điện tử.",
+   "Tiêm đủ vắc xin theo hướng dẫn: cúm, phế cầu, RSV, COVID-19, Tdap (nếu chưa tiêm lúc vị thành niên), zona.",
+   "Thuốc ban đầu cần cá thể hóa: theo triệu chứng, nguy cơ đợt cấp, tác dụng phụ, bệnh đồng mắc, giá thuốc, sở thích và khả năng dùng dụng cụ hít.",
+   "Tái khám định kỳ; kiểm tra kỹ thuật hít và tuân thủ thường xuyên.",
+   "Phục hồi chức năng hô hấp cải thiện gắng sức, triệu chứng và chất lượng sống ở mọi mức độ.",
+   "LTOT không dùng thường quy cho giảm bão hòa vừa phải; chỉ cải thiện sống còn khi giảm oxy máu nặng lúc nghỉ (PaO2 ≤ 55 mmHg, hoặc < 60 mmHg kèm tâm phế mạn/đa hồng cầu).",
+   "NIV dài hạn có ích ở nhóm chọn lọc: tăng CO2 ban ngày rõ + mới nhập viện.",
+   "Khí phế thũng nặng kháng trị: có thể phẫu thuật hoặc can thiệp nội soi. Chăm sóc giảm nhẹ kiểm soát triệu chứng hiệu quả."
+  ],
+  "intro": [
+   "Mục tiêu: giảm triệu chứng và nguy cơ tương lai.",
+   "Cần đánh giá mức tắc nghẽn, triệu chứng, tiền sử đợt cấp, phơi nhiễm yếu tố nguy cơ, bệnh đồng mắc (xem Chương 2) để định hướng điều trị, rồi điều chỉnh và tái đánh giá."
+  ],
+  "disease-activity": [
+   "“Hoạt động bệnh” = các quá trình sinh học gây tổn thương và có thể đảo ngược/kiểm soát bằng điều trị; nếu không xử lý sẽ dẫn đến tổn thương cơ quan vĩnh viễn.",
+   "Chỉ dấu đo được: đợt cấp, triệu chứng nặng dần, sụt FEV1 nhanh hơn mức lão hóa, khí phế thũng tiến triển trên hình ảnh. Bạch cầu ái toan máu giúp nhận diện viêm type 2.",
+   "Mục tiêu GOLD: không đợt cấp, không nặng thêm triệu chứng, không mất chức năng phổi nhanh.",
+   "Ổn định bệnh (stability) = hoạt động bệnh thấp. Kiểm soát bệnh (control) = ổn định + triệu chứng dưới ngưỡng – khó đạt ở bệnh nhân tổn thương cấu trúc nặng.",
+   "Chẩn đoán sớm và can thiệp sớm giúp hạn chế tiến triển và tổn thương cấu trúc."
+  ],
+  "risk": [
+   "Nhận diện và giảm phơi nhiễm yếu tố nguy cơ vừa là dự phòng tiên phát, vừa là một phần điều trị COPD."
+  ],
+  "risk-reduction": [
+   "Thuốc lá là yếu tố nguy cơ phổ biến nhất; cần khuyến khích cai liên tục. Đồng thời giảm phơi nhiễm bụi, khói, khí nghề nghiệp và ô nhiễm trong nhà/ngoài trời."
+  ],
+  "smoking": [
+   "Khoảng 40% người COPD vẫn còn hút thuốc; hút tiếp làm xấu tiên lượng.",
+   "Cai thuốc thay đổi diễn tiến tự nhiên mạnh nhất, cải thiện triệu chứng và giảm đợt cấp.",
+   "Người COPD khó cai hơn (lệ thuộc nicotine cao, trầm cảm…). Nếu đầu tư đúng, tỷ lệ cai lâu dài 14–27%.",
+   "Tư vấn + thuốc là hiệu quả nhất. Dấu hiệu lệ thuộc nicotine cao: hút trong 30 phút sau thức dậy, hút ban đêm, ≥ 20 điếu/ngày, Fagerström 7–10 điểm, HSI 5–6 điểm.",
+   "Luật cấm hút thuốc nơi công cộng làm tăng tỷ lệ cai và giảm hút thụ động."
+  ],
+  "counseling": [
+   "Chương trình can thiệp 5 bước (5A: Hỏi – Khuyên – Đánh giá – Hỗ trợ – Hẹn theo dõi, Hình 3.4).",
+   "Tái hút là bình thường do lệ thuộc là bệnh mạn tính – không phải thất bại của bệnh nhân hay thầy thuốc.",
+   "Chỉ cần tư vấn ngắn 3 phút cũng tăng tỷ lệ cai. Tỷ lệ cai liên tục 1 năm: chăm sóc thường quy 1,4%; tư vấn tối thiểu 2,6%; tư vấn chuyên sâu 6%; tư vấn chuyên sâu + thuốc 12,3%."
+  ],
+  "air-pollution": [
+   "Giảm khói từ chất đốt sinh khối (củi, than…) là mục tiêu then chốt. Thông gió tốt, bếp không gây ô nhiễm là khả thi và nên khuyến cáo."
+  ],
+  "occupational": [
+   "Chưa có nghiên cứu chứng minh, nhưng hợp lý khi khuyên tránh tiếp xúc bụi, khói, khí kích thích."
+  ],
+  "climate": [
+   "Người COPD tăng nguy cơ tử vong khi nóng và lạnh (lạnh nguy hiểm hơn); nóng tăng nhập viện, lạnh tăng đợt cấp.",
+   "Nhiệt độ trong nhà quan trọng: nóng trong nhà tăng triệu chứng và dùng SABA; lạnh tăng ho, đờm, giảm FEV1.",
+   "Khuyến cáo (theo WHO): phòng ngủ > 18°C khi trời lạnh; khi nắng nóng uống đủ nước, tránh nóng, giữ phòng sinh hoạt < 32°C và phòng ngủ < 24°C.",
+   "Chọn, dùng đúng và thải bỏ dụng cụ hít đúng cách giúp giảm dấu chân carbon."
+  ],
+  "vaccines": [
+   "Tiêm đủ các vắc xin theo hướng dẫn địa phương (Hình 3.6)."
+  ],
+  "flu": [
+   "Tiêm cúm hằng năm cho mọi người ≥ 6 tháng, ưu tiên người COPD.",
+   "Giảm bệnh nặng (nhiễm trùng hô hấp dưới phải nhập viện), đột quỵ, tử vong và tổng số đợt cấp.",
+   "Người cao tuổi: vắc xin liều cao (HD-IIV3) hoặc có tá chất (aIIV3) là lựa chọn phù hợp. Tác dụng phụ thường nhẹ, thoáng qua."
+  ],
+  "pneumo": [
+   "Chỉ định: mọi người ≥ 50 tuổi, và 19–49 tuổi có bệnh nền như bệnh phổi mạn (gồm COPD).",
+   "Phác đồ: PCV13 hoặc PCV15 rồi PPSV23, hoặc 1 liều PCV20, hoặc 1 liều PCV21. GOLD khuyến cáo dùng PCV20 hoặc PCV21 cho người COPD.",
+   "Giảm viêm phổi cộng đồng và giảm đợt cấp. PCV13 có hiệu quả kéo dài hơn PPSV23 (theo dõi 5 năm: viêm phổi 3,3% so với 47%).",
+   "Có thể tiêm cùng lúc với vắc xin cúm."
+  ],
+  "rsv": [
+   "RSV gây biến cố tim cấp ở gần 1/4 người ≥ 60 tuổi nhập viện vì RSV.",
+   "Khuyến cáo: mọi người ≥ 75 tuổi; người 50–74 tuổi có yếu tố nguy cơ (bệnh tim/phổi mạn, suy giảm miễn dịch, sống ở viện dưỡng lão).",
+   "Một liều có hiệu quả qua 3 mùa RSV; an toàn, có thể tiêm cùng vắc xin khác."
+  ],
+  "other-vaccines": [
+   "Tdap (ho gà, uốn ván, bạch hầu) cho người chưa tiêm lúc vị thành niên; tiêm zona thường quy; COVID-19 theo khuyến cáo quốc gia."
+  ],
+  "education": [
+   "Chỉ cung cấp thông tin (giáo dục một chiều) là chưa đủ để thay đổi hành vi.",
+   "Nội dung giáo dục: cai thuốc, kiến thức COPD, thuốc và dụng cụ hít, chiến lược giảm khó thở, khi nào cần đi khám, xử trí đợt cấp, chỉ thị trước và vấn đề cuối đời.",
+   "Tự quản lý: huấn luyện để bệnh nhân có kiến thức, tự tin và kỹ năng xử lý bệnh hằng ngày; nên dùng phong cách giao tiếp tạo động lực.",
+   "Chăm sóc tích hợp đa chuyên khoa hợp lý về nguyên tắc nhưng bằng chứng còn chưa thống nhất."
+  ],
+  "pharma": [
+   "Khởi đầu theo mức triệu chứng và nguy cơ đợt cấp (nhóm GOLD A/B/E, Hình 3.8); theo dõi dựa trên khó thở hoặc đợt cấp (Hình 3.9).",
+   "Thêm ICS giảm đợt cấp ở bệnh nhân có ≥ 1 đợt cấp vừa/nặng năm trước.",
+   "Tái khám đánh giá triệu chứng (CAAT™ hoặc mMRC), đợt cấp, tác dụng phụ, bệnh đồng mắc, kỹ thuật hít, tuân thủ, hút thuốc. Đo hô hấp ký ít nhất mỗi năm, không cần ngưng thuốc giãn phế quản.",
+   "Không còn dùng khái niệm “chồng lấp hen–COPD”; nếu nghi ngờ có hen kèm theo, điều trị theo hướng dẫn hen."
+  ],
+  "algorithms": [
+   "Lưu đồ là gợi ý lâm sàng; chưa có RCT chất lượng cao cho chiến lược khởi đầu ở bệnh nhân mới chẩn đoán. Xem tab “Lưu đồ” để xem bản dựng lại."
+  ],
+  "initial": [
+   "Nhóm A: một thuốc giãn phế quản (tác dụng ngắn hoặc dài; ưu tiên tác dụng dài nếu có điều kiện). Duy trì nếu có lợi.",
+   "Nhóm B: LABA+LAMA. Nếu không phù hợp, chọn LABA hoặc LAMA đơn (không ưu tiên nhóm nào). Tìm và điều trị bệnh đồng mắc.",
+   "Nhóm E: LABA+LAMA. Cân nhắc LABA+LAMA+ICS nếu BCAT ≥ 300/µL. Không khuyến khích LABA+ICS; nếu cần ICS thì dùng ba thuốc.",
+   "COPD kèm hen: điều trị như hen, bắt buộc có ICS.",
+   "Mọi bệnh nhân cần có thuốc giãn phế quản tác dụng ngắn để cắt cơn."
+  ],
+  "followup": [
+   "Nguyên tắc: Xem lại (khó thở, đợt cấp, BCAT) → Đánh giá (kỹ thuật hít, tuân thủ, điều trị không dùng thuốc) → Điều chỉnh (tăng/giảm bậc, đổi dụng cụ/hoạt chất).",
+   "Áp dụng cho mọi bệnh nhân đang điều trị duy trì, không phụ thuộc nhóm ban đầu. Nếu cả khó thở và đợt cấp → theo nhánh đợt cấp.",
+   "Khó thở: đơn trị → LABA+LAMA; vẫn khó thở → đổi dụng cụ/hoạt chất, tăng phục hồi chức năng, cân nhắc ensifentrine; tìm nguyên nhân khó thở khác.",
+   "Đợt cấp: đơn trị → LABA+LAMA; còn đợt cấp + BCAT ≥ 100 → LABA+LAMA+ICS; BCAT < 100 → azithromycin (không hút thuốc) hoặc roflumilast (FEV1 < 50%, viêm phế quản mạn, từng nhập viện).",
+   "Đang dùng ba thuốc mà vẫn đợt cấp: BCAT ≥ 300 → dupilumab (nếu viêm phế quản mạn) hoặc mepolizumab; hoặc azithromycin / roflumilast.",
+   "Không rút ICS trừ khi chỉ định ban đầu không phù hợp, không đáp ứng, tác dụng phụ đáng kể hoặc viêm phổi nặng/tái phát. BCAT ≥ 300 → rút ICS dễ gây đợt cấp."
+  ],
+  "laba-ics": [
+   "Đang ổn định với LABA+ICS (không có hen): có thể tiếp tục.",
+   "Còn đợt cấp: BCAT ≥ 100 → nâng lên LABA+LAMA+ICS; BCAT < 100 → chuyển LABA+LAMA.",
+   "Triệu chứng nặng: chuyển LABA+LAMA hoặc LABA+LAMA+ICS tùy đáp ứng trước đó với ICS."
+  ],
+  "inhalers": [
+   "Có > 30 loại thuốc hít và > 20 loại dụng cụ: khí dung, bình xịt định liều (pMDI) ± buồng đệm, bình hít kích hoạt bằng hơi thở (BAI), bình hít hạt mịn (SMI), bột khô (DPI).",
+   "pMDI và SMI cần hít chậm, sâu; DPI cần hít mạnh. Nếu nghi ngờ bệnh nhân không hít đủ mạnh qua DPI → đo lưu lượng hít vào hoặc chuyển pMDI ± buồng đệm / SMI.",
+   "Không có dụng cụ nào vượt trội; khí dung không tốt hơn bình hít cầm tay nếu bệnh nhân dùng đúng. Ba thuốc trong một bình có thể cải thiện tình trạng sức khỏe."
+  ],
+  "inhaler-ability": [
+   "Hơn 2/3 bệnh nhân mắc ít nhất một lỗi khi dùng dụng cụ hít. Không có dụng cụ nào miễn được việc hướng dẫn, làm mẫu và kiểm tra định kỳ.",
+   "Lỗi thường gặp: lưu lượng hít, thời gian hít, phối hợp tay–hít, chuẩn bị liều, thở ra trước khi hít, nín thở sau hít.",
+   "Nghi ngờ dùng pMDI không đúng → kê thêm buồng đệm (150–250 mL là đủ hiệu quả); buồng đệm còn giảm nấm miệng khi dùng corticoid.",
+   "Phương pháp “teach-back” (bệnh nhân làm lại cho xem) đặc biệt hiệu quả."
+  ],
+  "inhaler-choice": [
+   "Bệnh nhân đang dùng đúng một dụng cụ → thuốc mới nên kê cùng loại dụng cụ.",
+   "Lựa chọn dựa trên: thuốc sẵn có, đặc điểm dụng cụ, khả năng và sở thích bệnh nhân, hiểu biết của nhân viên y tế; quyết định chung với bệnh nhân.",
+   "Không đổi dụng cụ khi không có lý do lâm sàng; đổi hàng loạt vì chi phí mà không hướng dẫn lại làm tăng đợt cấp.",
+   "Kiểm tra kỹ thuật hít ở mỗi lần khám; khuyến khích bệnh nhân mang bình hít theo."
+  ],
+  "nonpharma": [
+   "Bổ trợ cho điều trị thuốc. Sau chẩn đoán: môi trường không khói thuốc, tăng hoạt động thể lực, tiêm phòng, giới thiệu phục hồi chức năng hô hấp."
+  ],
+  "nonpharma-alg": [
+   "Biện pháp ban đầu theo nhóm A/B/E khi chẩn đoán (Hình 3.15); khi theo dõi dựa trên đặc điểm điều trị được: triệu chứng và đợt cấp (Hình 3.16)."
+  ],
+  "rehab": [
+   "Phục hồi chức năng hô hấp: can thiệp toàn diện gồm tập luyện, giáo dục, tự quản lý nhằm thay đổi hành vi.",
+   "Nhóm B và E nên tham gia chương trình có cấu trúc. Lưu ý nhóm ít được giới thiệu: người cao tuổi, nữ, khó khăn kinh tế, có đái tháo đường, hen, đau mạn.",
+   "Hiệu quả tối ưu: 6–8 tuần (kéo dài 12 tuần không thêm lợi ích); tập có giám sát ≥ 2 lần/tuần: sức bền, ngắt quãng, sức mạnh, chi trên + chi dưới, đi bộ; có thể thêm tập cơ hô hấp, kích thích điện cơ."
+  ],
+  "rehab-assess": [
+   "Đánh giá: bệnh sử, khám, hô hấp ký sau giãn phế quản, khả năng gắng sức (6MWD, test đi bộ con thoi), tình trạng sức khỏe (CAAT™, CRQ, SGRQ), sức cơ, mục tiêu cá nhân.",
+   "Sàng lọc lo âu/trầm cảm bằng HADS hoặc PRIME-MD."
+  ],
+  "oxygen-vent": [
+   "Chỉ định LTOT, đánh giá lại, đi máy bay, NIV và CPAP – xem chi tiết các mục con và tab “Lưu đồ”."
+  ],
+  "oxygen": [
+   "Chỉ định LTOT (> 15 giờ/ngày): PaO2 ≤ 55 mmHg (7,3 kPa) hoặc SaO2 ≤ 88%, xác nhận 2 lần trong 3 tuần; HOẶC PaO2 55–60 mmHg / SaO2 88% kèm tăng áp phổi, phù ngoại biên (suy tim), đa hồng cầu (Hct > 55%).",
+   "Thở oxy 24 giờ/ngày không tốt hơn 15 giờ/ngày.",
+   "Giảm bão hòa vừa lúc nghỉ hoặc khi gắng sức: LTOT không kéo dài sống còn.",
+   "Đi máy bay: giữ PaO2 trên máy bay ≥ 50 mmHg; thường đạt với oxy 3 L/phút qua gọng mũi. SpO2 nghỉ > 95% và SpO2 khi đi bộ 6 phút > 84% có thể bay không cần đánh giá thêm.",
+   "Đánh giá lại sau 60–90 ngày bằng khí máu hoặc SpO2."
+  ],
+  "ventilation": [
+   "NIV dài hạn có thể có ích cho bệnh nhân tăng CO2 ban ngày rõ và mới nhập viện.",
+   "PaCO2 > 53 mmHg kéo dài 2–4 tuần sau xuất viện: NIV + oxy tại nhà kéo dài thời gian đến tái nhập viện/tử vong trong 12 tháng.",
+   "COPD kèm ngưng thở khi ngủ tắc nghẽn: CPAP cải thiện sống còn và giảm nhập viện.",
+   "Oxy lưu lượng cao qua mũi (HFNT) dài hạn có thể giảm đợt cấp ở suy hô hấp tăng CO2 mạn; hiệu quả trên tử vong chưa rõ."
+  ],
+  "mortality": [
+   "Nguy cơ tử vong cao nhất: đợt cấp nặng và thường xuyên, FEV1 thấp (đặc biệt < 50%).",
+   "Tóm tắt các liệu pháp có bằng chứng giảm tử vong ở Hình 3.19 (xem tab “Lưu đồ”)."
+  ],
+  "mort-nonpharma": [
+   "Cai thuốc lá: giảm tử vong (Lung Health Study, theo dõi 14,5 năm).",
+   "Phục hồi chức năng bắt đầu trong lúc nằm viện hoặc ≤ 4 tuần sau xuất viện giảm tử vong.",
+   "LTOT ở giảm oxy máu nặng lúc nghỉ; NIV ở tăng CO2 rõ (áp lực IPAP cao).",
+   "LVRS ở khí phế thũng thùy trên + khả năng gắng sức thấp sau phục hồi chức năng; ghép phổi ở nhóm chọn lọc."
+  ],
+  "mort-pharma": [
+   "LABA+ICS (TORCH, SUMMIT) và LAMA (UPLIFT) không giảm tử vong có ý nghĩa.",
+   "Ba thuốc cố định LABA+LAMA+ICS (IMPACT, ETHOS) giảm tử vong do mọi nguyên nhân so với hai thuốc giãn phế quản, ở bệnh nhân có triệu chứng (CAAT™ ≥ 10) và tiền sử đợt cấp thường xuyên (≥ 2 vừa) và/hoặc nặng (≥ 1 nhập viện)."
+  ],
+  "palliative": [
+   "Chăm sóc giảm nhẹ nhằm phòng và giảm khổ, nâng chất lượng sống cho bệnh nhân và gia đình ở mọi giai đoạn bệnh."
+  ],
+  "symptom-control": [
+   "Người COPD ít được chăm sóc giảm nhẹ hơn bệnh nhân ung thư phổi.",
+   "Hospice: mô hình chăm sóc cuối đời cho người dự kiến sống < 6 tháng."
+  ],
+  "therapy-all": [
+   "Nhiều triệu chứng (khó thở, mệt, hoảng sợ, lo âu, trầm cảm) cải thiện được bằng liệu pháp giảm nhẹ – không chỉ dành cho giai đoạn cuối."
+  ],
+  "pall-dyspnea": [
+   "Nền tảng: thuốc giãn phế quản hít, giáo dục tự quản lý (kỹ thuật thở), phục hồi chức năng.",
+   "Có thể giảm khó thở: opioid, kích thích điện cơ, rung thành ngực, quạt thổi vào mặt. Morphine tác dụng nhanh kéo dài thời gian gắng sức ở một số bệnh nhân; kết quả còn chưa thống nhất.",
+   "Châm cứu và bấm huyệt có thể cải thiện khó thở và chất lượng sống ở COPD nặng.",
+   "Không có bằng chứng lợi ích của benzodiazepine."
+  ],
+  "nutrition": [
+   "BMI thấp và khối nạc thấp liên quan kết cục xấu. Bổ sung dinh dưỡng ở người suy dinh dưỡng giúp tăng cân, tăng sức cơ hô hấp và chất lượng sống."
+  ],
+  "anxiety": [
+   "Phục hồi chức năng giảm lo âu. Hiệu quả thuốc chống trầm cảm chưa rõ. Liệu pháp nhận thức hành vi và thân–tâm (chánh niệm, yoga, thư giãn) giảm lo âu, trầm cảm và cải thiện thể chất."
+  ],
+  "fatigue": [
+   "Cải thiện mệt mỏi bằng giáo dục tự quản lý, phục hồi chức năng, hỗ trợ dinh dưỡng, liệu pháp thân–tâm."
+  ],
+  "end-of-life": [
+   "Tử vong sau nhập viện vì đợt cấp đang giảm nhưng vẫn cao (23–80% tùy nghiên cứu).",
+   "Thảo luận sớm về hồi sức, chỉ thị trước, nơi mong muốn qua đời; nhập viện có thể là thời điểm khởi động lập kế hoạch chăm sóc trước.",
+   "Dự đoán sống còn 6 tháng ở từng cá nhân không đáng tin cậy. Hospice phù hợp với bệnh nhân khó thở tàn phế lúc nghỉ, nhập viện ngày càng nhiều."
+  ],
+  "interventional": [
+   "Mục tiêu: giảm khó thở, giảm ho/đờm, cải thiện chất lượng sống. Cần phân loại kiểu hình (lâm sàng, sinh lý, CT) và phối hợp đa chuyên khoa.",
+   "Điều trị khí phế thũng: cắt bóng khí, LVRS, giảm thể tích phổi qua nội soi, ghép phổi. Điều trị ưu thế đường thở đang thử nghiệm pha III."
+  ],
+  "lung-surgery": [
+   "Lựa chọn tùy mức độ triệu chứng dù đã điều trị tối ưu, bất thường cấu trúc trên CT, bệnh đồng mắc và cân bằng lợi ích–nguy cơ."
+  ],
+  "bullectomy": [
+   "Cắt bóng khí khổng lồ (> 1/3 nửa lồng ngực, chèn ép nhu mô lành): giảm khó thở, cải thiện chức năng phổi, tim và gắng sức."
+  ],
+  "lvrs": [
+   "Cắt phần phổi khí phế thũng nặng nhất để giảm ứ khí → cải thiện FEV1, quãng đường đi bộ, chất lượng sống.",
+   "NETT: tăng sống còn ở khí phế thũng thùy trên + khả năng gắng sức thấp sau phục hồi chức năng.",
+   "Tử vong cao hơn điều trị nội khoa nếu FEV1 ≤ 20% và (khí phế thũng đồng nhất hoặc DLco ≤ 20%).",
+   "Cân nhắc giảm thể tích phổi qua phẫu thuật hoặc nội soi (van, coil, đốt nhiệt) ở bệnh nhân chọn lọc có ứ khí nặng kháng trị."
+  ],
+  "bronchoscopic": [
+   "Các kỹ thuật: van một chiều (EBV), coil, stent bắc cầu, sealant, đốt hơi nước.",
+   "Lựa chọn dựa trên kiểu và mức độ khí phế thũng trên HRCT, thông khí bàng hệ (độ toàn vẹn rãnh liên thùy), mức sẵn có và kinh nghiệm của cơ sở. EBV cần rãnh liên thùy nguyên vẹn."
+  ],
+  "ebv": [
+   "Kỹ thuật được nghiên cứu nhiều nhất: tăng FEV1, 6MWD, tình trạng sức khỏe ở bệnh nhân không có thông khí bàng hệ.",
+   "Biến chứng chính: tràn khí màng phổi (~26,6%, phần lớn trong 72 giờ đầu) – cần cơ sở có kinh nghiệm xử trí.",
+   "Lợi ích tương đương LVRS nhưng ít biến chứng hơn; xẹp thùy sau đặt van liên quan cải thiện sống còn."
+  ],
+  "stents": [
+   "Chỉ cải thiện ngắn hạn, không bền vững."
+  ],
+  "sealants": [
+   "Nghiên cứu dừng sớm do tỷ lệ biến chứng và tử vong đáng kể."
+  ],
+  "vapor": [
+   "Cải thiện chức năng phổi và tình trạng sức khỏe ở 6 và 12 tháng; có thể làm ở mức phân thùy. Ít nơi có sẵn."
+  ],
+  "coils": [
+   "Tăng 6MWD, cải thiện nhẹ FEV1 và SGRQ; hợp với RV > 200% dự đoán, khí phế thũng > 20%. Biến chứng: viêm phổi, tràn khí, ho ra máu. Ít nơi có sẵn."
+  ],
+  "sequential": [
+   "LVRS/ELVR có thể trì hoãn hoặc làm cầu nối tới ghép phổi; sau ghép một phổi có thể giảm thể tích phổi tự thân. Ghép sau LVRS có thể tăng chảy máu và suy thận."
+  ],
+  "airway": [
+   "Gồm xẹp đường thở động quá mức, viêm phế quản mạn, đợt cấp thường xuyên không đáp ứng điều trị tối ưu."
+  ],
+  "edac": [
+   "Xẹp đường thở lớn khi thở ra (~5% người hút thuốc trên CT), gây khó thở, ho, khò khè, khó khạc đờm. Stent hoặc tạo hình khí quản có thể có ích ở bệnh nhân chọn lọc."
+  ],
+  "cryospray": [
+   "Phun lạnh nitơ phá lớp biểu mô 0,1–0,5 mm, tái tạo không sẹo; cùng với rheoplasty (năng lượng điện) đang thử nghiệm pha III cho viêm phế quản mạn."
+  ],
+  "denervation": [
+   "Cắt dẫn truyền phó giao cảm bằng sóng cao tần: không giảm đợt cấp so với giả can thiệp nhưng giảm khó thở; phân nhóm RV ≥ 175% và khí phế thũng ≤ 20% có lợi hơn."
+  ],
+  "transplant": [
+   "Giới thiệu ghép: bệnh tiến triển dù điều trị tối đa, không phù hợp LVRS, BODE 5–6, PaCO2 > 50 mmHg và/hoặc PaO2 < 60 mmHg, FEV1 < 25%.",
+   "Đưa vào danh sách chờ: BODE ≥ 7; FEV1 < 15–20%; ≥ 3 đợt cấp nặng năm trước; 1 đợt cấp nặng có suy hô hấp tăng CO2; tăng áp phổi vừa–nặng.",
+   "Chủ yếu cải thiện chất lượng sống; trung vị sống còn 5,9 năm. Ghép hai phổi sống lâu hơn, nhất là < 60 tuổi.",
+   "Biến chứng: thải ghép cấp, viêm tiểu phế quản tắc nghẽn, nhiễm trùng cơ hội, bệnh tăng sinh lympho."
+  ]
+ }
+}

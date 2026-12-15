@@ -1,0 +1,44 @@
+/* Hallmark · shape: app screen · genre: playful · theme: Dose (deal 3/3, seed friendly-soft-mobile-reader-c7c1·773fda67·2026-12-15·r0), accent swapped to the user's terracotta and faces to Be Vietnam Pro for Vietnamese · redesign: full
+ * nav: kept (top bar, four bottom tabs now a floating tray, contents drawer, bottom sheet) · signature: the bilingual reading page, GOLD's English under each head with the Vietnamese summary in a soft card and every term tappable · states: loading, error, empty search, full
+ * axes: light/grotesk-sans/warm · posture: committed · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, rounded cards fit many readers; kept the GOLD figures as the cards' content and the peach summary card as the one thing this reader is known by */
+/* Hallmark · dismissed 19 · every remaining en dash is a numeric range in clinical notation (mMRC 0–1, 55–60 mmHg, trang 61–64); no dash is used as clause punctuation */
+/* Hallmark · dismissed F4 · the peach fill on the current bottom tab is a selection state, not a button; .btn.o is the white outlined secondary, so .btn is the one filled primary */
+/* Hallmark · dismissed F7 · Dose sets 999 on tags; the round fills are number badges, page-number tags, level tags and the sheet handle, not boxes */
+:root{
+  color-scheme:light;
+  --space-3xs:2px;--space-2xs:4px;--space-xs:8px;--space-sm:12px;--space-md:16px;--space-lg:24px;--space-xl:40px;--space-2xl:64px;
+  --text-xs:.75rem;--text-sm:.875rem;--text-md:1rem;--text-lg:1.2rem;--text-xl:1.44rem;--text-2xl:1.728rem;--text-3xl:2.074rem;
+  --ease-out:cubic-bezier(.16,1,.3,1);--dur-micro:120ms;--dur-short:220ms;
+  --z-sticky:200;--z-modal:400;
+  --measure:720px;
+
+  /* warm cream paper, white surfaces, terracotta does every signal */
+  --color-paper:light-dark(oklch(97% .016 80),oklch(19% .012 50));
+  --color-paper-2:light-dark(oklch(94.5% .022 72),oklch(23% .014 50));
+  --color-surface:light-dark(oklch(99.6% .004 85),oklch(25% .014 50));
+  --color-ink:light-dark(oklch(25% .025 45),oklch(95% .01 80));
+  --color-ink-2:light-dark(oklch(34% .02 45),oklch(87% .012 80));
+  --color-muted:light-dark(oklch(50% .025 50),oklch(73% .016 70));
+  --color-rule:light-dark(oklch(90% .02 65),oklch(33% .014 50));
+  --color-accent:light-dark(oklch(54% .14 40),oklch(72% .13 45));
+  --color-accent-deep:light-dark(oklch(46% .13 40),oklch(80% .11 48));
+  --color-accent-soft:light-dark(oklch(93% .04 52),oklch(33% .06 45));
+  --color-accent-ink:light-dark(oklch(99% .006 80),oklch(19% .02 45));
+  --color-focus:light-dark(oklch(50% .15 40),oklch(76% .14 45));
+  --color-select:light-dark(oklch(91% .055 55),oklch(35% .07 45));
+  --color-flash:light-dark(oklch(86% .08 52),oklch(41% .09 45));
+  --color-glint:light-dark(oklch(100% 0 0 / .55),oklch(100% 0 0 / .08));
+  --color-scrim:oklch(25% .025 45 / .4);
+  --color-shadow:oklch(40% .06 45);
+
+  --font-display:"Be Vietnam Pro",ui-sans-serif,system-ui,sans-serif;
+  --font-body:"Be Vietnam Pro",ui-sans-serif,system-ui,sans-serif;
+
+  --radius-card:16px;--radius-input:12px;--radius-pill:999px;--rule-hair:1px;
+  --shadow-card:0 1px 2px color-mix(in oklab,var(--color-shadow) 10%,transparent),0 12px 28px -16px color-mix(in oklab,var(--color-shadow) 30%,transparent);
+  --shadow-lift:0 1px 2px color-mix(in oklab,var(--color-shadow) 12%,transparent),0 18px 40px -18px color-mix(in oklab,var(--color-shadow) 38%,transparent);
+  --tracking-display:-.02em;
+  --fs:17px;
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}

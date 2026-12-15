@@ -1,0 +1,703 @@
+[
+ [
+  "COPD",
+  "Bệnh phổi tắc nghẽn mạn tính",
+  "Chronic Obstructive Pulmonary Disease"
+ ],
+ [
+  "exacerbation",
+  "Đợt cấp",
+  "Đợt nặng lên cấp tính của triệu chứng hô hấp; dạng số nhiều: exacerbations",
+  [
+   "exacerbations"
+  ]
+ ],
+ [
+  "dyspnea",
+  "Khó thở",
+  "",
+  [
+   "breathlessness"
+  ]
+ ],
+ [
+  "emphysema",
+  "Khí phế thũng",
+  "Phá hủy vách phế nang, phổi ứ khí",
+  [
+   "emphysematous"
+  ]
+ ],
+ [
+  "chronic bronchitis",
+  "Viêm phế quản mạn",
+  "Ho khạc đờm kéo dài"
+ ],
+ [
+  "hyperinflation",
+  "Ứ khí phổi / căng phồng phổi quá mức",
+  "",
+  [
+   "hyperinflated"
+  ]
+ ],
+ [
+  "airflow obstruction",
+  "Tắc nghẽn luồng khí",
+  ""
+ ],
+ [
+  "spirometry",
+  "Hô hấp ký / đo chức năng hô hấp",
+  ""
+ ],
+ [
+  "FEV1",
+  "Thể tích thở ra gắng sức trong giây đầu",
+  "Forced Expiratory Volume in 1 second"
+ ],
+ [
+  "FVC",
+  "Dung tích sống gắng sức",
+  "Forced Vital Capacity"
+ ],
+ [
+  "DLco",
+  "Khả năng khuếch tán CO của phổi",
+  "Phản ánh trao đổi khí qua màng phế nang–mao mạch"
+ ],
+ [
+  "residual volume",
+  "Thể tích khí cặn",
+  "RV"
+ ],
+ [
+  "bronchodilator",
+  "Thuốc giãn phế quản",
+  "",
+  [
+   "bronchodilators"
+  ]
+ ],
+ [
+  "LABA",
+  "Thuốc cường beta-2 tác dụng dài",
+  "Long-Acting Beta2-Agonist. Ví dụ: salmeterol, formoterol, indacaterol, vilanterol, olodaterol"
+ ],
+ [
+  "LAMA",
+  "Thuốc kháng muscarinic tác dụng dài",
+  "Long-Acting Muscarinic Antagonist. Ví dụ: tiotropium, umeclidinium, glycopyrronium, aclidinium"
+ ],
+ [
+  "SABA",
+  "Thuốc cường beta-2 tác dụng ngắn",
+  "Short-Acting Beta2-Agonist, ví dụ salbutamol – thuốc cắt cơn"
+ ],
+ [
+  "LABD",
+  "Thuốc giãn phế quản tác dụng dài",
+  "Long-Acting BronchoDilator (LABA và/hoặc LAMA)"
+ ],
+ [
+  "ICS",
+  "Corticosteroid dạng hít",
+  "Inhaled CorticoSteroid. Ví dụ: budesonide, fluticasone, beclometasone"
+ ],
+ [
+  "triple therapy",
+  "Phác đồ ba thuốc",
+  "LABA + LAMA + ICS"
+ ],
+ [
+  "eosinophil",
+  "Bạch cầu ái toan (BCAT)",
+  "Số lượng trong máu dùng để quyết định dùng ICS: ≥ 300/µL ủng hộ mạnh, < 100/µL ít lợi ích",
+  [
+   "eosinophils",
+   "eosinophilia"
+  ]
+ ],
+ [
+  "ensifentrine",
+  "Ensifentrine",
+  "Thuốc ức chế kép PDE3/PDE4 dạng khí dung, vừa giãn phế quản vừa kháng viêm"
+ ],
+ [
+  "azithromycin",
+  "Azithromycin",
+  "Kháng sinh macrolide dùng dài ngày để giảm đợt cấp; lưu ý kháng thuốc"
+ ],
+ [
+  "roflumilast",
+  "Roflumilast",
+  "Thuốc ức chế PDE4 đường uống; cho FEV1 < 50% + viêm phế quản mạn + tiền sử đợt cấp nặng"
+ ],
+ [
+  "dupilumab",
+  "Dupilumab",
+  "Kháng thể đơn dòng kháng thụ thể IL-4Rα (sinh học); COPD có BCAT ≥ 300 và viêm phế quản mạn"
+ ],
+ [
+  "mepolizumab",
+  "Mepolizumab",
+  "Kháng thể đơn dòng kháng IL-5 (sinh học); COPD có BCAT ≥ 300"
+ ],
+ [
+  "pneumonia",
+  "Viêm phổi",
+  ""
+ ],
+ [
+  "comorbidities",
+  "Bệnh đồng mắc",
+  "",
+  [
+   "comorbidity",
+   "multimorbidity"
+  ]
+ ],
+ [
+  "treatable traits",
+  "Đặc điểm điều trị được",
+  "Đặc điểm lâm sàng/sinh học có thể nhắm đích điều trị (khó thở, đợt cấp, BCAT…)"
+ ],
+ [
+  "disease activity",
+  "Hoạt động bệnh",
+  ""
+ ],
+ [
+  "mMRC",
+  "Thang khó thở mMRC (0–4)",
+  "modified Medical Research Council; ≥ 2 là nhiều triệu chứng"
+ ],
+ [
+  "CAAT",
+  "Bộ câu hỏi đánh giá COPD (CAT)",
+  "COPD Assessment Test; ≥ 10 điểm là nhiều triệu chứng"
+ ],
+ [
+  "GOLD",
+  "Sáng kiến toàn cầu về bệnh phổi tắc nghẽn mạn tính",
+  "Global Initiative for Chronic Obstructive Lung Disease"
+ ],
+ [
+  "RCT",
+  "Thử nghiệm lâm sàng ngẫu nhiên có đối chứng",
+  "Randomized Controlled Trial",
+  [
+   "RCTs"
+  ]
+ ],
+ [
+  "meta-analysis",
+  "Phân tích gộp",
+  ""
+ ],
+ [
+  "inhaler",
+  "Bình hít / dụng cụ hít",
+  "",
+  [
+   "inhalers"
+  ]
+ ],
+ [
+  "pMDI",
+  "Bình xịt định liều có áp lực",
+  "pressurized Metered-Dose Inhaler; cần hít chậm, sâu, phối hợp tay–hít",
+  [
+   "pMDIs"
+  ]
+ ],
+ [
+  "DPI",
+  "Bình hít bột khô",
+  "Dry Powder Inhaler; cần hít mạnh, nhanh",
+  [
+   "DPIs"
+  ]
+ ],
+ [
+  "SMI",
+  "Bình hít hạt mịn",
+  "Soft Mist Inhaler (ví dụ Respimat)",
+  [
+   "SMIs"
+  ]
+ ],
+ [
+  "BAI",
+  "Bình hít kích hoạt bằng hơi thở",
+  "Breath-Actuated Inhaler",
+  [
+   "BAIs"
+  ]
+ ],
+ [
+  "VHC",
+  "Buồng đệm có van",
+  "Valved Holding Chamber"
+ ],
+ [
+  "spacer",
+  "Buồng đệm",
+  "",
+  [
+   "spacers"
+  ]
+ ],
+ [
+  "nebulizer",
+  "Máy khí dung",
+  "",
+  [
+   "nebulizers",
+   "nebulized"
+  ]
+ ],
+ [
+  "adherence",
+  "Tuân thủ điều trị",
+  ""
+ ],
+ [
+  "inhaler technique",
+  "Kỹ thuật hít",
+  ""
+ ],
+ [
+  "teach-back",
+  "Phương pháp “dạy lại”",
+  "Bệnh nhân tự làm lại cho nhân viên y tế xem"
+ ],
+ [
+  "oropharyngeal candidiasis",
+  "Nấm miệng – hầu",
+  "Tác dụng phụ của corticoid hít"
+ ],
+ [
+  "pulmonary rehabilitation",
+  "Phục hồi chức năng hô hấp",
+  ""
+ ],
+ [
+  "self-management",
+  "Tự quản lý bệnh",
+  ""
+ ],
+ [
+  "action plan",
+  "Kế hoạch hành động (bằng văn bản)",
+  ""
+ ],
+ [
+  "6MWD",
+  "Quãng đường đi bộ 6 phút",
+  "6-Minute Walk Distance"
+ ],
+ [
+  "SGRQ",
+  "Bộ câu hỏi hô hấp St George",
+  "Đo chất lượng sống"
+ ],
+ [
+  "CRQ",
+  "Bộ câu hỏi bệnh hô hấp mạn tính",
+  "Chronic Respiratory Questionnaire"
+ ],
+ [
+  "HADS",
+  "Thang lo âu – trầm cảm bệnh viện",
+  "Hospital Anxiety and Depression Scale"
+ ],
+ [
+  "LTOT",
+  "Liệu pháp oxy dài hạn tại nhà",
+  "Long-Term Oxygen Therapy; > 15 giờ/ngày"
+ ],
+ [
+  "hypoxemia",
+  "Giảm oxy máu",
+  "",
+  [
+   "hypoxemic"
+  ]
+ ],
+ [
+  "hypercapnia",
+  "Tăng CO2 máu",
+  "",
+  [
+   "hypercapnic"
+  ]
+ ],
+ [
+  "desaturation",
+  "Giảm bão hòa oxy",
+  ""
+ ],
+ [
+  "PaO2",
+  "Áp lực riêng phần oxy máu động mạch",
+  "Bình thường 80–100 mmHg"
+ ],
+ [
+  "PaCO2",
+  "Áp lực riêng phần CO2 máu động mạch",
+  "Bình thường 35–45 mmHg"
+ ],
+ [
+  "SaO2",
+  "Độ bão hòa oxy máu động mạch",
+  ""
+ ],
+ [
+  "SpO2",
+  "Độ bão hòa oxy đo qua da (máy SpO2)",
+  ""
+ ],
+ [
+  "ABG",
+  "Khí máu động mạch",
+  "Arterial Blood Gas"
+ ],
+ [
+  "cor pulmonale",
+  "Tâm phế mạn",
+  "Suy tim phải do bệnh phổi"
+ ],
+ [
+  "polycythemia",
+  "Đa hồng cầu",
+  ""
+ ],
+ [
+  "pulmonary hypertension",
+  "Tăng áp động mạch phổi",
+  ""
+ ],
+ [
+  "NIV",
+  "Thông khí không xâm nhập",
+  "Non-Invasive Ventilation"
+ ],
+ [
+  "NPPV",
+  "Thông khí áp lực dương không xâm nhập",
+  "Non-invasive Positive Pressure Ventilation"
+ ],
+ [
+  "IPAP",
+  "Áp lực dương thì hít vào",
+  "Inspiratory Positive Airway Pressure"
+ ],
+ [
+  "CPAP",
+  "Áp lực dương liên tục",
+  "Continuous Positive Airway Pressure – điều trị ngưng thở khi ngủ"
+ ],
+ [
+  "HFNT",
+  "Oxy lưu lượng cao qua gọng mũi",
+  "High-Flow Nasal Therapy"
+ ],
+ [
+  "obstructive sleep apnea",
+  "Ngưng thở khi ngủ do tắc nghẽn",
+  ""
+ ],
+ [
+  "palliative care",
+  "Chăm sóc giảm nhẹ",
+  ""
+ ],
+ [
+  "hospice",
+  "Chăm sóc cuối đời (hospice)",
+  "Cho người dự kiến sống < 6 tháng"
+ ],
+ [
+  "advance directives",
+  "Chỉ thị y tế trước",
+  "Mong muốn điều trị được ghi lại trước"
+ ],
+ [
+  "advance care planning",
+  "Lập kế hoạch chăm sóc trước",
+  ""
+ ],
+ [
+  "opiates",
+  "Thuốc nhóm opiat / opioid",
+  "",
+  [
+   "opioid"
+  ]
+ ],
+ [
+  "morphine",
+  "Morphine",
+  ""
+ ],
+ [
+  "benzodiazepines",
+  "Thuốc nhóm benzodiazepine",
+  "Không có bằng chứng lợi ích cho khó thở"
+ ],
+ [
+  "fat-free mass",
+  "Khối lượng nạc (không mỡ)",
+  ""
+ ],
+ [
+  "BMI",
+  "Chỉ số khối cơ thể",
+  ""
+ ],
+ [
+  "cognitive behavioral therapy",
+  "Liệu pháp nhận thức – hành vi",
+  ""
+ ],
+ [
+  "acupuncture",
+  "Châm cứu",
+  ""
+ ],
+ [
+  "acupressure",
+  "Bấm huyệt",
+  ""
+ ],
+ [
+  "influenza",
+  "Cúm",
+  ""
+ ],
+ [
+  "pneumococcal",
+  "Phế cầu (Streptococcus pneumoniae)",
+  ""
+ ],
+ [
+  "PCV20",
+  "Vắc xin phế cầu cộng hợp 20 giá",
+  "Tương tự: PCV13, PCV15, PCV21"
+ ],
+ [
+  "PCV21",
+  "Vắc xin phế cầu cộng hợp 21 giá",
+  ""
+ ],
+ [
+  "PPSV23",
+  "Vắc xin phế cầu polysaccharide 23 giá",
+  ""
+ ],
+ [
+  "RSV",
+  "Virus hợp bào hô hấp",
+  "Respiratory Syncytial Virus"
+ ],
+ [
+  "Tdap",
+  "Vắc xin bạch hầu – uốn ván – ho gà",
+  ""
+ ],
+ [
+  "pertussis",
+  "Ho gà",
+  ""
+ ],
+ [
+  "shingles",
+  "Bệnh zona",
+  ""
+ ],
+ [
+  "smoking cessation",
+  "Cai thuốc lá",
+  ""
+ ],
+ [
+  "nicotine replacement",
+  "Liệu pháp thay thế nicotine",
+  "Miếng dán, kẹo cao su, viên ngậm…"
+ ],
+ [
+  "e-cigarettes",
+  "Thuốc lá điện tử",
+  ""
+ ],
+ [
+  "Fagerström",
+  "Thang Fagerström",
+  "Đánh giá mức lệ thuộc nicotine (0–10)"
+ ],
+ [
+  "biomass",
+  "Chất đốt sinh khối",
+  "Củi, rơm, than, phân động vật…"
+ ],
+ [
+  "LVRS",
+  "Phẫu thuật giảm thể tích phổi",
+  "Lung Volume Reduction Surgery"
+ ],
+ [
+  "ELVR",
+  "Giảm thể tích phổi qua nội soi",
+  "Endoscopic Lung Volume Reduction"
+ ],
+ [
+  "EBV",
+  "Van một chiều nội phế quản",
+  "Endobronchial Valve"
+ ],
+ [
+  "bullectomy",
+  "Cắt bóng khí",
+  "",
+  [
+   "bulla"
+  ]
+ ],
+ [
+  "collateral ventilation",
+  "Thông khí bàng hệ",
+  "Khí đi giữa các thùy qua rãnh liên thùy không nguyên vẹn"
+ ],
+ [
+  "fissure",
+  "Rãnh liên thùy",
+  ""
+ ],
+ [
+  "pneumothorax",
+  "Tràn khí màng phổi",
+  ""
+ ],
+ [
+  "atelectasis",
+  "Xẹp phổi",
+  ""
+ ],
+ [
+  "HRCT",
+  "CT ngực độ phân giải cao",
+  "High-Resolution CT"
+ ],
+ [
+  "NETT",
+  "Thử nghiệm điều trị khí phế thũng quốc gia (Mỹ)",
+  "National Emphysema Treatment Trial"
+ ],
+ [
+  "BODE",
+  "Chỉ số BODE",
+  "BMI, tắc nghẽn (FEV1), khó thở (mMRC), gắng sức (6MWD) – tiên lượng tử vong"
+ ],
+ [
+  "AATD",
+  "Thiếu hụt alpha-1 antitrypsin",
+  ""
+ ],
+ [
+  "tracheobronchomalacia",
+  "Nhuyễn khí phế quản",
+  ""
+ ],
+ [
+  "lung transplantation",
+  "Ghép phổi",
+  "",
+  [
+   "lung transplant"
+  ]
+ ],
+ [
+  "bronchiolitis obliterans",
+  "Viêm tiểu phế quản tắc nghẽn",
+  "Biến chứng mạn sau ghép phổi"
+ ],
+ [
+  "hemoptysis",
+  "Ho ra máu",
+  ""
+ ],
+ [
+  "denervation",
+  "Cắt dây thần kinh (phó giao cảm phổi)",
+  ""
+ ],
+ [
+  "mortality",
+  "Tử vong / tỷ lệ tử vong",
+  ""
+ ],
+ [
+  "morbidity",
+  "Bệnh suất",
+  ""
+ ],
+ [
+  "prognosis",
+  "Tiên lượng",
+  ""
+ ],
+ [
+  "escalation",
+  "Tăng bậc điều trị",
+  "",
+  [
+   "escalated"
+  ]
+ ],
+ [
+  "de-escalation",
+  "Giảm bậc điều trị",
+  ""
+ ],
+ [
+  "CVD",
+  "Bệnh tim mạch",
+  "CardioVascular Disease"
+ ],
+ [
+  "ICU",
+  "Hồi sức tích cực",
+  ""
+ ],
+ [
+  "ED",
+  "Khoa cấp cứu",
+  "Emergency Department"
+ ],
+ [
+  "CDC",
+  "Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ",
+  ""
+ ],
+ [
+  "WHO",
+  "Tổ chức Y tế Thế giới",
+  ""
+ ],
+ [
+  "PM2.5",
+  "Bụi mịn PM2.5",
+  "Hạt bụi đường kính ≤ 2,5 µm"
+ ],
+ [
+  "sputum",
+  "Đờm",
+  ""
+ ],
+ [
+  "wheezing",
+  "Khò khè",
+  ""
+ ]
+]

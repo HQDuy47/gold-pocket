@@ -1,0 +1,1465 @@
+[
+ {
+  "t": "h",
+  "l": 2,
+  "id": "key-points",
+  "x": "KEY POINTS",
+  "pg": 50
+ },
+ {
+  "t": "sub",
+  "x": "Risk reduction, lifestyle and patient education"
+ },
+ {
+  "t": "li",
+  "x": "All individuals who smoke should be strongly encouraged and supported to quit. Nicotine replacement and pharmacotherapy reliably increase long-term smoking abstinence rates. Legislative smoking bans and counseling, delivered by healthcare professionals, improve quit rates. There is no evidence to support the effectiveness and safety of e-cigarettes as a smoking cessation aid at present.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "People with COPD should receive all recommended vaccinations in line with the relevant local guidelines.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "COVID-19 vaccines are highly effective against SARS-CoV-2 infection and people with COPD should have the COVID-19 vaccination in line with national recommendations.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Influenza, pneumococcal and RSV vaccines have been shown to decrease the incidence of lower respiratory tract infections.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "The immunization committees recommend Tdap vaccination (dTaP/dTPa; pertussis, tetanus and diptheria) for people with COPD who were not vaccinated in adolescence; and routine use of shingles vaccine.",
+  "d": 1
+ },
+ {
+  "t": "sub",
+  "x": "Pharmacological maintenance treatment of COPD"
+ },
+ {
+  "t": "li",
+  "x": "Initial pharmacological treatment of COPD should be individualized and guided by the severity of symptoms, risk of exacerbations, side-effects, comorbidities, drug availability and cost, and the patient’s preference, and ability to use various drug delivery devices.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Patients should be reviewed after a suitable interval (shorter in patients with more severe disease, and longer in patients with less severe disease) and reassessed for attainment of treatment goals and identification of any barriers for successful treatment.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Inhaler technique and adherence need to be assessed regularly.",
+  "d": 1
+ },
+ {
+  "t": "sub",
+  "x": "Non-pharmacological treatment of COPD"
+ },
+ {
+  "t": "li",
+  "x": "Non-pharmacological treatment of COPD is complementary to pharmacological maintenance treatment and should form part of comprehensive management.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Pulmonary rehabilitation, including exercise training combined with disease-specific education, improves exercise capacity, symptoms, and quality of life across all grades of COPD severity.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "LTOT should not be prescribed routinely for patients with stable COPD and resting or exercise-induced moderate desaturation, but it may improve survival in patients with severe resting chronic hypoxemia (PaO2 ≤ 55 mmHg or < 60 mmHg if there is cor pulmonale or secondary polycythemia).",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Long-term NIV may be of some use in a selected group of patients, particularly those with pronounced daytime hypercapnia and recent hospitalization.",
+  "d": 1
+ },
+ {
+  "t": "sub",
+  "x": "Palliative, interventional and surgical therapies"
+ },
+ {
+  "t": "li",
+  "x": "In select patients with advanced emphysema refractory to optimized medical care, surgical or bronchoscopic interventional treatments may be beneficial.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Palliative approaches are effective in controlling symptoms in advanced COPD.",
+  "d": 1
+ },
+ {
+  "t": "h",
+  "l": 2,
+  "id": "intro",
+  "x": "INTRODUCTION",
+  "pg": 50
+ },
+ {
+  "t": "pg",
+  "n": 51
+ },
+ {
+  "t": "p",
+  "x": "The aim of COPD management is to reduce symptoms and future risk (Figure 3.1). Patients with COPD should have an assessment of the severity of their airflow obstruction, symptoms, history of exacerbations, exposure to risk factors and comorbidities (see Chapter 2) to guide management."
+ },
+ {
+  "t": "p",
+  "x": "Pharmacological and non-pharmacological therapy should be adjusted as necessary (see below) and further reviews undertaken (Figure 3.2). This chapter contains recommendations on how to manage patients with COPD in clinical practice and summarizes the evidence about the effectiveness and safety of maintenance and prevention strategies in COPD on which the recommendations are based."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "disease-activity",
+  "x": "Disease activity",
+  "pg": 51
+ },
+ {
+  "t": "p",
+  "x": "In chronic inflammatory diseases, the term “disease activity” is often used to refer to biological pathways that (1) cause the pathological outcomes of the disease and (2) are potentially reversible (or controllable) with treatment. If left untreated or if treatment is ineffective, disease activity processes can lead to disease progression with permanent organ damage and dysfunction. Pharmacological treatment with anti-inflammatory drugs can reduce disease activity and therefore potentially prevent organ damage in COPD, while some non-pharmacological interventions (e.g., smoking cessation, pulmonary rehabilitation and volume reduction in hyperinflated emphysematous patients) can also reduce disease activity."
+ },
+ {
+  "t": "p",
+  "x": "Assessing disease activity and its modulation by interventions generally requires the monitoring of biomarkers that are related to the reversible or modifiable biological processes. In COPD, there has been progress using biomarkers (blood eosinophil counts) to identify individuals with type 2 inflammation, but there is a need to identify and validate other biomarkers of disease activity. Clinical features such as exacerbations, chronic worsening of respiratory symptoms or disease progression (e.g. lung function decline that is greater than the anticipated normal age-related loss or progression of radiological evidence of emphysematous destruction) are all measurable indicators of disease activity."
+ },
+ {
+  "t": "p",
+  "x": "Low disease activity is manifested clinically by having no exacerbations and no worsening of symptoms over a period of time accompanied by no accelerated loss of lung function. Achieving low disease activity is a treatment target in COPD with the aim to prevent any exacerbations over both the short and long term. GOLD recommends that a key objective of COPD management should be to reduce disease activity with the aim that patients have:"
+ },
+ {
+  "t": "li",
+  "x": "no exacerbations",
+  "d": 1
+ },
+ {
+  "t": "pg",
+  "n": 52
+ },
+ {
+  "t": "li",
+  "x": "no worsening of symptoms",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "no accelerated loss of lung function.",
+  "d": 1
+ },
+ {
+  "t": "p",
+  "x": "While reducing disease activity can prevent symptom worsening and may improve symptoms, additional interventions to further optimize symptom relief may be required. Two terms with similar, but importantly different definitions, have been proposed to describe the clinical state achieved when considering these outcomes over time:"
+ },
+ {
+  "t": "li",
+  "x": "disease stability – a low disease activity state with no exacerbations, no worsening of symptoms and no accelerated loss of lung function(556)",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "disease control – a state of low disease activity, defined by no exacerbations and no worsening of symptoms, plus low impact on the patient defined as symptoms below a threshold value. (557) While aiming for control may appear more ambitious than stability, control is unachievable for individuals with extensive end-organ damage causing a high symptom burden. Although disease control may be more difficult to achieve in patients with later stage disease due to structural damage, improvements in disease activity may be achieved with combined pharmacological and non-pharmacological interventions.",
+  "d": 1
+ },
+ {
+  "t": "pg",
+  "n": 53
+ },
+ {
+  "t": "p",
+  "x": "Late diagnosis of COPD contributes to a high symptom burden due to the severity of lung pathology with structural damage at the time of diagnosis. Targeting disease activity at earlier stages of the natural history of COPD has the potential to minimize disease progression and associated structural damage, thereby resulting in lower levels of symptoms and disability. This paradigm requires earlier diagnoses, disease activity evaluation using biomarkers and therapy that suppresses disease activity."
+ },
+ {
+  "t": "h",
+  "l": 2,
+  "id": "risk",
+  "x": "RISK REDUCTION, LIFESTYLE, AND PATIENT EDUCATION",
+  "pg": 53
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "risk-reduction",
+  "x": "Risk reduction",
+  "pg": 53
+ },
+ {
+  "t": "p",
+  "x": "Identification and reduction of exposure to risk factors is important not only for the primary prevention of COPD but also as part of the management of a patient with COPD. Cigarette smoking is the most commonly encountered and easily identifiable risk factor for COPD, and smoking cessation should be continually encouraged for all individuals who smoke. Reduction of total personal exposure to occupational dusts, fumes, and gases, and to household and outdoor air pollutants, should also be addressed (Figure 3.3)."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "smoking",
+  "x": "Smoking cessation",
+  "pg": 53
+ },
+ {
+  "t": "p",
+  "x": "Smoking cessation is a key intervention for all patients with COPD who continue to smoke. Healthcare providers are pivotal in delivering smoking cessation messages and interventions and should encourage patients to quit at every available opportunity (Figure 3.4)."
+ },
+ {
+  "t": "p",
+  "x": "A significant proportion of people with COPD continue to smoke despite knowing they have the disease (approximately 40% of those with COPD are current smokers), and continued smoking has a negative impact on prognosis and progression of the disease.(558) Smoking cessation has the greatest capacity to influence the natural history of COPD, it also improves daily symptoms,(559) and decreases the frequency of exacerbations.(560)"
+ },
+ {
+  "t": "p",
+  "x": "For smokers with COPD, the quitting may be more challenging than for smokers without COPD due to greater nicotine dependence, lower self-efficacy and lower self-esteem.(561-563)In addition, it has been reported that depression is more common in smokers with COPD(564) and this could contribute to failed attempts to quit.(564,565) Despite these adverse conditions, if effective time and resources are dedicated to smoking cessation, long-term quit rates of 14% to 27% have been reported.(565)"
+ },
+ {
+  "t": "pg",
+  "n": 54
+ },
+ {
+  "t": "p",
+  "x": "As for all smokers, smoking cessation treatment for people with COPD should be adapted to the individual’s needs and according to the level of tobacco dependence. There is evidence that a combination of counseling and pharmacotherapy is the most effective smoking cessation treatment for people with COPD.(565-567) The complexity of the smoking cessation process is largely determined by nicotine addiction. An accurate assessment of nicotine dependence should therefore be carried out for all patients. Some indicators of high nicotine dependence are: smoking within 30 min of waking up, smoking at night, consuming ≥ 20 cigarettes per day, a score of 7 to 10 on the Fagerström scale or 5 to 6 on the Heaviness of Smoking Index.(568,569)"
+ },
+ {
+  "t": "p",
+  "x": "In addition to individual approaches to smoking cessation, legislative smoking bans are effective in increasing quit rates and reducing harm from second-hand smoke exposure.(570)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "counseling",
+  "x": "Advice and counseling interventions",
+  "pg": 54
+ },
+ {
+  "t": "p",
+  "x": "A five-step program for intervention (Figure 3.4) (571-573) provides a helpful strategic framework to guide healthcare providers interested in helping their patients stop smoking.(571,573,574) When possible, the patient should be referred to a comprehensive smoking cessation program that incorporates behavioral techniquesthat enhance patient motivation and confidence, patient education, and pharmacological and non-pharmacological interventions. Recommendations for treating tobacco use and dependence are summarized in Figure 3.5. (571) Because tobacco dependence is a chronic disease,(571,573)clinicians should recognize that relapse is common and reflects the chronic nature of dependence and addiction, and does not represent failure on the part of the patient or the clinician."
+ },
+ {
+  "t": "pg",
+  "n": 55
+ },
+ {
+  "t": "p",
+  "x": "Counseling delivered by physicians and other health professionals significantly increases quit rates over self-initiated strategies.(575) Even brief (3-minute) periods of counseling urging a smoker to quit improve smoking cessation rates.(575) In patients with COPD a network meta-analysis showed a trend for smoking cessation counseling alone to be superior than usual care.(576) Another study reported a continuous one-year abstinence rate of 1.4% for usual care, 2.6% for minimal counseling (< 90 min), 6% for intensive counseling (≥ 90 min), and 12.3% for intensive counseling plus pharmacotherapy.(566) However, controversy remains as to whether more intensive individual counseling is more effective when combined with pharmacotherapy.(576)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "air-pollution",
+  "x": "Household and outdoor air pollution",
+  "pg": 55
+ },
+ {
+  "t": "p",
+  "x": "Reducing exposure to household and outdoor air pollution requires a combination of public policy, local and national resources, cultural changes, and protective steps taken by individual patients. Reduction of exposure to smoke from biomass fuel is a crucial goal to reduce the prevalence of COPD worldwide. Efficient ventilation, non-polluting cooking stoves and similar interventions are feasible and should be recommended.(9,10)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "occupational",
+  "x": "Occupational exposures",
+  "pg": 55
+ },
+ {
+  "t": "pg",
+  "n": 56
+ },
+ {
+  "t": "p",
+  "x": "There are no studies that demonstrate whether interventions that reduce occupational exposure also reduce the burden of COPD, but it seems logical to advise patients to avoid ongoing exposures to potential irritants e.g., dusts, fumes and gases, if possible."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "climate",
+  "x": "Climate change and COPD",
+  "pg": 56
+ },
+ {
+  "t": "p",
+  "x": "Climate change has increased the frequency, intensity and geographic distribution of extreme weather events such as heatwaves, severe winter conditions, floods, droughts, hurricanes, thunderstorms, wildfires and dust storms. Excess deaths have been reported during heatwaves in all regions of the world, (577-583) and during periods of cold weather.(584-587) Epidemiological studies confirm the association between exposure to extreme, but not moderate, heat and mortality, (588-590) with the mortality impact of extreme high temperatures increasing with the length of the heat episode. (591) Temperature thresholds for given health impacts are unique to particular locations, with greater effects of heat in large cities and colder regions where extreme temperatures were not previously common, and greater effects of falls in temperature in warmer regions that were unused to cold. (584,590) The effects of heat also vary with levels of atmospheric humidity and air pollution.(578,592,593)"
+ },
+ {
+  "t": "pg",
+  "n": 57
+ },
+ {
+  "t": "p",
+  "x": "Population studies have consistently found that people with COPD are at increased risk of death as a consequence of exposure to both heat and cold, (594-596) with cold leading to a greater risk than heat.(597,598) As well as the effects on mortality, higher outdoor temperatures are associated with an increased risk of hospitalization for COPD(596,599-601) and lower outdoor temperatures are associated with an increased risk of exacerbations. (602) Most studies have examined the effect of outdoor air temperature on mortality and morbidity in COPD; however, many patients, particularly those with more severe disease, spend much of their time indoors. Indoor temperature and humidity vary significantly between dwellings despite similar outdoor conditions, and are influenced by the building type, insulation, presence of heating, sun shades and ventilation, socioeconomic factors including the ability to afford heating, and behavioral factors such as cooking and bathing. (603-605) Indoor temperatures are often higher than outdoor including during heatwaves, (606,607) and high indoor humidity can exacerbate the adverse effects of heat by impeding natural evaporative cooling. Lower indoor temperatures during cold periods are found in older properties, in those lacking heating systems and those that are expensive to heat. (608) Even if heating is available, patients with COPD may not heat their bedrooms at night and may keep windows open overnight even in winter. (609,610) Studies of the relationship between temperature, symptoms and lung function in COPD at an individual patient level have shown higher outdoor temperature is associated with increased dyspnea(611) particularly on days that patients go outside. (612) Higher indoor temperatures are associated with increased symptoms and SABA use(612) and colder indoor and outdoor temperatures are also associated with increased cough and sputum, increased SABA use and a fall in FEV1. (609,611-613) Over an autumn, winter and spring period (with average minimum outdoor temperature of 2.9°C and maximum of 10.1°C) health status was better in patients with at least 9 hours of indoor temperature ≥ 21°C. (614) Weather also has a significant impact on air quality. Ozone levels strongly correlate with temperature, as its generation depends on high temperatures and sunlight, (615) and the generation and dispersion of air pollutants may be influenced by local patterns of wind, solar radiation and precipitation, especially in urban areas. (616) Some studies have shown synergistic effects between heat and air pollution exposure on all-cause mortality, and hospital admissions in general populations; (596,617,618) however, there are also studies showing no interaction.(619,620) A synergistic effect of low temperatures and ozone concentrations on the general population has also been found in some countries (e.g., China and Hong Kong) (621,622) but not in others.(594,617) Although not widely studied, there is conflicting evidence regarding the interactive effects of outdoor heat and pollution on respiratory outcomes. (596,623,624) Several studies have looked at the interactive effects of pollution and temperature in people with COPD. There appears to be a greater effect of pollutants on COPD hospital admissions and emergency visits at low temperatures or during winter. (625-628)Outdoor air pollutants, including PM2.5, NO2, and ozone do not appear to worsen the effect of outdoor temperature on symptoms, (629) but the detrimental effect of higher indoor temperatures on symptoms appears to be potentiated by higher indoor concentrations of PM2.5 and NO2. (629) The conflicting findings regarding interactions between temperature and pollutants on symptoms and exacerbations in people with COPD may, in part, reflect differences in behaviors that affect exposure, such as avoiding going out, opening windows and using air conditioning."
+ },
+ {
+  "t": "p",
+  "x": "The mechanisms by which heat exposure and cold adversely impact COPD are not well understood. However, on the basis of the evidence showing a relationship between high and low temperatures and morbidity and mortality, patients with COPD living in temperate and colder climates should, in line with WHO recommendations, (630) ensure they keep bedroom temperatures above 18°C during cold weather. During heatwaves and periods of high temperature patients should ensure they keep adequately hydrated, keep out of the heat and try to keep living spaces < 32°C and sleeping spaces < 24°C as recommended by WHO. (631) Prior identification and management of cardiovascular comorbidities is also important to reduce adverse outcomes."
+ },
+ {
+  "t": "p",
+  "x": "There are significant differences in the carbon footprint of inhaler devices reflecting whether they contain a propellant gas, what they are made from, how they are manufactured and transported, and whether they can be reused or recycled. Selection and correct use and disposal of inhalers by patients can have important implications for global warming and climate change. Similarly, models of care should consider the environmental impact of healthcare facilities and the need for patients to travel."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "vaccines",
+  "x": "Vaccinations",
+  "pg": 57
+ },
+ {
+  "t": "p",
+  "x": "People with COPD should receive all recommended vaccinations in line with the relevant local guidelines (Figure 3.6)."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "flu",
+  "x": "Influenza vaccine",
+  "pg": 57
+ },
+ {
+  "t": "p",
+  "x": "Routine annual influenza vaccination is recommended for all people aged ≥ 6 months who do not have contraindications, and should be prioritized in individuals with chronic conditions like COPD.(632)Influenza vaccination can reduce serious illness (such as lower respiratory tract infections requiring hospitalization), (633) stroke,(634) and death in people with COPD. (635-638) Only a few studies have evaluated exacerbations; they have shown a significant reduction in the total number of exacerbations per vaccinated subject compared with those who received placebo.(635) Vaccines containing either killed or live inactivated viruses are recommended(639) as they are more effective in elderly people with COPD. (640) The CDC recommends high-dose inactivated (HD-IIV3) and adjuvanted inactivated (aIIV3) influenza vaccines as acceptable options for influenza vaccination in older adults.(632) Findings from a population-based study suggested that people with COPD, particularly the elderly, had decreased risk of ischemic heart disease when they were vaccinated with influenza vaccine over many years.(641)Influenza vaccination during a hospital admission in patients with acute heart failure can improve their survival and reduce likelihood of readmission to hospital over the subsequent 12 months. (642) The occurrence of adverse reactions is generally mild and transient."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "pneumo",
+  "x": "Pneumococcal vaccines",
+  "pg": 57
+ },
+ {
+  "t": "p",
+  "x": "Pneumococcal vaccinations, pneumococcal conjugated vaccine (PCV21, PCV20, PCV15 or PCV13) and pneumococcal polysaccharide vaccine (PPSV23), are indicated for all adults aged ≥ 50 years, and adults aged 19-49 years with an underlying medical condition such as chronic lung disease (including COPD, emphysema, cystic fibrosis, and asthma) or solid organ transplant etc.(643) The PCV21(643)covers 11 unique serotypes not included in PCV20; notably many cases of adult disease are caused by subtypes not covered by other FDA-approved pneumococcal vaccines.(644) Pneumococcal vaccination is universally recommended for adults in these age groups, if they have never received a pneumococcal conjugate vaccine previously, or if their previous pneumococcal vaccination history is unknown. The current recommendation is PCV13 or PCV15 followed by PPSV23 or one-dose PCV20, (645) or one-dose PCV21(643) in adults who have an indication for the vaccine (Figure 3.6).(645,646) We recommend the use of PCV20 or PCV21 in patients with COPD."
+ },
+ {
+  "t": "pg",
+  "n": 58
+ },
+ {
+  "t": "p",
+  "x": "Specific data on the effects of PPSV and PCV in people with COPD are limited.(647) A systematic review of injectable vaccines in patients with COPD identified twelve randomized studies for inclusion and observed injectable polyvalent pneumococcal vaccination provides significant protection against community-acquired pneumonia, although there was no evidence that vaccination reduced the risk of confirmed pneumococcal pneumonia, which was a relatively rare event. Vaccination reduced the likelihood of an exacerbation, and moderate-quality evidence suggested the benefits of pneumococcal vaccination in patients with COPD. Evidence was insufficient for comparison of different pneumococcal vaccine types.(648) PPSV23 has been shown to reduce the incidence of community-acquired pneumonia in patients with COPD who are < 65 years, with an FEV1 < 40% predicted, or have comorbidities (especially cardiac comorbidities).(649) The PCV13 has been shown to exhibit at least the same or greater immunogenicity than the PPSV23 up to 2 years after vaccination in patients with COPD. (650) In a large RCT PCV13 demonstrated significant efficacy for the prevention of vaccine-type community-acquired pneumonia (45.6%) and vaccine-type invasive pneumococcal disease (75%) among adults ≥ 65 years and the efficacy persisted for at least 4 years.(651) PCV20 covers up to 58% of those strains, while PCV21 covers up to 84% of strains responsible for invasive disease in adults.(644,646) A study that compared the effectiveness of PPSV23 and PCV13 in patients with COPD over a 5-year follow-up cohort study found that although both vaccines have comparable clinical effects during the first year after vaccination, PCV13 showed persistent clinical effectiveness during the 5-year follow-up period. Pneumonia by year 5 after vaccination was registered in 47% of patients in the PPSV23 group, versus 3.3% of patients in the PCV13 group (p < 0.001). Similar effects were shown in the reduction of exacerbations.(652)"
+ },
+ {
+  "t": "p",
+  "x": "Pneumococcal vaccine can be co-administered with influenza vaccine in an adult immunization program, as concomitant administration (PCV15 or PPSV23 and QIV [Fluarix], PCV20 and adjuvanted QIV [Fluad]) has been demonstrated to be immunogenic and safe.(653)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "rsv",
+  "x": "Respiratory syncytial virus vaccine",
+  "pg": 58
+ },
+ {
+  "t": "pg",
+  "n": 59
+ },
+ {
+  "t": "p",
+  "x": "The CDC estimates that every year, RSV causes approximately 60,000-160,000 hospitalizations and 6,000-10,000 deaths among older adults in the US. (654,655) RSV infection in adults may have a significant impact not only in the respiratory system but also on other organs. In a cross-sectional study over five RSV seasons, nearly one-quarter of hospitalized adults aged ≥ 60 years with RSV infection experienced an acute cardiac event (most frequently acute heart failure), including one in 12 adults (8.5%) with no documented underlying CVD. (656) In a report from the UK, RSV was associated with 8.7% of outpatient managed exacerbations.(657)"
+ },
+ {
+  "t": "p",
+  "x": "The Advisory Committee on Immunization Practices and the European Commission recommend use of RSV bivalent prefusion F protein-based vaccine, (658) adjuvanted prefusion F protein vaccine,(659) and mRNA RSV based vaccine in adults aged ≥ 50 years. (660) For adults aged ≥75 years, the vaccination is universally recommended for if they have not been previously vaccinated. For adults aged 50-74 years, vaccination is recommended if they have a risk factor or other indication that increases their risk for severe RSV disease such as chronic heart or lung disease, immune compromise, or living in a nursing home or long-term care facility.(645) Follow-up demonstrated that one dose of adjuvanted prefusion F protein-based vaccine was efficacious in preventing RSV-related disease in participants aged ≥ 60 years during three full RSV seasons.(661,662)In other studies RSV vaccination reduced the likelihood of RSV-associated hospitalization. (663,664) The safety of RSV vaccinations has been demonstrated in a CDC publication.(665) RSV vaccines can be co-administered with other adult vaccines during the same visit. (666)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "other-vaccines",
+  "x": "Other vaccines",
+  "pg": 59
+ },
+ {
+  "t": "p",
+  "x": "Patients with COPD are at increased risk of pertussis (whooping cough).(667) As such, in adults with COPD the CDC recommends the Tdap vaccination (also called dTaP/dTPa) to protect against pertussis, in addition to tetanus and diphtheria, in those who were not vaccinated in adolescence, together with routine shingles vaccination. (645) People with COPD should have the COVID-19 vaccinations in line with national recommendations.(645,668) COVID-19 vaccines are highly effective against SARS-CoV-2 infection requiring hospitalization, ICU admission, or an ED or urgent care clinic visit, including those with chronic respiratory disease.(190,669)"
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "education",
+  "x": "Education and self-management",
+  "pg": 59
+ },
+ {
+  "t": "sub",
+  "x": "Education, self-management and integrative care"
+ },
+ {
+  "t": "p",
+  "x": "Patient “education” often takes the form of providers giving information and advice, and assumes that knowledge will lead to behavior change. Although enhancing patient knowledge is an important step towards behavior change, didactic group sessions are insufficient for promoting self-management skills. Topics such as smoking cessation, correct use of inhaler devices, early recognition of exacerbation, decision-making and taking action, and when to seek help, surgical interventions, considering advance directives, and others will be better dealt with using self\u0002management interventions. Personalized education and training that considers specific issues relating to the individual patients, and that aims to enhance long-term functionality and appropriate health behaviors, is likely to benefit patients more. These are addressed under self-management."
+ },
+ {
+  "t": "sub",
+  "x": "Education"
+ },
+ {
+  "t": "pg",
+  "n": 60
+ },
+ {
+  "t": "p",
+  "x": "Patients may have individual and/or group education sessions. During group sessions, patients engage in active, participatory-based learning of program content. During one-on-one interactions, a motivational communication style should be used, as this approach empowers patients to take greater responsibility for their health and wellbeing, where physicians and other healthcare professionals only serve as guides in the behavior change process. Topics considered appropriate for an education program include: smoking cessation; basic information about COPD; general approach to therapy and specific aspects of medical treatment (respiratory medications and inhalation devices); strategies to help minimize dyspnea; advice about when to seek help; decision-making during exacerbations; and advance directives and end-of-life issues. The intensity and content of these educational messages will vary depending on the severity of the patient’s disease, although the specific contributions of education to the improvements seen after pulmonary rehabilitation remain unclear.(670)Implicit in this description is the provision of “self-management support/coaching”, which refers to the strategies, techniques and skills used by healthcare providers to arm patients with the knowledge, confidence and skills required to self-manage their disease effectively. However, the individual patient’s evaluation and risk assessment with respect to exacerbations, patient’s needs, preferences, and personal goals should inform the personalized design of the self-management education plan."
+ },
+ {
+  "t": "sub",
+  "x": "Self-management"
+ },
+ {
+  "t": "p",
+  "x": "Self-management education and coaching by healthcare professionals should be a major component of the “Chronic Care Model” within the context of the healthcare delivery system."
+ },
+ {
+  "t": "p",
+  "x": "The aim of self-management interventions is to motivate, engage and coach patients to positively adapt their health behavior(s) and develop skills to better manage their COPD on a day-to-day basis.(671) Physicians and healthcare providers need to go beyond pure education/advice-giving (didactic) approaches to help patients learn and adopt sustainable self-management skills. The basis of enabling patients to become active partners in their ongoing care is to build knowledge and skills. It is important to recognize that patient education alone does not itself change behavior or even motivate patients, and it has had no impact on improving exercise performance or lung function,(672,673) but it can play a role in improving skills, ability to cope with illness, and health status.(674)"
+ },
+ {
+  "t": "sub",
+  "x": "Integrative care"
+ },
+ {
+  "t": "p",
+  "x": "COPD is a complex disease that requires the input of multiple care providers who need to work together closely. In principle, use of a formal structured program that determines how each component is delivered should make care more efficient and effective, but the evidence for this is divided."
+ },
+ {
+  "t": "h",
+  "l": 2,
+  "id": "pharma",
+  "x": "PHARMACOLOGICAL MAINTENANCE TREATMENT OF COPD",
+  "pg": 60
+ },
+ {
+  "t": "p",
+  "x": "We propose a tailored approach to initiate treatment based on the level of symptoms and risk for exacerbations. Treatment can be escalated based on the presence of the predominant symptoms (treatable traits) of breathlessness and exercise limitation, and the continued occurrence of exacerbations whilst on maintenance therapy. Studies comparing LABA+ICS versus LABA or triple inhaled therapy (LABA+LAMA+ICS) versus either LABA+ICS or LABA+LAMA, confirmed a significant decrease in exacerbation rate with the addition of an ICS in patients who experienced one moderate or severe exacerbation in the prior year. This recommendation is derived from evidence generated by RCTs. Observational and interventional studies suggest that one moderate or severe exacerbation increases the risk of subsequent events; this risk is further increased if there are more frequent or severe events.(467,492,675,676) Our therapeutic recommendations are intended to support clinician decision-making; they also incorporate expert advice based on clinical experience."
+ },
+ {
+  "t": "p",
+  "x": "Figure 3.7 gives an overview of the diagnosis and management cycle. Initial pharmacotherapy should be based on the patient’s GOLD group (Figure 3.8). Patients should be offered guidance and follow-up on self-management of breathlessness, and stress management, and be given a written action plan. Comorbidities should be managed as per specific guidelines, irrespective of the presence of COPD (Chapter 5). Follow-up pharmacotherapy should be based on the patient’s symptoms (dyspnea or exacerbations) at review (Figure 3.9)."
+ },
+ {
+  "t": "pg",
+  "n": 63
+ },
+ {
+  "t": "p",
+  "x": "Patients should be reviewed after a suitable interval (shorter in patients with more severe disease, and longer in patients with less severe disease) and their current level of symptoms (using either the CAAT™ or mMRC scores) and exacerbation frequency assessed. The effect of treatment and possible adverse effects should be evaluated, and comorbidities reassessed."
+ },
+ {
+  "t": "p",
+  "x": "Inhaler technique, adherence to prescribed therapy (both pharmacological and non-pharmacological), smoking status and continued exposure to risk factors should be regularly checked. Physical activity should be encouraged and referral for pulmonary rehabilitation considered in severe patients. The need for oxygen therapy, non-invasive ventilatory support, lung volume reduction and palliative approaches should be considered individually, and the action plan should be updated accordingly. Spirometry should be repeated at least annually. If the patient is already receiving bronchodilator treatment, the latter should not be interrupted for performing spirometry."
+ },
+ {
+  "t": "pg",
+  "n": 64
+ },
+ {
+  "t": "p",
+  "x": "We no longer refer to asthma and COPD overlap, instead we emphasize that asthma and COPD are different disorders, although they may share some common treatable traits and clinical features (e.g., eosinophilia, some degree of reversibility). Asthma and COPD may coexist in an individual patient. If a concurrent diagnosis of asthma is suspected, pharmacotherapy should primarily follow asthma guidelines."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "algorithms",
+  "x": "Algorithms for initial and follow-up pharmacological treatment",
+  "pg": 64
+ },
+ {
+  "t": "p",
+  "x": "Further information on the evidence that underpins these recommendations is given later in Appendix 3 “Overview of the evidence: Pharmacotherapy”."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "initial",
+  "x": "Initial pharmacological management",
+  "pg": 64
+ },
+ {
+  "t": "p",
+  "x": "A proposal for the INITIATION of pharmacological management of COPD according to the individualized assessment of symptoms and exacerbation risk following the ABE scheme, and also accounting for blood eosinophil count, is shown in Figure 3.8. It is an attempt to provide clinical guidance. There is no high-quality evidence such as RCTs to support initial pharmacological treatment strategies in newly diagnosed individuals with COPD."
+ },
+ {
+  "t": "sub",
+  "x": "Group A"
+ },
+ {
+  "t": "li",
+  "x": "All patients in group A should be offered bronchodilator treatment based on its effect on breathlessness. This can be either a short- or a long-acting bronchodilator. If available and affordable a long-acting bronchodilator is the preferred choice except in patients with very occasional breathlessness.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "This should be continued if benefit is documented.",
+  "d": 1
+ },
+ {
+  "t": "sub",
+  "x": "Group B"
+ },
+ {
+  "t": "li",
+  "x": "Treatment should be initiated with a LABA+LAMA combination. It has been shown in a RCT that in patients with ≤ 1 moderate exacerbation in the year before the study and a CAAT™ ≥ 10 LABA+LAMA is superior to a LAMA with regard to several endpoints.(677) Therefore, providing there are no issues regarding availability, cost and side-effects LABA+LAMA is the recommended initial pharmacological choice.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "If a LABA+LAMA combination is not considered appropriate, there is no evidence to recommend one class of long\u0002acting bronchodilators over another (LABA or LAMA) for initial relief of symptoms in this group of patients. In the individual patient, the choice should depend on the patient’s perception of symptom relief.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Patients in group B are likely to have comorbidities that may add to their symptomatology and impact their prognosis, and these possibilities should be investigated and treated, if present, by following national and international guidelines.(678,679)",
+  "d": 1
+ },
+ {
+  "t": "sub",
+  "x": "Group E"
+ },
+ {
+  "t": "li",
+  "x": "A Cochrane systematic review and network meta-analysis comparing dual combination therapy versus mono long\u0002acting bronchodilators showed that the LABA+LAMA combination was the highest ranked treatment group to reduce exacerbations.(680) Therefore, provided there are no issues regarding availability, cost and side-effects LABA+LAMA is the preferred choice for initial therapy of patients in group E.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Use of LABA+ICS in COPD is not encouraged. If there is an indication for an ICS, then LABA+LAMA+ICS has been shown to be superior to LABA+ICS and is therefore the preferred choice.(467,492)",
+  "d": 1
+ },
+ {
+  "t": "pg",
+  "n": 65
+ },
+ {
+  "t": "li",
+  "x": "Consider LABA+LAMA+ICS as initial therapy in group E if eosinophil counts are ≥ 300 cells/µL (practical recommendation). As detailed later in this chapter, the effect of ICS on exacerbation prevention is correlated to blood eosinophil count (Figure 3.10). There are no direct data in the literature concerning initiation of triple therapy in newly diagnosed patients. However, we think available studies performed mostly in treated patients provide a rationale for considering this treatment option as initial therapy for patients with a high eosinophil count (≥ 300 cells/μL).",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "If patients with COPD have concomitant asthma they should be treated like patients with asthma. Under these circumstances the use of an ICS is mandatory.",
+  "d": 1
+ },
+ {
+  "t": "p",
+  "x": "Rescue short-acting bronchodilators should be prescribed to all patients for immediate symptom relief."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "followup",
+  "x": "Follow-up pharmacological management",
+  "pg": 65
+ },
+ {
+  "t": "p",
+  "x": "Following implementation of therapy, patients should be reassessed for attainment of treatment goals and identification of any barriers for successful treatment (Figure 3.7). Following review of the patient’s response to treatment initiation, adjustments may be needed."
+ },
+ {
+  "t": "p",
+  "x": "This is guided by the principles of first review and assess, then adjust if necessary (Figure 3.7):"
+ },
+ {
+  "t": "li",
+  "x": "Review",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Review symptoms (dyspnea) and exacerbation risk (previous history, blood eosinophils).",
+  "d": 2
+ },
+ {
+  "t": "li",
+  "x": "Assess",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Assess inhaler technique and adherence, and the role of non-pharmacological approaches (covered later in this chapter).",
+  "d": 2
+ },
+ {
+  "t": "li",
+  "x": "Adjust",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Adjust pharmacological treatment, including escalation or de-escalation. Switching inhaler device or molecules within the same class (e.g., using a different long-acting bronchodilator) may be considered as appropriate. Any change in treatment requires a subsequent review of the clinical response, including side effects.",
+  "d": 2
+ },
+ {
+  "t": "p",
+  "x": "A separate algorithm is provided for FOLLOW-UP treatment, where the management is based on two key treatable traits: persistence of dyspnea and occurrence of exacerbations (Figure 3.9).(453,681-683) These follow-up recommendations are designed to facilitate management of patients taking maintenance treatment(s), whether early after initial treatment or after years of follow-up. These recommendations incorporate the evidence from clinical trials and the use of peripheral blood eosinophil counts as a biomarker to guide the use of ICS therapy for exacerbation prevention (see more detailed information regarding blood eosinophil counts as a predictor of ICS effects in Appendix 3)."
+ },
+ {
+  "t": "p",
+  "x": "Figure 3.9 presents suggested escalation and de-escalation strategies based on available efficacy and safety data. The response to treatment escalation should always be reviewed. Patients in whom treatment modification is considered, in particular de-escalation, should be under close medical supervision. We are fully aware that treatment escalation has not been systematically tested; trials of de-escalation are also limited and only include ICS. This follow-up pharmacological treatment algorithm (Figure 3.9) can be applied to any patient who is already taking maintenance treatment(s) irrespective of the GOLD group allocated at treatment initiation. If response to initial treatment is appropriate, maintain it. If not:"
+ },
+ {
+  "t": "li",
+  "x": "Check adherence, inhaler technique and possible interfering comorbidities.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "The need to primarily target dyspnea/activity limitation or to prevent further exacerbations should be evaluated in each patient. Consider the predominant treatable trait to target (dyspnea or exacerbations).",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Use the exacerbation pathway if both exacerbations and dyspnea need to be targeted.",
+  "d": 2
+ },
+ {
+  "t": "li",
+  "x": "If a change in treatment is considered necessary, then select the corresponding algorithm for dyspnea (Figure 3.9 left column) or exacerbations (Figure 3.9 right column)",
+  "d": 1
+ },
+ {
+  "t": "pg",
+  "n": 66
+ },
+ {
+  "t": "li",
+  "x": "Identify which box corresponds to the patient’s current treatment and follow the suggested algorithm.",
+  "d": 1
+ },
+ {
+  "t": "sub",
+  "x": "Dyspnea"
+ },
+ {
+  "t": "li",
+  "x": "For patients with persistent breathlessness or exercise limitation on bronchodilator monotherapy, (684) the use of a LABA plus a LAMA is recommended.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "If the addition of a second long-acting bronchodilator does not improve symptoms, we suggest:",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Considering switching inhaler device or molecules.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Implementing or escalating non-pharmacological treatment(s) e.g., pulmonary rehabilitation.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Considering adding ensifentrine if available.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "At all stages, dyspnea due to other causes (not COPD) should be investigated and treated appropriately. Inhaler technique and adherence should be considered as causes of inadequate treatment response. Rehabilitation should also be considered.",
+  "d": 1
+ },
+ {
+  "t": "sub",
+  "x": "Exacerbations"
+ },
+ {
+  "t": "li",
+  "x": "For patients who have an exacerbation on bronchodilator monotherapy, escalation to LABA+LAMA is recommended.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "In patients who have a moderate or severe exacerbation on LABA+LAMA therapy we suggest escalation to LABA+LAMA+ICS (Figure 3.10). A beneficial response after the addition of ICS may be observed at blood eosinophil counts ≥ 100 cells/µL, with a greater magnitude of response more likely with higher eosinophil counts.(467)",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "If patients treated with LABA+LAMA and eosinophil counts < 100 cells/µL still have exacerbations the following options may be considered:",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Among those who are not currently smoking, consider adding azithromycin. (685,686) Consideration to the development of resistant organisms should be factored into decision-making.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Among those with FEV1 < 50%, symptoms of chronic bronchitis and history of a prior exacerbation resulting in hospitalization, consider adding roflumilast.(687-689)",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "If patients treated with LABA+LAMA+ICS (or those with eosinophil counts < 100 cells/µL) still have exacerbations the following options may be considered:",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Among patients with blood eosinophils ≥ 300 cells/µL, consider adding dupilumab (if chronic bronchitis) or mepolizumab (with and without chronic bronchitis) (Figure 3.11). (681,682,690,691)",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Among those who are not currently smoking, consider adding azithromycin.(685,686) Consideration to the development of resistant organisms should be factored into decision-making.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Among those with FEV1 < 50%, symptoms of chronic bronchitis and history of prior severe exacerbation, consider adding roflumilast.(687-689)",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Patients treated with LABA+LAMA+ICS should not have the ICS component withdrawn unless the ICS was started inappropriately, there has been no response to ICS or they experience significant side-effects or severe or recurrent pneumonia. The risks and benefits of discontinuing ICS should be considered. If blood eosinophils are ≥ 300 cells/µL de-escalation is more likely to be associated with the development of exacerbations.(692,693)",
+  "d": 1
+ },
+ {
+  "t": "pg",
+  "n": 69
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "laba-ics",
+  "x": "Patients on treatment with LABA+ICS",
+  "pg": 69
+ },
+ {
+  "t": "li",
+  "x": "If a patient with COPD and no features of asthma has been treated – for whatever reason – with LABA+ICS and is well controlled in terms of symptoms and exacerbations, continuation with LABA+ICS is an option (Figure 3.12). However, if the patient has:",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Further exacerbations: treatment should be escalated to LABA+LAMA+ICS if the blood eosinophil count is ≥ 100 cells/µL or switched to LABA+LAMA if it is < 100 cells/µL. (467,694)",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Major symptoms: change to LABA+LAMA or LABA+LAMA+ICS depending on previous treatment response to ICS (Figure 3.12). (695)",
+  "d": 1
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "inhalers",
+  "x": "Managing inhaled therapy",
+  "pg": 69
+ },
+ {
+  "t": "pg",
+  "n": 70
+ },
+ {
+  "t": "p",
+  "x": "Most of the drugs used to treat COPD are inhaled. Thus, appropriate use of inhaler devices is crucial to optimize the benefit-risk ratio of inhaled therapy. Achieving this goal requires choosing the appropriate device, providing education, checking inhaler use regularly and, whenever necessary, adapting education and device (Figure 3.13). There are currently more than 30 different inhaled therapies containing different bronchodilators (both short- and long-acting) and ICS alone or in combinations (Figure A3.1). In addition, more than 20 different inhaler devices are available,(696)including nebulizers, pMDIs used with or without VHC/spacers, BAIs, SMIs, and DPIs. (697) In multi-dose DPIs, the powder is contained in a reservoir or in individual blisters.(697) More information about inhalation devices is available on the Asthma + Lung UK website.(698)"
+ },
+ {
+  "t": "p",
+  "x": "Devices differ in their size and portability. They also differ in the number of steps required to prepare them,(699)in the force needed to load or actuate them,(700)in the time taken to deliver the drug, and in the need for cleaning and maintenance, as well as in the inspiratory maneuver required to use them effectively.(697)Increased steps reduces the ease of use and likelihood that patients use the inhaler correctly.(701) There may also be quite significant differences in the carbon footprint of devices reflecting whether or not they contain a propellant gas, what they are made from, how they are manufactured and transported, and whether they can be reused or recycled.(702) The proper use of an inhaler has a positive environmental impact through the reduction of exacerbations and their CO2 footprint (especially when hospitalization is required).(702) Smart inhalers incorporate sensors that detect the date and time of use, and for some inspiratory flow and inspired volume. These allow the identification of problems and feedback in real time(703) and can provide objective data on adherence and technique.(704,705)"
+ },
+ {
+  "t": "pg",
+  "n": 71
+ },
+ {
+  "t": "p",
+  "x": "Particles > 5 µm are most likely to be deposited in the oropharynx. For drug delivery to the lower respiratory tract and lungs, particle size (mass-median aerodynamic diameter) can be fine (2-5 µm) or extra-fine (< 2 µm), which influences the total respirable fraction (particles < 5 µm) and the amount and site of drug deposition (more peripheral deposition with extra-fine particles).(697)Inspiratory flow, flow acceleration, and inhaled volume are important factors for patients to successfully inhale drug particles from handheld devices into the lower respiratory tract.(697,706) pMDIs and SMIs require a slow and deep inspiration while DPIs require forceful inspiration. Each DPI has a unique internal resistance, and patients must create turbulent energy within the device during inhalation to disaggregate the powder into fine particles. Prescribers should check visually that the patient can inhale forcefully through the device and, if there is doubt, either check the inspiratory flow objectively(707,708) or switch to a pMDI+/-spacer/VHC or SMI depending on drug availability and patient’s characteristics. Suboptimal peak inspiratory flow and inhalation technique errors were associated with higher COPD-related healthcare utilization and costs in patients on DPI maintenance therapy.(709) RCTs have not identified superiority of one device/formulation and there is no evidence for superiority of nebulized therapy over hand-held devices in patients who are able to use these devices properly.(697) However, patients included in these trials are usually those who master inhalation technique and receive proper education and follow-up regarding this issue, and therefore may not be reflective of normal clinical practice. Fixed-dose triple inhaled combination therapy in one inhaler may help improve health status compared to treatment using multiple inhalers.(710)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "inhaler-ability",
+  "x": "Ability to use delivery system correctly",
+  "pg": 71
+ },
+ {
+  "t": "p",
+  "x": "Specific instructions are available for each type of device.(697,698) On average more than two thirds of patients make at least one error in using an inhalational device.(711-714) Observational studies in these patients show that, although the type and frequency of inhalation errors vary between devices depending on their characteristics, there is no device obviating the need to explain, demonstrate and regularly check inhalation technique.(715-721) The main errors in delivery device use relate to problems with inspiratory flow, inhalation duration, coordination, dose preparation, exhalation maneuver prior to inhalation and breath-holding following dose inhalation.(722)"
+ },
+ {
+  "t": "p",
+  "x": "Patients’ ability to use inhalers correctly is affected by their cognitive ability, manual dexterity and coordination skills, the inspiratory flow that they can achieve, the use of different types of device, and previous education on inhaler technique.(712,723) Poor inhaler technique and errors using devices are more common with advancing age,(724) but this is likely to be mainly due to cofounders such as cognitive impairment or reduced manual dexterity.(725,726) pMDIs require sufficient hand strength to actuate the inhaler, and although BAIs are triggered by inhalation they still require priming which needs a degree of strength.(700) Patients with poor dexterity may struggle to load a DPI, particularly if capsules require extraction from foil, insertion into the device or puncturing prior to administration.(700) Tremor may result in shaking of the device and loss of the dose.(727)"
+ },
+ {
+  "t": "p",
+  "x": "If there is any doubt that the patient will not be able to use a pMDI correctly they should be prescribed a VHC/spacer; however, these are not a panacea and there is evidence that few older patients using a pMDI and VHC find them easy to use compared to a pMDI alone.(728) Currently available VHCs range in volume from < 50 mL to 750 mL(729) but VHC with volumes from 150 mL to 250 mL have been shown to be as effective as those with larger volumes(730) and are more portable. As well as reducing difficulties caused by poor co-ordination and inspiratory maneuvers with pMDIs, VHCs increase pulmonary and reduce oropharyngeal deposition, which is particularly important to minimize the risk of oropharyngeal candidiasis with corticosteroid containing pMDIs.(697)"
+ },
+ {
+  "t": "p",
+  "x": "Leaflets included in device packages are insufficient to provide proper education of patients regarding inhaler use. Other strategies and tools including physical training and use of video or web-based education have proven effective to improve inhaler technique in some but not all patients on the short-term, but effects appear to wane over time.(701) Using the “teach-back” approach (patients being asked to show how the device has to be used) appears to be particularly effective.(731) Pharmacist-, physician-, physiotherapist- and nurse-led interventions(732) as well as lay health coaching(733)can improve inhalation technique and adherence in patients with COPD. As in asthma, digital inhalers could contribute to improved adherence and inhaler technique in patients with COPD.(734)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "inhaler-choice",
+  "x": "Choice of inhaler device",
+  "pg": 71
+ },
+ {
+  "t": "p",
+  "x": "If a patient is currently taking inhaled therapy and able to use their current device correctly, new therapy is best prescribed in the same device. If a new device is required, either because the patient is not using their current device correctly or the drug is not available in the same device, a systematic iterative process should be used to select a delivery system and ensure the patient can use it."
+ },
+ {
+  "t": "pg",
+  "n": 72
+ },
+ {
+  "t": "p",
+  "x": "The choice of an inhaler device depends on drug availability, characteristics of the device, the patient’s abilities and preferences, and the knowledge of healthcare professionals caring for the patient about devices and their correct usage. The final choice should be made jointly by the prescriber and the patient using a shared decision-making approach. Once a device has been selected and prescribed it should not be changed without clinical justification. Mass switching of devices for cost or supply reasons driven by payors, or even for perceived impact of particular devices on the environment, without retraining patients to use the new device and ensuring that they can do so, has led to increased prednisolone use and higher healthcare utilization. (735) Figure 3.14 summarizes the main principles that should be considered to guide the individualized selection of the appropriate device for a given patient."
+ },
+ {
+  "t": "p",
+  "x": "Appropriate education must be provided by healthcare professionals, including physical, or video-based demonstration of the proper technique and live verification that the patient masters this technique. It is crucial to check regularly (ideally, at each visit) that patients continue to use their device correctly. Lack of placebo devices within clinical areas is often a limitation and barrier to providing quality inhaler technique instruction to patients. Encouraging a patient to bring their own devices to clinic is a useful alternative."
+ },
+ {
+  "t": "pg",
+  "n": 73
+ },
+ {
+  "t": "h",
+  "l": 2,
+  "id": "nonpharma",
+  "x": "NON-PHARMACOLOGICAL TREATMENT OF COPD",
+  "pg": 73
+ },
+ {
+  "t": "p",
+  "x": "Non-pharmacological treatment is complementary to pharmacological maintenance treatment and should form part of the comprehensive management of COPD."
+ },
+ {
+  "t": "p",
+  "x": "After receiving a diagnosis of COPD, a patient should be given further information about the condition. Physicians should emphasize the importance of a smoke free environment, promote physical activity, prescribe vaccinations, and refer patients to pulmonary rehabilitation. Further information on the evidence that underpins these recommendations is given later in Appendix 4 “Overview of the evidence: Non-pharmacological therapy”."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "nonpharma-alg",
+  "x": "Algorithms for the initiation and follow-up of non-pharmacological treatment",
+  "pg": 73
+ },
+ {
+  "t": "p",
+  "x": "Some relevant non-pharmacological measures based on the patient’s GOLD A, B, or E group AT DIAGNOSIS are summarized in Figure 3.15."
+ },
+ {
+  "t": "pg",
+  "n": 74
+ },
+ {
+  "t": "p",
+  "x": "Recommendations for FOLLOW-UP non-pharmacological treatments are based on a patient’s treatable traits e.g., symptoms and exacerbations (Figure 3.16)."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "rehab",
+  "x": "Rehabilitation",
+  "pg": 74
+ },
+ {
+  "t": "sub",
+  "x": "Pulmonary rehabilitation"
+ },
+ {
+  "t": "pg",
+  "n": 75
+ },
+ {
+  "t": "p",
+  "x": "Pulmonary rehabilitation is defined as “a comprehensive intervention based on thorough patient assessment followed by patient-tailored therapies that include, but are not limited to, exercise training, education, self-management intervention aiming at behavior change, designed to improve the physical and psychological condition of people with chronic respiratory disease and to promote the long-term adherence to health-enhancing behaviors.”(674,736) Recently the WHO described a package of interventions for rehabilitation for patients with COPD.(737) This document follows a resolution of WHO that advocates to make pulmonary rehabilitation (as well as other forms of rehabilitation) universally available for patients with COPD. (738) Patients with high symptom burden and risk of exacerbations (Groups B and E), should be encouraged to take part in a formal rehabilitation program that includes setting patient goals and is designed and delivered in a structured manner, taking into account the individual’s COPD characteristics (including extra-pulmonary features such as skeletal muscle dysfunction and exercise intolerance) and comorbidities. (674,739,740)This includes patients who are older, female, more deprived, or have a comorbidity of diabetes, asthma, or a painful condition, who currently appear less likely to be referred for pulmonary rehabilitation.(741)"
+ },
+ {
+  "t": "p",
+  "x": "Pulmonary rehabilitation should be considered as part of integrated patient management and usually includes a range of healthcare professionals to ensure optimum coverage of the many aspects involved.(739) Optimum benefits are achieved from programs lasting 6 to 8 weeks. Available evidence indicates that there are no additional benefits from extending pulmonary rehabilitation to 12 weeks.(742) Supervised exercise training at least twice weekly is recommended, and this can include any regimen from endurance training, interval training, resistance/strength training; upper and lower limbs ideally should be included as well as walking exercise; flexibility, inspiratory muscle training and neuromuscular electrical stimulation can also be incorporated. In all cases the rehabilitation intervention (content, scope, frequency, and intensity) should be individualized to maximize personal functional gains.(742)If a center based pulmonary rehabilitation program is complimented with a physical activity promotion program, clinically significant improvements in physical activity are observed.(743,744) The importance of long-term behavior change to improve physical functionality, and reduce the psychological impact of COPD, should be emphasized to the patient.(745)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "rehab-assess",
+  "x": "Assessment and follow-up of pulmonary rehabilitation",
+  "pg": 75
+ },
+ {
+  "t": "p",
+  "x": "Baseline and outcome assessments of each participant in a pulmonary rehabilitation program should be made to specify individual maladaptive behaviors (including motivation), physical and mental health impediments to training, goals, barriers and capabilities and to quantify gains and to target areas for improvement."
+ },
+ {
+  "t": "p",
+  "x": "Assessments should include:"
+ },
+ {
+  "t": "li",
+  "x": "Detailed history and physical examination including health behaviors",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Measurement of post-bronchodilator spirometry",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Assessment of (functional) exercise capacity",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Measurement of health status and impact of breathlessness and fatigue",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Assessment of inspiratory and expiratory muscle strength and lower limb strength in patients who suffer from muscle wasting",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "Discussion about individual patient goals, problematic activities of daily living, and expectations and knowledge about the disease The first two assessments are important for establishing entry suitability and baseline status but are not used in outcome assessment. Most of these were included in a recent consensus around “core outcomes” for pulmonary rehabilitation.(746)",
+  "d": 1
+ },
+ {
+  "t": "p",
+  "x": "Exercise capacity can be assessed by cycle ergometry or treadmill exercise with the measurement of a number of physiological variables, including maximum oxygen consumption, maximum heart rate, and maximum work performed. Standardized self-paced, timed walking tests (e.g., 6MWD) are useful in clinical practice as they require minimal facilities and are relevant to routine functioning. Shuttle walking tests provide more complete information than an entirely self-paced test and are simpler to perform than a treadmill test.(747) Walking tests require at least one practice session before data can be interpreted."
+ },
+ {
+  "t": "p",
+  "x": "It is important not to limit assessment only to these outcome measures but gather information on each patient’s ultimate goal (relevant or valued outcomes), such as their desired achievements in work, home and leisure by the end of the program."
+ },
+ {
+  "t": "pg",
+  "n": 76
+ },
+ {
+  "t": "p",
+  "x": "Several detailed questionnaires for assessing health status are available, including some specifically designed for patients with respiratory disease. Health status can also be assessed by generic instruments, although these are less sensitive to change than the disease specific questionnaires such as the CAAT™, CRQ or SGRQ. The HADS(748) and the PRIME-MD patient questionnaire(749) have been used to improve identification and treatment of anxious and depressed patients."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "oxygen-vent",
+  "x": "Oxygen therapy and ventilatory support",
+  "pg": 76
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "oxygen",
+  "x": "Oxygen therapy",
+  "pg": 76
+ },
+ {
+  "t": "p",
+  "x": "The long-term administration of oxygen (> 15 hours per day; LTOT) is indicated for patients with stable COPD who have:"
+ },
+ {
+  "t": "li",
+  "x": "PaO2 at or below 55 mmHg (7.3 kPa) or SaO2 at or below 88%, with or without hypercapnia confirmed twice over a three-week period; or",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "PaO2 between 55 mmHg (7.3 kPa) and 60 mmHg (8.0 kPa), or SaO2 of 88%, if there is evidence of pulmonary hypertension, peripheral edema suggesting congestive cardiac failure, or polycythemia (hematocrit > 55%).",
+  "d": 1
+ },
+ {
+  "t": "p",
+  "x": "LTOT has been shown to increase survival in patients with severe resting hypoxemia.(750)"
+ },
+ {
+  "t": "p",
+  "x": "Ekström and colleagues(751)reported that among patients with severe hypoxemia agreeing to participate in a study, LTOT used for 24 hours per day did not result in a lower risk of hospitalization or death within one year compared to therapy for 15 hours per day. Thus, the recommendation to use oxygen > 15 hours per day is not supported by newer evidence."
+ },
+ {
+  "t": "p",
+  "x": "In patients with moderate resting or exercise-induced arterial oxygen desaturation LTOT does not lengthen time to death or first hospitalization, or provide sustained benefit for any of the measured outcomes.(752) Breathlessness may be relieved in patients with COPD who are either mildly hypoxemic, or non-hypoxemic but do not otherwise qualify for home oxygen therapy, when oxygen is given during exercise training; however, studies have shown no improvement of breathlessness in daily life and no benefit on health-related quality of life (Figure 3.17).(752-754) There are contradictory studies although the majority do not demonstrate changes.(755)"
+ },
+ {
+  "t": "pg",
+  "n": 77
+ },
+ {
+  "t": "p",
+  "x": "Although air travel is safe for most patients with chronic respiratory failure who are on LTOT, (756) patients should ideally maintain an in-flight PaO2 of at least 6.7 kPa (50 mmHg). Studies indicate that this can be achieved in those with moderate to severe hypoxemia at sea level by supplementary oxygen at 3 liters/min by nasal cannula or 31% by Venturi facemask.(757) Those with a resting oxygen saturation > 95% and 6MWD oxygen saturation > 84% may travel without further assessment,(758) although it is important to emphasize that resting oxygenation at sea level does not exclude the development of severe hypoxemia when travelling by air.(756) Careful consideration should be given to any comorbidity that may impair oxygen delivery to tissues (e.g., cardiac impairment, anemia). Also, walking along the aisle of the airplane may profoundly aggravate hypoxemia.(759)"
+ },
+ {
+  "t": "p",
+  "x": "Once placed on LTOT the patient should be re-evaluated after 60 to 90 days with repeat ABG or oxygen saturation measurements while inspiring room air and the level of oxygen flow that had been prescribed to determine if oxygen is still indicated and if so, therapeutic. An appropriate algorithm for the prescription of oxygen to patients with COPD is shown in Figure 3.18."
+ },
+ {
+  "t": "pg",
+  "n": 78
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "ventilation",
+  "x": "Ventilatory support",
+  "pg": 78
+ },
+ {
+  "t": "p",
+  "x": "Chronic NIV may be of some use in a selected group of patients, particularly in those with pronounced daytime hypercapnia and recent hospitalization, although a systematic review was unable to support or refute this.(760)In contrast, in patients with both COPD and obstructive sleep apnea there are clear indications for CPAP.(761,762) In patients with comorbid COPD and obstructive sleep apnea there are clear benefits associated with the use of CPAP to improve both survival and the risk of hospital admissions.(761,762)"
+ },
+ {
+  "t": "p",
+  "x": "Whether to use NPPV chronically at home to treat patients with acute or chronic respiratory failure following hospitalization remains undetermined and outcome may be affected by persistent hypercapnia.(763) A multicenter prospective RCT of patients with COPD who had persistent hypercapnia (PaCO2 > 53 mmHg) 2-4 weeks after hospital discharge following an acute exacerbation compared the effects of home NIV plus oxygen versus home oxygen alone on time to readmission or death.(763) Adding home NIV to oxygen therapy significantly prolonged the time to readmission or death within 12 months.(763) A systematic review and meta-analysis of these studies confirms that NIV decreases mortality and risk of hospitalization. The best candidate subgroups (by recent hospitalization history or PaCO2) remain unclear.(764)"
+ },
+ {
+  "t": "pg",
+  "n": 79
+ },
+ {
+  "t": "p",
+  "x": "Two retrospective studies(765,766) and two of three RCTs(763,767-770)reported reductions in re-hospitalization and improved survival with using NPPV post-hospitalization. Two of these studies reported decreases in mortality and hospitalization rates while another showed no benefit of NPPV for survival. (768) Several factors may account for these discrepancies: differences in patient selection, underpowered studies, NPPV settings incapable of achieving adequate ventilation, and poor adherence with NPPV therapy.(771) NPPV when indicated should be instituted and monitored by personnel familiar with the process and the devices utilized.(772,773)"
+ },
+ {
+  "t": "p",
+  "x": "A meta-analysis suggested that in patients with chronic hypercapnic respiratory failure long-term treatment with HFNT may reduce acute exacerbations and improve SGRQ scores compared to standard care, but its effect on mortality and hospitalizations is uncertain.(774,775)"
+ },
+ {
+  "t": "h",
+  "l": 2,
+  "id": "mortality",
+  "x": "THERAPEUTIC INTERVENTIONS THAT REDUCE COPD MORTALITY",
+  "pg": 79
+ },
+ {
+  "t": "p",
+  "x": "As we move towards targeting subgroups of patients with COPD for specific therapy, it is important to know which modifiable factors (treatable traits) are associated with mortality. A large clinical database study of COPD in primary care has demonstrated that the highest magnitude of risk of all-cause mortality, COPD- and CVD-related mortality, was in individuals with increased severity and frequency of exacerbations, , and those with lower FEV1 (particularly FEV1 < 50% predicted).(776) We are still learning about the mechanisms that cause death in patients with COPD. Demonstrating benefits of therapeutic modalities on mortality in RCTs has been difficult, requiring large populations and/or long follow-up duration and/or highly selected populations with a high but preventable risk of death during follow-up. In addition, the low number of events makes the analysis of disease specific mortality (e.g., respiratory or cardiovascular) in most trials difficult. Figure 3.19 presents a summary of pharmacological and non-pharmacological therapies with evidence of efficacy in reducing the mortality of patients with COPD."
+ },
+ {
+  "t": "pg",
+  "n": 80
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "mort-nonpharma",
+  "x": "Non-pharmacological therapy",
+  "pg": 80
+ },
+ {
+  "t": "p",
+  "x": "Smoking cessation. From the Lung Health Study, an RCT that included patients with asymptomatic or mildly symptomatic COPD treated with a 10-week smoking cessation intervention program and followed up to 14.5 years, the overall mortality rate was reduced in the smoking cessation intervention group compared to the usual care group.(777)"
+ },
+ {
+  "t": "pg",
+  "n": 81
+ },
+ {
+  "t": "p",
+  "x": "Pulmonary rehabilitation. A systematic review of RCTs reported a reduction in mortality for patients who had pulmonary rehabilitation initiated during hospitalization or 4 weeks after discharge compared to those who did not have pulmonary rehabilitation. (778-781) These results have been corroborated by real-world evidence, from a large population-based cohort of 190,000 patients hospitalized for COPD, in whom initiation of pulmonary rehabilitation within 90 days of discharge, while rare, was associated with a statistically significant reduced mortality.(782) Long term oxygen therapy. The survival benefit of LTOT in COPD demonstrated in two studies in the early 1980s laid the foundation for long-term domiciliary management of hypoxemia. The Nocturnal Oxygen Therapy Trial (≥ 19 hours of continuous oxygen compared to ≤ 13 hours)(783) and a Medical Research Council trial (≥ 15 hours compared to no oxygen),(784)two RCTs in patients with COPD with resting PaO2 ≤ 55 mmHg or < 60 mmHg with cor pulmonale or secondary polycythemia showed a survival benefit. No significant benefit of LTOT was found in patients with moderate desaturation.(785)"
+ },
+ {
+  "t": "p",
+  "x": "Non-invasive positive pressure ventilation. Meta-analyses(764,786) have shown positive results of long-term NPPV in patients with stable COPD. Although RCT results have been inconsistent on survival, larger trials with mortality as the primary outcome that enrolled patients with marked hypercapnia and applying higher IPAP levels demonstrated a reduction of mortality.(768,787)"
+ },
+ {
+  "t": "p",
+  "x": "Lung transplantation and lung volume reduction surgery. Due to the absence of randomized trials, observational data have been used to estimate the survival benefit of lung transplantation, relative to remaining “untransplanted.” The survival benefit of transplantation varied by disease group, with a 2-year expected benefit in 40% of patients with COPD following transplantation. (788) LVRS has been shown to prolong survival compared to medical therapy in a very select group of patients with severe emphysema, predominantly upper lobe emphysema, and low exercise capacity post-rehabilitation.(789) Among patients with non-upper-lobe emphysema and high exercise capacity post-rehabilitation, mortality was higher in the surgery group than in the medical-therapy group."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "mort-pharma",
+  "x": "Pharmacological therapy",
+  "pg": 81
+ },
+ {
+  "t": "p",
+  "x": "Previous studies such as TORCH(790) and SUMMIT(791)failed to provide evidence for the efficacy of a LABA+ICS combination compared to placebo in reducing mortality (primary outcome) in patients with COPD. These trials had no requirement for a history of previous exacerbations. In the largest LAMA treatment trial UPLIFT, the intention to treat analysis, i.e., 30 days after completion of the study period, did not demonstrate a reduction in mortality (secondary outcome) compared to placebo. The majority of patients included in this study utilized an ICS."
+ },
+ {
+  "t": "p",
+  "x": "Evidence has emerged from two large randomized clinical trials, IMPACT(467) and ETHOS,(492)that fixed-dose inhaled triple combinations (LABA+LAMA+ICS) reduce all-cause mortality compared to dual inhaled LABD therapy. Together these results suggest a beneficial effect of fixed-dose triple inhaled therapy versus fixed-dose LABA+LAMA combinations on mortality in patients with symptomatic COPD who have a history of frequent and/or severe exacerbations, and who were previously receiving maintenance therapy with triple therapy, LABA+ICS or single or dual long-acting bronchodilators. These trials were enriched for symptomatic patients (CAAT™ ≥ 10) with a history of frequent (≥ 2 moderate exacerbations) and/or severe exacerbations (≥ 1 exacerbation requiring a hospital admission) (Figure 3.19)."
+ },
+ {
+  "t": "h",
+  "l": 2,
+  "id": "palliative",
+  "x": "SUPPORTIVE, PALLIATIVE, END-OF-LIFE & HOSPICE CARE",
+  "pg": 81
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "symptom-control",
+  "x": "Symptom control and palliative care",
+  "pg": 81
+ },
+ {
+  "t": "pg",
+  "n": 82
+ },
+ {
+  "t": "p",
+  "x": "Palliative care is a broad term that encompasses approaches to symptom control as well as management of terminal patients close to death. The goal of palliative care is to prevent and relieve suffering, and to support the best possible quality of life for patients and their families, regardless of the stage of disease or the need for other therapies.(792) COPD is a highly symptomatic disease and has many elements such as fatigue, dyspnea, depression, anxiety, insomnia that require symptom-based palliative treatments. There is evidence that people with COPD are less likely to receive such services compared to patients with lung cancer.(793,794) Palliative care expands traditional disease-model medical treatment to increase the focus on the goals of enhancing quality of life, optimizing function, helping with decision\u0002making about end-of-life care, and providing emotional and spiritual support to patients and their families.(792) Palliative approaches are essential in the context of end-of-life care as well as hospice care (a model for delivery of end-of-life care for patients who are terminally ill and predicted to have less than 6 months to live). Increasingly, palliative care teams are available for consultation for hospitalized patients.(795) Availability for outpatient palliative care consultation is less common, and has been shown to improve quality of life, reduce symptoms and even prolong survival for patients with advanced lung cancer.(794) Key points for palliative, end-of-life and hospice care in COPD are summarized in Figure 3.20."
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "therapy-all",
+  "x": "Therapy relevant to all people with COPD",
+  "pg": 82
+ },
+ {
+  "t": "p",
+  "x": "Even when receiving optimal medical therapy many people with COPD continue to experience distressing breathlessness, impaired exercise capacity, fatigue, and suffer panic, anxiety and depression.(796) Some of these symptoms can be improved by wider use of palliative therapies that in the past have often been restricted to end-of\u0002life situations."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "pall-dyspnea",
+  "x": "Palliative treatment of dyspnea",
+  "pg": 82
+ },
+ {
+  "t": "p",
+  "x": "Relieving dyspnea during daily life activities to limit disability, improve quality of life, and reduce medical resource use is a major goal of COPD care. Multiple therapeutic approaches can be considered to target the variety of involved mechanisms; they are dominated by inhaled bronchodilators, self-management education (where patients learn breathing techniques) and pulmonary rehabilitation that includes exercise training. The roles of oxygen therapy, HFNT and NIV for palliation of dyspnea are debated.(797)"
+ },
+ {
+  "t": "pg",
+  "n": 83
+ },
+ {
+  "t": "p",
+  "x": "Opiates,(798-800) neuromuscular electrical stimulation,(800,801)chest wall vibration, (800) and fans blowing air onto the face(800,802,803)can relieve breathlessness. Morphine may improve health status in patients with COPD, (309) and no worsening in sleepiness was reported in one study when used for breathlessness in COPD.(804)Immediate-release morphine extended exercise endurance time in over half of the patients with advanced COPD in one study.(309) However, in another RCT oral extended-release morphine (8 mg/day or 16 mg/day for one week) did not improve dyspnea compared with placebo in patients with mMRC scores of 3 or 4. (805) Further research is required to determine what patient characteristics predict response to opioid therapy, (806) however one cross-sectional study found greater benefit in those with worse baseline dyspnea and higher BMI.(807) The optimal formulation and administration route remain under discussion.(800,808)"
+ },
+ {
+  "t": "p",
+  "x": "Oxygen may offer some benefit even if the patient is not hypoxemic (SpO2 > 92%) (Figure 3.17). (809) Pulmonary rehabilitation is effective and in severe cases NIV can also reduce daytime breathlessness. Acupuncture and acupressure are other non-pharmacological approaches in patients with advanced COPD that may improve breathlessness and quality of life.(402,810) Refractory dyspnea may be more effectively managed with a multidisciplinary integrated palliative and respiratory care service.(811)"
+ },
+ {
+  "t": "p",
+  "x": "There is no evidence for a beneficial effect of benzodiazepines(812) and there are not enough data to recommend distractive auditory stimuli (music), relaxation, counseling and support, with or without breathing relaxation training, or psychotherapy.(813)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "nutrition",
+  "x": "Nutritional support",
+  "pg": 83
+ },
+ {
+  "t": "p",
+  "x": "Low BMI and particularly low fat-free mass is associated with worse outcomes in people with COPD.(814)In malnourished people with COPD, nutritional supplementation promotes significant weight gain and leads to significant improvements in respiratory muscle strength and overall health-related quality of life.(815) Nutritional antioxidant supplementation (vitamin C and E, zinc, and selenium) has been shown to improve antioxidant deficits, quadriceps strength, and serum total protein, without further improvement in quadriceps endurance. Only in malnourished patients has nutritional supplementation demonstrated significant improvements for 6MWD, respiratory muscle strength and health status.(816) A 12-month nutritional intervention in muscle wasted patients had no effect on physical capacity but physical activity was significantly higher.(817)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "anxiety",
+  "x": "Panic, anxiety & depression",
+  "pg": 83
+ },
+ {
+  "t": "p",
+  "x": "The causes of depression and anxiety symptoms in people with COPD are multifactorial and include behavioral, social and biological factors.(818) Pulmonary rehabilitation may help reduce anxiety symptoms. The efficacy of antidepressants in people with COPD has been inconclusive, possibly as a result of methodological issues in the published trials. Cognitive behavioral therapy and mind-body interventions (e.g., mindfulness-based therapy, yoga, and relaxation) can reduce anxiety and depression; mind-body interventions also improve physical outcomes such as lung function, dyspnea, exercise capacity and fatigue in people with COPD and psychological problems.(819)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "fatigue",
+  "x": "Fatigue",
+  "pg": 83
+ },
+ {
+  "t": "p",
+  "x": "Fatigue in people with COPD can be improved by self-management education, pulmonary rehabilitation, nutritional support and mind-body interventions.(820)"
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "end-of-life",
+  "x": "End-of-life and hospice care",
+  "pg": 83
+ },
+ {
+  "t": "pg",
+  "n": 84
+ },
+ {
+  "t": "p",
+  "x": "In many patients, the disease trajectory in COPD is marked by a gradual decline in health status and increasing symptoms, punctuated by acute exacerbations that are associated with an increased risk of dying.(821) Although mortality rates following hospitalization for an acute exacerbation are declining,(822)reported rates still vary from 23%(823)to 80%.(824) Progressive respiratory failure, cardiovascular diseases, malignancies and other diseases are the primary cause of death in people with COPD hospitalized for an exacerbation.(824)In qualitative studies, as well as describing the high symptom burden, people with COPD and their families describe a need for a better understanding of their condition and the psychological impact of living and dying with COPD.(825) Palliative care is a broad term that includes approaches to symptom control as well as management of terminal patients close to death. Palliative care, end-of-life care, and hospice care are important components of the care of patients with advanced COPD. End-of-life care should also include discussions with patients and their families about their views on resuscitation, advance directives and place of death preferences.(826) At an individual level, prediction of 6-month survival in people with COPD is unreliable and therefore early discussion of these issues is important together with phased introduction of supportive care.(827) Hospitalization may be a trigger to initiate discussion of advance care planning. Patients and their families live with uncertainty about the timing of death and fear of death will result from worsening dyspnea and suffocation.(828) Good advance care planning can reduce anxiety for patients and their families by talking about death and dying and offering emotional support. It can also ensure that care is consistent with their wishes and avoids unnecessary, unwanted and costly invasive approaches.(829,830)"
+ },
+ {
+  "t": "p",
+  "x": "For patients with very advanced or terminal illness, hospice services may provide additional benefit. Hospice services often focus on patients with severe disability or symptom burden and may provide these services within the patient’s home or in hospice beds in dedicated hospice units or other institutions such as hospitals or nursing homes. Organizations such as the National Hospice and Palliative Care Organization(831) provide guidance for selecting patients with non-cancer diseases like COPD for access to hospice services (for example, disabling dyspnea at rest that is poorly responsive to bronchodilators and progression of advanced disease demonstrated by increasing hospitalizations or emergency department visits).(793,794) These guidelines discuss the difficulties in accurately predicting the prognosis of patients with advanced COPD, but recognize the appropriateness of providing hospice services for some of these patients.(792)"
+ },
+ {
+  "t": "pg",
+  "n": 85
+ },
+ {
+  "t": "h",
+  "l": 2,
+  "id": "interventional",
+  "x": "INTERVENTIONAL & SURGICAL TREATMENTS FOR COPD",
+  "pg": 85
+ },
+ {
+  "t": "p",
+  "x": "COPD is associated with airway and lung parenchyma structural changes that provide potential targets for interventional and surgical treatments to alleviate dyspnea, reduce cough and mucus production, and improve quality of life (Figure 3.21)."
+ },
+ {
+  "t": "p",
+  "x": "Lung structural related therapies include airway and emphysematous predominant treatments. Phenotyping patients with clinical, physiological, and imaging tests is critical to select appropriate candidates and in assessing the benefits, timing, and type of intervention to be performed. Multidisciplinary collaboration of pulmonology, thoracic surgery and imaging disciplines are necessary to ensure quality outcomes."
+ },
+ {
+  "t": "p",
+  "x": "Airway predominant treatments are currently the subject of Phase III clinical trials; emphysematous based treatments include bullectomy, lung volume reduction surgery, bronchoscopic lung reduction and in select cases, lung transplantation. Each of these therapies are reviewed below."
+ },
+ {
+  "t": "p",
+  "x": "Surgical and interventional treatments for patients with emphysema depends upon the severity of patient symptoms despite optimized medical treatment, the specific structural abnormalities and features of the lung seen on CT imaging, the presence of pulmonary and non-pulmonary comorbid conditions, physiological assessment, and the balance of benefits and risks for the individual patient."
+ },
+ {
+  "t": "p",
+  "x": "Key points for interventional therapy in stable COPD are summarized in Figure 3.22."
+ },
+ {
+  "t": "pg",
+  "n": 86
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "lung-surgery",
+  "x": "Lung surgical treatments for patients with emphysema",
+  "pg": 86
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "bullectomy",
+  "x": "Bullectomy",
+  "pg": 86
+ },
+ {
+  "t": "p",
+  "x": "Giant bullectomy is a rare, but effective procedure for surgical resection of bulla that occupies more than one-third of a hemithorax and compresses adjacent viable lung tissue. Reductions in dyspnea, and improvements in lung, respiratory muscle, and cardiac performance, as well as exercise tolerance have been reported.(832-834) Blood or thrombin instillation may be effective in those unfit for resection.(835-837)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "lvrs",
+  "x": "Lung volume reduction surgery",
+  "pg": 86
+ },
+ {
+  "t": "pg",
+  "n": 87
+ },
+ {
+  "t": "p",
+  "x": "Lung hyperinflation is a major contributor to impaired respiratory function and is associated with increased hospitalization and mortality. Hyperinflation increases the sensation of breathlessness and causes a reduction in exercise due to increased chest wall elastance and reduced respiratory muscle and cardiac mechanics. Hyperinflation is most pronounced in those patients with COPD that have an emphysematous predominant phenotype. With LVRS, the most emphysematous portions of the lungs are resected to reduce hyperinflation,(838) and increase lung elastic recoil pressure and density.(839) The structural changes that result from LVRS can significantly improve expiratory flow and chest wall, respiratory muscle and cardiac mechanics.(840,841) This results in improvements in FEV1, walking distance and quality of life.(842-845)LVRS can be performed unilaterally or bilaterally. In NETT, a RCT that included patients with severe emphysema, bilateral LVRS improved survival in patients with upper-lobe emphysema and low post-rehabilitation exercise capacity.(789)In similar patients with high post-pulmonary rehabilitation exercise capacity, no difference in survival was noted after LVRS, although health status and exercise capacity improved. A reinterpretation of the NETT data at 5 years post treatment showed sustained improvements in lung function, exercise, shortness of breath and quality of life.(846)"
+ },
+ {
+  "t": "p",
+  "x": "LVRS has been demonstrated to result in higher mortality than medical management in patients with severe emphysema who have FEV1 ≤ 20% predicted and either homogeneous emphysema on HRCT or a DLco ≤ 20% of predicted.(847)In addition to a lower DLco, a lower FEV1 and BMI values have also been reported to increase mortality.(848) Decreasing to a lower postoperative BODE is a predictor of improved survival following LVRS.(849) Successful outcomes with LVRS have been reported in select patients with severely impaired DLco when hyperinflation is severe, and associated with approachable emphysematous targets for resection.(850)Identification of target zones using three-dimensional computed tomographic imaging is beneficial in selecting resectable target zones.(851) A prospective economic analysis in NETT indicated that LVRS is costly relative to healthcare programs that do not include surgery.(852)"
+ },
+ {
+  "t": "p",
+  "x": "Post NETT, experienced centers have reported substantial physiological and functional improvements with LVRS, accompanied by reduced morbidity and mortality.(853,854) However, the numbers of patients undergoing LVRS remain low worldwide.(854,855) Several patient factors such as difficulty in obtaining referrals, the perception of increased surgical complications, and limited continuity of care are reasons why the numbers of patients undergoing LVRS remain low despite its reported benefits.(856) Additionally, respiratory physicians are reluctant to refer patients for LVRS because of the uncertainty about the associated complications, or lack of access to a multidisciplinary team to discuss patient candidates.(857) To achieve successful outcomes, a multidisciplinary team is key to select potential patients for LVRS and coordinate postoperative care.(858)"
+ },
+ {
+  "t": "sub",
+  "x": "Lung volume reduction surgery"
+ },
+ {
+  "t": "li",
+  "x": "In selected patients with heterogeneous or homogenous emphysema and significant hyperinflation refractory to optimized medical care, surgical or bronchoscopic modes of lung volume reduction (e.g., endobronchial one-way valves, lung coils or thermal ablation) may be considered.(859) Some of these therapies (vapor ablation and lung coils) are not widely available for clinical care in many countries.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "In selected patients with a large bulla, surgical bullectomy may be considered.",
+  "d": 1
+ },
+ {
+  "t": "li",
+  "x": "In selected patients with COPD who have very severe airflow obstruction, and who do not have relevant contraindications, lung transplantation may be considered.",
+  "d": 1
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "bronchoscopic",
+  "x": "Bronchoscopic interventions to reduce hyperinflation in severe emphysema",
+  "pg": 87
+ },
+ {
+  "t": "p",
+  "x": "Due to the morbidity and mortality associated with LVRS, less invasive bronchoscopic approaches to lung reduction have been examined.(860) These include a variety of different bronchoscopic procedures to perform lung volume reduction (i.e., ELVR) including airway bypass stents, EBV, self-activating coils, sealants and thermal ablative techniques.(860) Although these techniques differ markedly from one another they are similar in their objective to decrease thoracic volume to improve lung, chest wall and respiratory muscle mechanics."
+ },
+ {
+  "t": "pg",
+  "n": 88
+ },
+ {
+  "t": "p",
+  "x": "Choosing bronchoscopic lung reduction (EBV, coil placement or thermal ablation) or surgical resection (LVRS) to treat hyperinflation in a patient with emphysema depends on a number of factors. These include: the extent and pattern of emphysema identified on HRCT; the presence of interlobar collateral ventilation measured by fissure integrity on HRCT or physiological assessment (endoscopic balloon occlusion and flow assessment); regional availability of the various therapies for clinical care, local proficiency in the performance of the procedures; and patient and provider preferences. Bronchoscopic techniques depend upon the presence of an intact fissure between the treated and non\u0002treated lobe for EBV to be successful, but not for the other techniques. Vapor ablation therapy is the only lung reduction therapy that has been reported to be successfully performed at the segmental rather than lobar level.(861) Figure 3.23 provides an overview of the various interventional and surgical options for patients with emphysema."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "ebv",
+  "x": "Endobronchial one-way valves",
+  "pg": 88
+ },
+ {
+  "t": "p",
+  "x": "EBV are the most well studied therapy of all the ELVR techniques. RCTs showed significant increases in FEV1 and 6MWD as well as health status in subjects selected for the absence of interlobar collateral ventilation compared to the control group at 6 and 12 months.(528,862) Adverse effects in the endobronchial valve treatment group in both studies included pneumothorax, valve removal or valve replacement.(528) Pneumothorax was seen in 26.6% of subjects treated with the endobronchial valve usually within the first 72 hours of the procedure (76%).(862-864) But benefits have also been shown in patients with heterogeneous compared to those with homogenous emphysema in one study.(528)"
+ },
+ {
+  "t": "p",
+  "x": "Early-onset pneumothorax in the EBV treated group likely results from lung structural changes due to acute volume reduction in the emphysematous targeted lobe by valve therapy that triggers rapid ipsilateral non-targeted lobe expansion, a recognized indicator of successful target lobe occlusion in patients with intact fissures or absence of collateral ventilation.(865) Pleural adhesions may also be a contributing factor to the development of a pneumothorax.(866) The occurrence of pneumothorax highlights the need for physicians performing this procedure to have expertise in the management of procedural complications.(865)"
+ },
+ {
+  "t": "pg",
+  "n": 89
+ },
+ {
+  "t": "p",
+  "x": "After the post-procedural period, patients treated with EBV tend to have a lower number of exacerbations and episodes of respiratory failure compared to usual care. A comparison of treatment benefits and complications associated with EBV compared to LVRS show comparable benefits with endobronchial valve treatment but with fewer complications.(862) Additionally, ELVR has similar beneficial effects whether it is performed in the upper or lower lobes.(862,865)"
+ },
+ {
+  "t": "p",
+  "x": "Improved survival has been associated with post procedural atelectasis of the treated lobe post EBV.(867-869)Improved survival has also been reported in patients with severe hyperinflation undergoing EBV compared to a matched population not undergoing ELVR.(870)"
+ },
+ {
+  "t": "p",
+  "x": "When preferences for medical treatment for patients with severe emphysema are elicited, the majority chose treatments with EBV over LVRS or continued medial therapy.(871) ELVR with EBV is clinically available and approved for treatment in many countries in the treatment of patients who have intact fissures or lack collateral ventilation.(862,872,873)"
+ },
+ {
+  "t": "p",
+  "x": "The following bronchoscopic lung volume reduction techniques do not depend upon the presence of intact fissures or absence of collateral ventilation."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "stents",
+  "x": "Airway bypass stents",
+  "pg": 89
+ },
+ {
+  "t": "p",
+  "x": "Airway bypass stents are transbronchial passages that are created through the walls of the central airways into the emphysematous parenchyma to facilitate the emptying of trapped gas. In a prospective randomized controlled clinical trial, patients had short term improvements, but no durable improvements were found in lung function, 6MWD or quality of life.(874)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "sealants",
+  "x": "Sealants",
+  "pg": 89
+ },
+ {
+  "t": "p",
+  "x": "A multicenter study examining the effects of a lung sealant to create lung reduction was discontinued prematurely; while the study reported significant benefits in some physiologic parameters, the intervention was associated with significant morbidity and mortality.(875)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "vapor",
+  "x": "Vapor ablation",
+  "pg": 89
+ },
+ {
+  "t": "p",
+  "x": "In a prospective RCT, targeted thermal vapor ablation of more diseased emphysematous segments to produce fibrosis and atelectasis resulted in clinically meaningful and statistically significant improvements in lung function and health status at 6 months. COPD exacerbation was the most common serious adverse event. Durability of these changes was subsequently reported at 12 months follow-up.(861,876) This therapy has limited clinical availability."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "coils",
+  "x": "Self-activating coils",
+  "pg": 89
+ },
+ {
+  "t": "p",
+  "x": "Multicenter trials have examined nitinol coils implanted into the lung compared to usual care on changes in 6MWD, lung function and health status in patients with advanced homogenous and heterogeneous emphysema. Studies reported an increase in 6MWD with coil treatment compared to control and smaller improvements in FEV1, and quality of life measured by SGRQ. (877-879) Patients with baseline residual volume > 200% predicted, emphysema score > 20% low attenuation area, and absence of airway disease are more likely to have clinically meaningful improvements in lung function and quality of life.(880) Major complications included pneumonia, pneumothorax, hemoptysis and exacerbations occurring more frequently in the coil group.(878) This therapy has limited clinical availability. Additional data are needed to define the optimal bronchoscopic lung volume technique to produce bronchoscopic lung volume reduction in patients who lack fissure integrity, or exhibit collateral ventilation, and to refine the procedure to reduce complications and improve longer term clinical outcomes.(878)"
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "sequential",
+  "x": "Sequential performance of LVRS or ELVR and lung transplantation",
+  "pg": 89
+ },
+ {
+  "t": "pg",
+  "n": 90
+ },
+ {
+  "t": "p",
+  "x": "Because COPD is a progressive disease, LVRS or ELVR may be followed by lung transplantation. Conversely, patients who undergo single lung transplantation may subsequently undergo LVRS or ELVR to treat the hyperinflated native lung. In patients with advanced emphysema who are hyperinflated, LVRS or ELVR might be effective treatments to either delay the need for lung transplantation or optimize the condition of patients who may eventually require lung transplantation.(881-883)In some patients following single lung transplantation, the performance of LVRS or ELVR to decrease native lung hyperinflation may improve lung function and performance status.(884-889) The incidence of postoperative bleeding requiring re-exploration and renal dysfunction requiring dialysis or the use of extracorporeal membrane oxygenation may be higher in patients undergoing lung transplantation following LVRS.(890,891) Previous ELVR has been reported to have no impact on morbidity or survival post subsequent lung transplantation but may affect microbial colonization.(891,892)"
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "airway",
+  "x": "Airway predominant treatments",
+  "pg": 90
+ },
+ {
+  "t": "p",
+  "x": "Abnormalities that predominantly involve the airways, such as excessive dynamic collapse of the large airways (tracheobronchomalacia) chronic bronchitis and frequent and severe exacerbations not responsive to optimal medical treatment pose significant clinical challenges."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "edac",
+  "x": "Excessive dynamic airway collapse",
+  "pg": 90
+ },
+ {
+  "t": "p",
+  "x": "Excessive dynamic airway collapse or tracheobronchomalacia is a disorder of the large airways where abnormal collapsibility occurs with expiration. Commons symptoms are dyspnea, cough and wheezing with inability to expectorate phlegm. In a cross-sectional analysis of smokers, the presence of excessive dynamic airway collapse observed on CT imaging was 5% and associated with worsened quality of life and more frequent and severe exacerbations.(893) Airway stenting and tracheoplasty may be beneficial in select patients.(894,895) Chronic bronchitis is a common and significant contributor to a worsening of patient’s symptoms of cough and sputum production and cause worsened quality of life and increased mortality. No specific medical intervention significantly and consistently alleviates chronic bronchitis. Newer interventions have been proposed to reduce mucus hypersecretion by eliminating airway goblet cell hyperplasia and submucosal glands."
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "cryospray",
+  "x": "Nitrogen cryospray",
+  "pg": 90
+ },
+ {
+  "t": "p",
+  "x": "Liquid nitrogen metered cryospray is delivered to the central airways and ablates the epithelium to a depth of 0.1 to 0.5 mm.(896) After treatment, rapid regeneration of normal epithelium occurs without scarring and may potentially treat chronic bronchitis.(897)"
+ },
+ {
+  "t": "p",
+  "x": "Another novel treatment for chronic bronchitis is rheoplasty, (898) which delivers short bursts of high frequency electrical energy to the airway epithelium targeting submucosal tissues and goblet cells to facilitate their replacement with healthier tissue. Ongoing Phase III RCTs are evaluating the efficacy of these therapies.(899,900)"
+ },
+ {
+  "t": "h",
+  "l": 4,
+  "id": "denervation",
+  "x": "Lung denervation",
+  "pg": 90
+ },
+ {
+  "t": "p",
+  "x": "Targeted lung denervation intends to disrupt parasympathetic nerve transmission to and from the lungs.(901,902)In patients with COPD, basal parasympathetic tone is elevated and increases acetylcholine levels and mucus production and airway contraction. The treatment uses a water-cooled catheter with radiofrequency energy to disrupt parasympathetic nerve transmission while protecting the airway surface.(902-905) A Phase III multicenter sham\u0002controlled RCT reported that lung denervation did not reduce the annualized rate of moderate and severe exacerbations compared to sham but did show an improvement in dyspnea and less decline in FVC and FEV1 and increase in residual volume. (906) Post-hoc analyses identified a subgroup with greater hyperinflation (residual volume ≥ 175% pred) and less emphysema (≤ 20% low attenuation area −950 HU) who had improvements in FEV1, CAAT™, mMRC, and TDI, together with a reduction in moderate and severe exacerbations. (906) A further study is planned in that subgroup."
+ },
+ {
+  "t": "pg",
+  "n": 91
+ },
+ {
+  "t": "h",
+  "l": 3,
+  "id": "transplant",
+  "x": "Lung transplantation",
+  "pg": 91
+ },
+ {
+  "t": "p",
+  "x": "Over 1,000 patients with COPD annually undergo lung transplantation, or about 30.6% of all patients that undergo transplantation.(907) Since implementation of the LAS scoring system, the numbers of patients undergoing lung transplantation for COPD has been exceeded by the numbers of patients receiving transplantation for interstitial lung diseases. Patients with COPD should be referred for consideration of lung transplantation when they have progressive disease despite maximal medical treatment, are not candidates for lung volume reduction surgery, have a BODE index of 5 to 6, a PaCO2 > 50 mmHg (6.6 kPa) and/or PaO2 < 60 mmHg (8 kPa) and FEV1 < 25%.(908) They should be considered for listing for lung transplantation when: the BODE index is ≥ 7; FEV1 is < 15% to 20%; they have had three or more severe exacerbations during the previous year; one severe exacerbation with hypercapnic respiratory failure; or have moderate to severe pulmonary hypertension. (908) In the last decade, lung transplant has been increasingly performed in patients of older age, higher BMI, prior chest surgery, poor nutritional status, prior evidence of chronic infection, cardiovascular disease, or extrapulmonary comorbid conditions.(909)"
+ },
+ {
+  "t": "p",
+  "x": "Lung transplantation in patients with COPD has been predominately associated with an improvement in quality of life, although not an increase in survival except for patients with COPD who have severe AATD or those severely impaired with high BODE scores.(832,910-916) The median survival following lung transplantation for COPD is 5.9 years.(907) Over 70% of lung transplants conducted in patients with COPD are double lung transplants; the remainder are single lung transplants.(917) Bilateral lung transplantation leads to longer survival in patients with COPD especially in those < 60 years of age.(918,919)"
+ },
+ {
+  "t": "pg",
+  "n": 92
+ },
+ {
+  "t": "p",
+  "x": "In general, lung transplantation has limited availability due to the shortage of donor organs and cost, thus single vs. double lung transplantation is balanced between individual patient factors vs. societal demands to increase the donor pool for eligible recipients.(920) The most frequent complications in patients with COPD after lung transplantation are acute rejection, bronchiolitis obliterans, opportunistic infections and lymphoproliferative disease.(921)"
+ }
+]
