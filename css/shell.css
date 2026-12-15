@@ -25,3 +25,17 @@ nav.tabs button[aria-current=page]{color:var(--color-accent-deep);font-weight:70
 .lead{color:var(--color-muted);margin:var(--space-xs) 0 var(--space-lg);font-size:var(--text-md);max-width:52ch}
 .panel{background:var(--color-surface);border:var(--rule-hair) solid var(--color-rule);border-radius:var(--radius-card)}
 
+
+/* màn hình khởi động: hiện ngay khi mở app, mờ đi khi nội dung đã sẵn sàng.
+   Nếu script lỗi, tự ẩn sau 5 giây để không che nội dung */
+.boot{position:fixed;inset:0;z-index:calc(var(--z-modal) + 50);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--space-md);
+  background:var(--color-paper);color:var(--color-ink);animation:boot-out 300ms var(--ease-out) 5s forwards;transition:opacity 360ms var(--ease-out),visibility 0s linear 360ms}
+.boot img{width:96px;height:96px;border-radius:24px;box-shadow:var(--shadow-lift);animation:boot-pop 620ms var(--ease-spring) both}
+.boot p{margin:0;font-size:var(--text-lg);font-weight:700;animation:boot-up 520ms var(--ease-out) 120ms both}
+.boot-bar{position:relative;width:120px;height:4px;border-radius:var(--radius-pill);background:var(--color-paper-2);overflow:hidden;animation:boot-up 520ms var(--ease-out) 220ms both}
+.boot-bar i{position:absolute;inset:0;width:40%;border-radius:inherit;background:var(--color-accent);animation:boot-run 1100ms var(--ease-ios) infinite}
+.boot.done{opacity:0;visibility:hidden}
+@keyframes boot-pop{from{opacity:0;transform:scale(.7)}}
+@keyframes boot-up{from{opacity:0;transform:translateY(8px)}}
+@keyframes boot-run{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
+@keyframes boot-out{to{opacity:0;visibility:hidden}}

@@ -4,6 +4,7 @@
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, rounded cards fit many readers; kept the GOLD figures as the cards' content and the peach summary card as the one thing this reader is known by */
 /* Hallmark · dismissed 19 · every remaining en dash is a numeric range in clinical notation (mMRC 0–1, 55–60 mmHg, trang 61–64); no dash is used as clause punctuation */
 /* Hallmark · dismissed F4 · the peach fill on the current bottom tab is a selection state, not a button; .btn.o is the white outlined secondary, so .btn is the one filled primary */
+/* Hallmark · dismissed 23 · .boot-bar i is the 48 by 4px running bar on the launch screen, not a viewport-scale fill */
 /* Hallmark · dismissed F7 · Dose sets 999 on tags; the round fills are number badges, page-number tags, level tags and the sheet handle, not boxes */
 /* user decision 2026-12-16: no prefers-reduced-motion fallback; app motion plays for everyone (Hallmark floor 27 stays a known fail) */
 /* Hallmark · waive 12 · spring only on the tab icon pop, tab indicator glide and button press; sheets, views and reveals use ease-out or the iOS curve · the user asked for motion that feels like a native mobile app */

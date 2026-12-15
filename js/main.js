@@ -40,6 +40,13 @@ $('#sheet').addEventListener('click', e => {
 // Dải chip lối tắt tới từng thẻ lưu đồ
 $('#chips').innerHTML = $$('#charts .card').map(c => '<a href="#' + c.id + '">' + esc(c.querySelector('h2').textContent) + '</a>').join('');
 
+// Ẩn màn hình khởi động khi nội dung đã dựng xong; giữ tối thiểu 0,5 giây để không nháy
+function bootDone() {
+  const b = $('#boot');
+  if (!b) return;
+  setTimeout(() => { b.classList.add('done'); setTimeout(() => b.remove(), 500); }, Math.max(0, 500 - performance.now()));
+}
+
 const load = f => fetch('data/' + f).then(r => { if (!r.ok) throw new Error(f + ': HTTP ' + r.status); return r.json(); });
 
 Promise.all(['ch3.json', 'ch3_vi.json', 'glossary.json'].map(load)).then(([b, v, g]) => {
@@ -54,8 +61,10 @@ Promise.all(['ch3.json', 'ch3_vi.json', 'glossary.json'].map(load)).then(([b, v,
   paintResume();
   route();
   initMotion();
+  bootDone();
 }).catch(err => {
   $('#doc').innerHTML = '<p>Không tải được nội dung (' + esc(err.message) + '). Hãy tải lại trang.</p>';
   route();
   initMotion();
+  bootDone();
 });
