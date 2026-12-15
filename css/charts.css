@@ -74,3 +74,6 @@ td:first-child{font-weight:600}
 .calc-rx{font-size:var(--text-md)}
 .calc-out .calc-g{animation:rise 360ms var(--ease-out) both}
 .calc-out p .cite{font-size:var(--text-sm);padding:var(--space-2xs) var(--space-sm)}
+.seg-sm{display:inline-flex;flex-wrap:nowrap}
+.seg-sm label{flex:none;min-width:0}
+.seg-sm span{min-height:40px;font-size:var(--text-sm)}

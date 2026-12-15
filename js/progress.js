@@ -11,6 +11,7 @@ function markSection() {
   }
   if (id === current) return;
   current = id;
+  if (id) store.set('lastSec', id);
   $$('#dToc a[aria-current]').forEach(a => a.removeAttribute('aria-current'));
   const a = id && $('#dToc a[href="#s-' + id + '"]');
   if (!a) return;

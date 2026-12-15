@@ -15,3 +15,12 @@ p{margin:0;text-wrap:pretty}
 .cap{margin:0 0 var(--space-2xs);font-size:var(--text-sm);color:var(--color-muted)}
 .num{font-variant-numeric:tabular-nums}
 @media (min-width:48rem){.wrap{padding:0 var(--space-lg)}}
+
+/* cảm giác app: không ô xanh khi chạm, không bôi đen chữ trên nút, không nảy cả trang khi kéo quá đầu hoặc cuối */
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;overscroll-behavior-y:none}
+a,button,label,summary{touch-action:manipulation}
+button,nav,label,summary,.chips,.seg,.sa,.toclist small,kbd{-webkit-user-select:none;user-select:none}
+a,button,img,svg{-webkit-touch-callout:none}
+/* mở như app trên iPhone: thanh trạng thái trong suốt nên chừa vùng tai thỏ */
+header{padding-top:env(safe-area-inset-top)}
+.drawer{padding-top:env(safe-area-inset-top)}

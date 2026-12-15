@@ -27,3 +27,15 @@
 .toclist .l2{font-weight:600}
 .toclist .l3{padding-left:var(--space-xl);font-size:var(--text-sm);color:var(--color-ink-2)}
 .note{font-size:var(--text-sm);color:var(--color-muted);margin:var(--space-xl) 0 0;padding:var(--space-sm) var(--space-md);background:var(--color-paper-2);border-radius:var(--radius-input);max-width:60ch}
+
+/* đọc tiếp: thẻ đưa về đúng mục đang đọc dở */
+.resume{display:flex;align-items:center;gap:var(--space-sm);margin-top:var(--space-lg);padding:var(--space-sm) var(--space-md);border-radius:var(--radius-card);background:var(--color-accent-soft);color:var(--color-ink);text-decoration:none;min-height:56px}
+.resume[hidden]{display:none}
+.resume svg{width:22px;height:22px;flex:none;stroke:var(--color-accent-deep);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.resume span{min-width:0;flex:1}
+.resume b{display:block;font-size:var(--text-sm);color:var(--color-accent-deep)}
+.resume small{font-size:var(--text-sm);color:var(--color-muted);flex:none}
+.resume:active{transform:scale(.98)}
+.cover-acts{display:flex;flex-wrap:wrap;gap:var(--space-xs);margin-top:var(--space-lg)}
+.cover-acts .go-quiz{margin-top:0}
+.cover-acts [hidden]{display:none}
