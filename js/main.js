@@ -8,6 +8,9 @@ import { renderDoc, tocHTML, initReader } from './reader.js';
 import { initSearch, goResult } from './search.js';
 import { initSettings } from './settings.js';
 import { initProgress } from './progress.js';
+import { initChat } from './chat.js';
+import { initQuiz } from './quiz.js';
+import { initMotion } from './motion.js';
 
 applyPrefs();
 initOverlays();
@@ -17,6 +20,8 @@ initSearch();
 initSettings();
 initGlossaryView();
 initProgress();
+initChat();
+initQuiz();
 $('#bToc').onclick = openDrawer;
 
 // Nút trong bottom sheet: [data-close] đóng, [data-go] mở một kết quả tìm kiếm
@@ -40,7 +45,9 @@ Promise.all(['ch3.json', 'ch3_vi.json', 'glossary.json'].map(load)).then(([b, v,
   renderDoc();
   renderGl();
   route();
+  initMotion();
 }).catch(err => {
   $('#doc').innerHTML = '<p>Không tải được nội dung (' + esc(err.message) + '). Hãy tải lại trang.</p>';
   route();
+  initMotion();
 });

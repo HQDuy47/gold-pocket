@@ -14,6 +14,7 @@ export function openDrawer() {
 export function closeAll() {
   $('#sheet').classList.remove('on');
   $('#drawer').classList.remove('on');
+  $('#chat').classList.remove('on');
   $('#scrim').classList.remove('on');
   $$('.tx.sel').forEach(x => x.classList.remove('sel'));
 }

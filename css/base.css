@@ -15,4 +15,3 @@ p{margin:0;text-wrap:pretty}
 .cap{margin:0 0 var(--space-2xs);font-size:var(--text-sm);color:var(--color-muted)}
 .num{font-variant-numeric:tabular-nums}
 @media (min-width:48rem){.wrap{padding:0 var(--space-lg)}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

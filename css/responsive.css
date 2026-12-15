@@ -6,12 +6,12 @@
   body{padding-bottom:0}
 
   header .wrap{max-width:var(--wide);padding-inline:var(--space-lg)}
-  header .tt{flex:0 1 auto;max-width:calc(50% - 240px)}
+  header .tt{flex:0 1 auto;max-width:calc(50% - 290px)}
   header .wrap::after{content:"";flex:1}
-  header #bSearch{order:2}
+  header #bChat,header #bSearch{order:2}
   header #bSet{order:3}
 
-  nav.tabs{top:0;bottom:auto;left:50%;right:auto;width:440px;height:60px;padding:0;margin-left:-220px;background:transparent;border-top:0;z-index:calc(var(--z-sticky) + 1);align-items:center}
+  nav.tabs{top:0;bottom:auto;left:50%;right:auto;width:540px;height:60px;padding:0;transform:translateX(-50%);background:transparent;border-top:0;z-index:calc(var(--z-sticky) + 1);align-items:center}
   nav.tabs button{height:40px;flex-direction:row;gap:var(--space-xs);font-size:var(--text-sm);border-radius:var(--radius-input)}
   nav.tabs button svg{width:18px;height:18px}
   nav.tabs button:hover{background:var(--color-paper-2)}

@@ -1,11 +1,19 @@
 import { $$, store } from './util.js';
 import { closeAll } from './sheet.js';
 
-const views = ['summary', 'read', 'charts', 'gloss'];
+const views = ['summary', 'read', 'charts', 'gloss', 'quiz'];
+
+export { views };
 
 export function show(v, noScroll) {
   if (!views.includes(v)) v = 'summary';
-  $$('.view').forEach(x => x.classList.toggle('on', x.id === v));
+  // Hướng trượt theo vị trí tab: tab bên phải trượt vào từ phải, như app di động
+  const prev = views.indexOf((document.querySelector('.view.on') || {}).id), next = views.indexOf(v);
+  $$('.view').forEach(x => {
+    x.classList.toggle('on', x.id === v);
+    if (x.id === v && prev !== next) x.dataset.dir = prev < 0 ? '' : next > prev ? 'r' : 'l';
+  });
+  if (prev >= 0 && prev !== next && navigator.vibrate) navigator.vibrate(8);
   $$('nav.tabs button').forEach(b => b.dataset.v === v ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   store.set('view', v);
   if (!noScroll) window.scrollTo(0, v === 'read' ? store.get('scroll', 0) : 0);

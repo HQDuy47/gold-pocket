@@ -1,0 +1,92 @@
+[
+  {
+    "q": "Thuốc khởi đầu cho nhóm A?",
+    "k": "nhom a khoi dau group a gian phe quan bronchodilator",
+    "a": "Nhóm A: dùng **một thuốc giãn phế quản** (ngắn hoặc dài), chọn theo hiệu quả trên khó thở.\n- Ưu tiên thuốc **tác dụng dài** nếu có sẵn và chi trả được, trừ khi chỉ khó thở rất thỉnh thoảng.\n- Tiếp tục nếu ghi nhận có lợi.\n- Mọi nhóm đều kê thêm thuốc giãn phế quản tác dụng ngắn để cắt cơn. [s-initial] (tr. 64)"
+  },
+  {
+    "q": "Thuốc khởi đầu cho nhóm B?",
+    "k": "nhom b khoi dau group b laba lama",
+    "a": "Nhóm B: khởi đầu bằng **LABA+LAMA** (nếu không vướng về thuốc sẵn có, chi phí, tác dụng phụ).\n- Nếu LABA+LAMA không phù hợp: dùng LABA hoặc LAMA đơn, không có bằng chứng ưu tiên nhóm nào; chọn theo cảm nhận giảm triệu chứng của người bệnh.\n- Tìm và điều trị bệnh đồng mắc vì hay góp phần gây triệu chứng. [s-initial] (tr. 64)"
+  },
+  {
+    "q": "Thuốc khởi đầu cho nhóm E?",
+    "k": "nhom e khoi dau group e dot cap exacerbation laba lama ics triple",
+    "a": "Nhóm E: ưu tiên **LABA+LAMA**.\n- Cân nhắc **LABA+LAMA+ICS** ngay từ đầu nếu bạch cầu ái toan (BCAT) **≥ 300/µL**.\n- **Không khuyến khích LABA+ICS**; nếu có chỉ định ICS thì LABA+LAMA+ICS tốt hơn.\n- Có hen kèm theo: điều trị như hen, **bắt buộc có ICS**. [s-initial] (tr. 64)"
+  },
+  {
+    "q": "Khi nào thêm ICS?",
+    "k": "ics corticoid hit them ics eosinophil bach cau ai toan bcat triple ba thuoc",
+    "a": "Khi theo dõi, người bệnh **có đợt cấp vừa hoặc nặng dù đang dùng LABA+LAMA**: chuyển lên **LABA+LAMA+ICS**.\n- Có thể có lợi khi BCAT **≥ 100/µL**; BCAT càng cao, đáp ứng càng rõ.\n- Ở nhóm E mới chẩn đoán, cân nhắc ba thuốc ngay từ đầu nếu BCAT **≥ 300/µL**. [s-followup] (tr. 65) [s-initial]"
+  },
+  {
+    "q": "Khi nào ngừng ICS?",
+    "k": "ngung ics bo ics giam bac de-escalation withdraw viem phoi pneumonia",
+    "a": "Không rút ICS khỏi LABA+LAMA+ICS, **trừ khi**:\n- ICS được bắt đầu không đúng chỉ định;\n- không đáp ứng với ICS;\n- tác dụng phụ đáng kể, hoặc **viêm phổi nặng hay tái phát**.\nNếu BCAT **≥ 300/µL**, giảm bậc dễ gây đợt cấp hơn. Cân nhắc lợi hại trước khi ngừng. [s-followup] (tr. 65)"
+  },
+  {
+    "q": "Vẫn khó thở dù đã dùng LABA+LAMA?",
+    "k": "kho tho dyspnea van kho tho khong cai thien ensifentrine theo doi",
+    "a": "Nếu thêm thuốc giãn phế quản thứ hai mà không đỡ khó thở:\n- Cân nhắc **đổi dụng cụ hít hoặc đổi hoạt chất** cùng nhóm.\n- Bắt đầu hoặc tăng điều trị không dùng thuốc, như **phục hồi chức năng hô hấp**.\n- Cân nhắc thêm **ensifentrine** nếu có.\n- Luôn kiểm tra kỹ thuật hít, tuân thủ và nguyên nhân khó thở khác ngoài COPD. [s-followup] (tr. 65)"
+  },
+  {
+    "q": "Vẫn đợt cấp dù đã dùng ba thuốc?",
+    "k": "van dot cap exacerbation azithromycin roflumilast dupilumab mepolizumab sinh hoc biologic",
+    "a": "Đang LABA+LAMA+ICS (hoặc BCAT < 100/µL) mà vẫn đợt cấp, có thể cân nhắc:\n- BCAT **≥ 300/µL**: thêm **dupilumab** (nếu viêm phế quản mạn) hoặc **mepolizumab** (có hoặc không viêm phế quản mạn).\n- Người **không còn hút thuốc**: thêm **azithromycin** (cân nhắc nguy cơ vi khuẩn kháng thuốc).\n- **FEV1 < 50%**, triệu chứng viêm phế quản mạn và từng có đợt cấp nặng: thêm **roflumilast**. [s-followup] (tr. 65)"
+  },
+  {
+    "q": "Đang dùng LABA+ICS thì xử trí sao?",
+    "k": "laba ics dang dung laba+ics chuyen doi",
+    "a": "COPD không có đặc điểm hen, đang ổn với LABA+ICS: **có thể tiếp tục**. Nếu:\n- **Còn đợt cấp**: lên LABA+LAMA+ICS nếu BCAT **≥ 100/µL**, hoặc đổi sang LABA+LAMA nếu BCAT **< 100/µL**.\n- **Triệu chứng nhiều**: đổi sang LABA+LAMA hoặc LABA+LAMA+ICS tùy đáp ứng trước đó với ICS. [s-laba-ics] (tr. 69)"
+  },
+  {
+    "q": "Chỉ định oxy dài hạn (LTOT)?",
+    "k": "oxy oxygen ltot thieu oxy pao2 sao2 ha oxy mau",
+    "a": "LTOT cho COPD ổn định khi:\n- **PaO2 ≤ 55 mmHg** (7,3 kPa) hoặc **SaO2 ≤ 88%**, có hoặc không tăng CO2, xác nhận **2 lần trong 3 tuần**; hoặc\n- **PaO2 55 đến 60 mmHg** (7,3 đến 8,0 kPa) hoặc SaO2 88% **kèm** tăng áp phổi, phù ngoại biên (suy tim) hoặc đa hồng cầu (Hct > 55%).\nThở oxy 24 giờ/ngày không tốt hơn 15 giờ/ngày. Giảm bão hòa mức vừa (nghỉ hoặc gắng sức): LTOT không kéo dài sống còn. [s-oxygen] (tr. 76)"
+  },
+  {
+    "q": "Bệnh nhân thở oxy đi máy bay được không?",
+    "k": "may bay air travel bay di may bay",
+    "a": "Phần lớn người đang LTOT đi máy bay an toàn; nên giữ **PaO2 trên máy bay ≥ 50 mmHg** (6,7 kPa).\n- Người thiếu oxy vừa đến nặng ở mặt đất: thường đạt được với oxy **3 L/phút qua gọng mũi** hoặc **Venturi 31%**.\n- SpO2 nghỉ **> 95%** và SpO2 khi đi bộ 6 phút **> 84%**: có thể bay mà không cần đánh giá thêm. [s-oxygen] (tr. 76)"
+  },
+  {
+    "q": "Khi nào thở máy không xâm nhập (NIV) tại nhà?",
+    "k": "niv thong khi khong xam nhap tho may nppv cpap tang co2 hypercapnia ngung tho khi ngu",
+    "a": "- **Tăng CO2 kéo dài** (PaCO2 > 53 mmHg) 2 đến 4 tuần sau khi ra viện vì đợt cấp: thêm **NIV tại nhà** vào oxy kéo dài thời gian tới tái nhập viện hoặc tử vong.\n- Tăng CO2 ban ngày rõ và mới nhập viện: NIV dài hạn có thể có ích.\n- COPD kèm **ngưng thở khi ngủ tắc nghẽn**: chỉ định rõ **CPAP**, cải thiện sống còn và giảm nhập viện. [s-ventilation] (tr. 78)"
+  },
+  {
+    "q": "Người COPD cần tiêm những vắc xin nào?",
+    "k": "vac xin vaccine tiem chung cum influenza phe cau pneumococcal pcv20 pcv21 rsv covid tdap zona",
+    "a": "Tiêm đủ theo hướng dẫn địa phương:\n- **Cúm** hằng năm.\n- **Phế cầu**: khuyến cáo **PCV20 hoặc PCV21**.\n- **RSV**: mọi người **≥ 75 tuổi**; từ **50 đến 74 tuổi** nếu có bệnh phổi hoặc tim mạn.\n- **COVID-19** theo khuyến cáo quốc gia.\n- **Tdap** nếu chưa tiêm lúc vị thành niên, và **zona** thường quy. [s-vaccines] (tr. 57) [s-pneumo] [s-rsv] [s-other-vaccines]"
+  },
+  {
+    "q": "Cai thuốc lá hiệu quả nhất bằng cách nào?",
+    "k": "cai thuoc la hut thuoc smoking nicotine thuoc la dien tu e-cigarette fagerstrom",
+    "a": "Cai thuốc là can thiệp **thay đổi diễn tiến bệnh mạnh nhất**.\n- Hiệu quả nhất: **kết hợp tư vấn và thuốc** (thay thế nicotine, thuốc cai).\n- Đánh giá mức lệ thuộc nicotine: hút trong **30 phút sau khi thức dậy**, hút ban đêm, **≥ 20 điếu/ngày**, Fagerström 7 đến 10 là lệ thuộc cao.\n- **Chưa có bằng chứng** thuốc lá điện tử hiệu quả và an toàn để cai. [s-smoking] (tr. 53) [s-key-points]"
+  },
+  {
+    "q": "Phục hồi chức năng hô hấp kéo dài bao lâu?",
+    "k": "phuc hoi chuc nang ho hap rehabilitation tap luyen exercise rehab",
+    "a": "- Hiệu quả tối ưu với chương trình **6 đến 8 tuần**; kéo dài tới 12 tuần không thêm lợi ích.\n- Tập có giám sát **ít nhất 2 lần/tuần** (sức bền, ngắt quãng, sức cơ; cả tay, chân và đi bộ).\n- Khuyến khích mạnh cho **nhóm B và E** (gánh nặng triệu chứng cao, nguy cơ đợt cấp). [s-rehab] (tr. 74)"
+  },
+  {
+    "q": "Chọn dụng cụ hít thế nào?",
+    "k": "dung cu hit inhaler binh hit ky thuat hit device",
+    "a": "- Đang dùng đúng dụng cụ cũ: kê thuốc mới **trong cùng loại dụng cụ**.\n- Chọn theo thuốc sẵn có, đặc điểm dụng cụ, khả năng và ý muốn người bệnh; quyết định chung giữa bác sĩ và người bệnh.\n- **Không đổi dụng cụ hàng loạt** vì chi phí mà không hướng dẫn lại (làm tăng dùng prednisolone và nhập viện).\n- Hướng dẫn trực tiếp và **kiểm tra kỹ thuật hít mỗi lần tái khám**. [s-inhaler-choice] (tr. 71)"
+  },
+  {
+    "q": "Điều trị nào giảm tử vong?",
+    "k": "tu vong mortality giam tu vong song con survival",
+    "a": "Theo chương 3, các biện pháp có bằng chứng giảm tử vong gồm:\n- **Phối hợp ba thuốc hít cố định (LABA+LAMA+ICS)** ở người có triệu chứng và tiền sử đợt cấp thường xuyên hoặc nặng (IMPACT, ETHOS).\n- **Cai thuốc lá**.\n- **Phục hồi chức năng hô hấp** bắt đầu trong lúc nằm viện hoặc trong 4 tuần sau ra viện.\n- **LTOT** khi thiếu oxy nặng lúc nghỉ.\n- **NIV** ở người tăng CO2 rõ.\n- **Phẫu thuật giảm thể tích phổi** ở nhóm chọn lọc (khí phế thũng thùy trên, khả năng gắng sức thấp) và **ghép phổi**.\nXem bảng đầy đủ: [s-mortality] [s-mort-nonpharma] [s-mort-pharma] (tr. 81)"
+  },
+  {
+    "q": "Khi nào chuyển ghép phổi?",
+    "k": "ghep phoi lung transplant transplantation bode",
+    "a": "**Chuyển khám** ghép phổi khi bệnh tiến triển dù điều trị tối đa, không phù hợp phẫu thuật giảm thể tích phổi, **BODE 5 đến 6**, PaCO2 > 50 mmHg và/hoặc PaO2 < 60 mmHg, và **FEV1 < 25%**.\n**Đưa vào danh sách** khi: BODE **≥ 7**; FEV1 < 15 đến 20%; **≥ 3 đợt cấp nặng** năm qua; một đợt cấp nặng có suy hô hấp tăng CO2; hoặc tăng áp phổi vừa đến nặng. [s-transplant] (tr. 91)"
+  },
+  {
+    "q": "Giảm khó thở ở COPD giai đoạn cuối?",
+    "k": "giam nhe palliative kho tho giai doan cuoi morphine opioid quat",
+    "a": "- Nền tảng: thuốc giãn phế quản, giáo dục tự quản (kỹ thuật thở), phục hồi chức năng.\n- Có thể giảm khó thở: **opioid**, kích thích điện thần kinh cơ, rung thành ngực, **quạt thổi vào mặt**.\n- Oxy có thể có ích cả khi không thiếu oxy; NIV giúp giảm khó thở ban ngày ở ca nặng.\n- **Không có bằng chứng** benzodiazepine có lợi. [s-pall-dyspnea] (tr. 82)"
+  }
+]

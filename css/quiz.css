@@ -1,0 +1,58 @@
+/* quiz: one question at a time, answers as big tappable rows */
+.qz{margin-top:var(--space-lg);max-width:640px}
+.qz-start p,.qz-end p{margin-bottom:var(--space-sm);max-width:52ch}
+.qz-start .btn,.qz-end .btn{margin-top:var(--space-xs)}
+
+.qz-bar{display:flex;gap:var(--space-md);align-items:baseline;font-size:var(--text-sm);color:var(--color-muted);font-variant-numeric:tabular-nums}
+.qz-bar span:first-child{color:var(--color-ink);font-weight:600}
+.qz-streak{margin-left:auto;color:var(--color-accent-deep);font-weight:600}
+.qz-prog{height:4px;background:var(--color-paper-2);border-radius:var(--radius-pill);overflow:hidden;margin:var(--space-xs) 0 var(--space-lg)}
+.qz-prog i{display:block;height:100%;background:var(--color-accent);transform-origin:left;transition:transform var(--dur-short) var(--ease-out)}
+.qz-q{font-size:var(--text-xl);line-height:1.35;margin-bottom:var(--space-md)}
+
+.qz-opts{list-style:none;padding:0;margin:0;display:grid;gap:var(--space-xs)}
+.qz-opts button{width:100%;display:flex;gap:var(--space-sm);align-items:center;text-align:left;min-height:56px;padding:var(--space-xs) var(--space-md);border-radius:var(--radius-input);background:var(--color-surface);border:var(--rule-hair) solid var(--color-rule);color:var(--color-ink);font-size:var(--text-md);transition:background-color var(--dur-micro) var(--ease-out),border-color var(--dur-micro) var(--ease-out),transform var(--dur-micro) var(--ease-out)}
+.qz-opts button:hover:not([aria-disabled]){border-color:var(--color-accent);background:var(--color-paper)}
+.qz-opts button:active:not([aria-disabled]){transform:scale(.99)}
+.qz-opts button[aria-disabled]{cursor:default;background:var(--color-paper);color:var(--color-muted)}
+.qz-opts kbd{flex:none;width:28px;height:28px;display:grid;place-items:center;border-radius:var(--radius-pill);background:var(--color-paper-2);font:600 var(--text-sm)/1 var(--font-body);color:var(--color-muted)}
+.qz-opts button.ok{border-color:var(--color-ok);background:var(--color-ok-soft);color:var(--color-ink)}
+.qz-opts button.ok kbd{background:var(--color-ok);color:var(--color-surface)}
+.qz-opts button.no{border-color:var(--color-accent);background:var(--color-accent-soft);color:var(--color-ink)}
+.qz-opts button.no kbd{background:var(--color-accent);color:var(--color-accent-ink)}
+
+.qz-fb:empty{display:none}
+.qz-fb{scroll-margin-bottom:calc(var(--space-2xl) + var(--space-md) + env(safe-area-inset-bottom));margin-top:var(--space-lg);padding-top:var(--space-md);border-top:var(--rule-hair) solid var(--color-rule)}
+.qz-fb p{margin-bottom:var(--space-sm);max-width:60ch}
+.qz-verdict{font-weight:700;font-size:var(--text-lg)}
+.qz-verdict.ok{color:var(--color-ok)}
+.qz-verdict.no{color:var(--color-accent-deep)}
+
+.qz-score{font-size:3.5rem;line-height:1;font-weight:700;color:var(--color-muted);margin-bottom:var(--space-sm)}
+.qz-score b{color:var(--color-accent-deep)}
+.qz-h{font-size:var(--text-lg);margin:var(--space-xl) 0 var(--space-sm)}
+.qz-rev{list-style:none;padding:0;margin:0}
+.qz-rev li{padding:var(--space-sm) 0;border-top:var(--rule-hair) solid var(--color-rule)}
+.qz-rev p+p{margin-top:var(--space-3xs)}
+.qz-ans{color:var(--color-ink-2);font-size:var(--text-sm)}
+
+/* the source link reuses the chat's pill */
+.qz .cite{font-size:var(--text-xs);font-weight:600;color:var(--color-accent-deep);background:var(--color-paper-2);border-radius:var(--radius-pill);padding:1px var(--space-2xs);white-space:nowrap}
+.qz .cite:hover{background:var(--color-accent-soft);text-decoration:none}
+
+
+/* motion: transform and opacity only */
+@keyframes qz-in{from{opacity:0;transform:translateY(10px)}}
+@keyframes qz-pop{40%{transform:scale(1.025)}}
+@keyframes qz-shake{20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
+@keyframes qz-bump{40%{transform:scale(1.3)}}
+.qz-q,.qz-opts li,.qz-start,.qz-end,.qz-rev li{animation:qz-in 450ms var(--ease-out) both}
+.qz-opts li{animation-delay:calc(var(--d) * 70ms)}
+.qz-opts button.ok{animation:qz-pop 500ms var(--ease-out)}
+.qz-opts button.no{animation:qz-shake 530ms ease-in-out}
+.qz-fb{animation:qz-in 390ms var(--ease-out) both}
+.qz-pts{display:inline-block}
+.qz-pts.bump{animation:qz-bump 500ms var(--ease-out);color:var(--color-ok);font-weight:600}
+.qz-streak{animation:qz-in 340ms var(--ease-out) both}
+.qz-end .qz-score{animation:qz-pop 700ms var(--ease-out) 280ms}
+.qz-rev li:nth-child(2){animation-delay:80ms}.qz-rev li:nth-child(3){animation-delay:170ms}.qz-rev li:nth-child(n+4){animation-delay:250ms}

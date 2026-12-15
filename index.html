@@ -17,7 +17,10 @@
 <link rel="stylesheet" href="css/charts.css">
 <link rel="stylesheet" href="css/glossary.css">
 <link rel="stylesheet" href="css/overlays.css">
+<link rel="stylesheet" href="css/chat.css">
+<link rel="stylesheet" href="css/quiz.css">
 <link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/motion.css">
 </head>
 <body>
 
@@ -25,6 +28,7 @@
  <div class="wrap">
   <button class="ib" id="bToc" aria-label="Mục lục"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button>
   <div class="tt"><b id="hTitle">GOLD 2026 · Chương 3</b><small id="hSub">Dự phòng và điều trị COPD</small></div>
+  <button class="ib" id="bChat" aria-label="Hỏi nhanh"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></button>
   <button class="ib" id="bSearch" aria-label="Tìm kiếm"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
   <button class="ib" id="bSet" aria-label="Cài đặt hiển thị"><svg viewBox="0 0 24 24"><path d="M4 18 9 6l5 12M5.6 14h6.8M15 18l3-7 3 7M15.8 16h4.4"/></svg></button>
  </div>
@@ -36,6 +40,7 @@
  <button data-v="read"><svg viewBox="0 0 24 24"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/></svg>Đọc</button>
  <button data-v="charts"><svg viewBox="0 0 24 24"><path d="M9 3h6v5H9zM4 16h6v5H4zM14 16h6v5h-6zM12 8v4M7 12h10M7 12v4M17 12v4"/></svg>Lưu đồ</button>
  <button data-v="gloss"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2zM20 19v2H6M9 7h7M9 11h5"/></svg>Từ điển</button>
+ <button data-v="quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg>Ôn tập</button>
 </nav>
 
 <main>
@@ -254,10 +259,24 @@
  <div class="cnt" id="gcnt"></div>
  <ul class="gl panel" id="gl"></ul>
 </div></section>
+
+<section class="view" id="quiz"><div class="wrap">
+ <h1>Ôn tập trắc nghiệm</h1>
+ <div class="qz" id="qz"><p class="cap">Đang tải câu hỏi…</p></div>
+</div></section>
 </main>
 
 <div class="scrim" id="scrim"></div>
 <aside class="drawer" id="drawer" aria-label="Mục lục"><h2>Mục lục chương 3</h2><ul class="toclist" id="dToc"></ul></aside>
+<section class="sheet chat" id="chat" role="dialog" aria-modal="true" aria-labelledby="chatH">
+  <div class="grab"></div>
+  <div class="chat-top"><h3 id="chatH">Hỏi đáp nhanh</h3><button class="ib" data-close aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="chat-log" id="chatLog" aria-live="polite">
+    <p class="chat-hint">Chọn một câu hỏi, hoặc gõ từ khóa (có dấu hay không dấu đều được). Câu trả lời soạn sẵn từ chương 3, kèm link tới mục gốc để đối chiếu.</p>
+    <div id="chatTry"></div>
+  </div>
+  <form class="chat-form" id="chatForm"><input class="inp" id="chatQ" type="search" placeholder="Ví dụ: oxy, nhóm E, vắc xin" autocomplete="off" maxlength="200" required><button class="btn" id="chatSend">Gửi</button></form>
+</section>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true"><div class="grab"></div><div id="sheetBody"></div></div>
 
 <script type="module" src="js/main.js"></script>
