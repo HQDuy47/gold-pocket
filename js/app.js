@@ -73,7 +73,20 @@ function initSW() {
   }).catch(() => {});
 }
 
+// ---------- Lên đầu trang ----------
+function initTop() {
+  const b = $('#toTop');
+  if (!b) return;
+  let tk = 0;
+  const upd = () => { tk = 0; b.hidden = scrollY < innerHeight * 1.5; };
+  addEventListener('scroll', () => { if (!tk) tk = requestAnimationFrame(upd); }, { passive: true });
+  addEventListener('hashchange', () => requestAnimationFrame(upd));
+  b.onclick = () => { scrollTo({ top: 0, behavior: 'smooth' }); if (navigator.vibrate) navigator.vibrate(5); };
+  upd();
+}
+
 export function initApp() {
+  initTop();
   initSW();
   addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; paintInstall(); });
   addEventListener('appinstalled', () => { deferred = null; paintInstall(); });

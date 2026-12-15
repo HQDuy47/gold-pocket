@@ -39,3 +39,15 @@ nav.tabs button[aria-current=page]{color:var(--color-accent-deep);font-weight:70
 @keyframes boot-up{from{opacity:0;transform:translateY(8px)}}
 @keyframes boot-run{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
 @keyframes boot-out{to{opacity:0;visibility:hidden}}
+
+/* nút lên đầu trang: hiện khi đã cuộn xa, nằm trên thanh tab */
+.totop{position:fixed;right:var(--space-md);bottom:calc(var(--space-2xl) + var(--space-lg) + env(safe-area-inset-bottom));z-index:var(--z-sticky);
+  width:48px;height:48px;border-radius:var(--radius-pill);display:grid;place-items:center;background:var(--color-surface);color:var(--color-ink);
+  border:var(--rule-hair) solid var(--color-rule);box-shadow:var(--shadow-lift);transition:transform 220ms var(--ease-out),opacity 260ms var(--ease-out),background-color var(--dur-micro) var(--ease-out)}
+.totop[hidden]{display:none}
+@starting-style{.totop{opacity:0;transform:translateY(12px) scale(.8)}}
+.totop svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.totop:hover{background:var(--color-paper-2)}
+.totop:active{transform:scale(.9)}
+body:has(#upd) .totop{bottom:calc(var(--space-2xl) * 2 + var(--space-lg) + env(safe-area-inset-bottom))}
+@media (min-width:64rem){.totop{right:var(--space-lg);bottom:var(--space-lg)}body:has(#upd) .totop{bottom:calc(var(--space-2xl) + var(--space-lg))}}

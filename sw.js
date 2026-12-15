@@ -1,5 +1,5 @@
 // Dùng không cần mạng: có mạng thì lấy bản mới rồi cất vào bộ nhớ đệm; mất mạng thì trả bản đã cất.
-const CACHE = 'gold-pocket-v4';
+const CACHE = 'gold-pocket-v5';
 // shortcut: danh sách file viết tay; thêm file css, js, data mới thì thêm vào đây, nếu không file đó chỉ có khi mở lúc có mạng
 const SHELL = [
   './',
