@@ -33,6 +33,6 @@ body.noref sup.r{display:none}
 body.nog .g{text-decoration:none;cursor:auto}
 body.nog .g:hover{background:none}
 mark{background:var(--color-flash);color:inherit;border-radius:3px}
-.figref{display:inline-flex;align-items:center;margin:0 0 var(--space-md);min-height:40px;padding:0 var(--space-md);border-radius:var(--radius-pill);background:var(--color-surface);box-shadow:var(--shadow-card);font-size:var(--text-sm);font-weight:600;color:var(--color-accent-deep);text-decoration:none;transition:transform var(--dur-micro) var(--ease-out)}
-.figref:hover{text-decoration:none;transform:translateY(-1px)}
-.figref:active{transform:translateY(1px)}
+.figref{display:inline-flex;align-items:center;margin:0 0 var(--space-md);min-height:44px;font-size:var(--text-sm);font-weight:600;color:var(--color-accent-deep);text-decoration:underline;text-decoration-color:color-mix(in oklab,var(--color-accent) 45%,transparent);text-underline-offset:.25em}
+.figref:hover{text-decoration-color:var(--color-accent)}
+.figref:active{color:var(--color-accent)}

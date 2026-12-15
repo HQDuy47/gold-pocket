@@ -1,0 +1,65 @@
+/* Desktop web. Mobile stays as the other files draw it; these rules only widen it. */
+
+/* ≥ 1024px: tabs move into the top bar, list screens go two-up */
+@media (min-width:64rem){
+  :root{--wide:1120px}
+  body{padding-bottom:0}
+
+  header .wrap{max-width:var(--wide);padding-inline:var(--space-lg)}
+  header .tt{flex:0 1 auto;max-width:calc(50% - 240px)}
+  header .wrap::after{content:"";flex:1}
+  header #bSearch{order:2}
+  header #bSet{order:3}
+
+  nav.tabs{top:0;bottom:auto;left:50%;right:auto;width:440px;height:60px;padding:0;margin-left:-220px;background:transparent;border-top:0;z-index:calc(var(--z-sticky) + 1);align-items:center}
+  nav.tabs button{height:40px;flex-direction:row;gap:var(--space-xs);font-size:var(--text-sm);border-radius:var(--radius-input)}
+  nav.tabs button svg{width:18px;height:18px}
+  nav.tabs button:hover{background:var(--color-paper-2)}
+  nav.tabs button[aria-current=page]{background:var(--color-paper-2)}
+
+  .view>.wrap{padding-top:var(--space-xl);padding-bottom:var(--space-2xl)}
+  #summary>.wrap,#charts>.wrap,#gloss>.wrap{max-width:var(--wide)}
+
+  /* summary: key points left, contents right */
+  #summary>.wrap{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);column-gap:var(--space-xl);align-items:start}
+  #summary .cover{grid-column:1;grid-row:1}
+  #summary .note{grid-column:2;grid-row:1;align-self:end;margin:0 0 var(--space-lg)}
+  #summary .ov{grid-column:1;grid-row:2 / span 2}
+  #summary .sec-h{grid-column:2;grid-row:2;margin:0 0 var(--space-sm);font-size:var(--text-lg)}
+  #summary>.wrap{grid-template-rows:auto auto 1fr}
+  #summary #sToc{grid-column:2;grid-row:3}
+  .cover h1{font-size:2.5rem}
+
+  /* charts: the index becomes a sticky list on the left, cards read in one column in its order */
+  #charts>.wrap{display:grid;grid-template-columns:220px minmax(0,1fr);column-gap:var(--space-xl);align-items:start}
+  #charts h1,#charts .lead,#charts .card{grid-column:2}
+  #charts .lead{max-width:60ch}
+  .chips{grid-column:1;grid-row:1 / span 30;position:sticky;top:84px;flex-direction:column;gap:0;overflow:visible;margin:0;padding:0;border-left:var(--rule-hair) solid var(--color-rule)}
+  .chips a{border:0;border-radius:0 var(--radius-input) var(--radius-input) 0;min-height:36px;padding:var(--space-2xs) var(--space-sm);font-weight:400;color:var(--color-ink-2);white-space:normal;line-height:1.35}
+  .chips a:hover{background:var(--color-paper-2);color:var(--color-ink)}
+
+  /* glossary: search beside the count, terms in two columns */
+  #gloss .inp{max-width:560px}
+  .gl{columns:2;column-gap:var(--space-xl)}
+  .gl li{break-inside:avoid}
+  .gl li+li{border-top:0}
+  .gl li{border-bottom:var(--rule-hair) solid var(--color-rule)}
+
+  /* reading: paragraphs say they can be tapped */
+  .tx{cursor:pointer}
+  .tx:hover{background:var(--color-paper-2);box-shadow:0 0 0 6px var(--color-paper-2)}
+  .tx.sel:hover{background:var(--color-select);box-shadow:0 0 0 6px var(--color-select)}
+
+  /* the bottom sheet becomes a centred panel */
+  .sheet{bottom:var(--space-lg);max-width:560px;border-radius:24px;transform:translateY(calc(100% + var(--space-2xl)))}
+}
+
+/* ≥ 1280px: while reading, the contents stay open as a left column */
+@media (min-width:80rem){
+  body:has(#read.on) .drawer{top:61px;bottom:0;width:300px;transform:none;border-radius:0;box-shadow:none;border-right:var(--rule-hair) solid var(--color-rule);z-index:calc(var(--z-sticky) - 1);padding-top:var(--space-lg)}
+  body:has(#read.on) main{padding-left:300px}
+  body:has(#read.on) #bToc{visibility:hidden}
+  body:has(#read.on) .drawer h2{font-size:var(--text-md)}
+  .drawer .toclist a[aria-current]{background:var(--color-accent-soft);color:var(--color-accent-deep)}
+  .drawer .toclist a[aria-current] small{background:var(--color-surface)}
+}

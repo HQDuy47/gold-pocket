@@ -1,7 +1,7 @@
 *,*::before,*::after{box-sizing:border-box;min-width:0}
 html,body{overflow-x:clip}
 html{scroll-padding-top:var(--space-2xl);scrollbar-color:var(--color-muted) var(--color-paper)}
-body{margin:0;background:var(--color-paper);color:var(--color-ink-2);font:400 var(--text-md)/1.6 var(--font-body);-webkit-font-smoothing:antialiased;padding-bottom:calc(96px + env(safe-area-inset-bottom));caret-color:var(--color-accent)}
+body{margin:0;background:var(--color-paper);color:var(--color-ink-2);font:400 var(--text-md)/1.6 var(--font-body);-webkit-font-smoothing:antialiased;padding-bottom:calc(var(--space-2xl) + env(safe-area-inset-bottom));caret-color:var(--color-accent)}
 ::selection{background:var(--color-select);color:var(--color-ink)}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
 button:disabled{opacity:.45;cursor:not-allowed}

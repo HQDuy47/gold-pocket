@@ -1,23 +1,23 @@
-.cover{background:var(--color-accent-soft);border-radius:22px;padding:var(--space-lg) var(--space-lg) var(--space-md);margin-bottom:var(--space-lg)}
+.cover{padding:var(--space-xs) 0 var(--space-lg)}
 .cover h1{font-size:var(--text-3xl);line-height:1.1}
 .cover .en{margin-top:var(--space-xs);font-size:var(--text-md);color:var(--color-ink-2)}
-.cover .lead{color:var(--color-ink-2);margin:var(--space-sm) 0 var(--space-md)}
-.facts{display:flex;flex-wrap:wrap;gap:var(--space-xs);margin:0}
-.facts div{display:flex;gap:var(--space-2xs);align-items:baseline;background:var(--color-surface);border-radius:var(--radius-pill);padding:var(--space-2xs) var(--space-sm);font-size:var(--text-sm)}
+.cover .lead{color:var(--color-ink-2);margin:var(--space-sm) 0 var(--space-xs)}
+.facts{display:flex;flex-wrap:wrap;gap:var(--space-2xs) var(--space-md);margin:0}
+.facts div{display:flex;gap:var(--space-2xs);align-items:baseline;font-size:var(--text-sm)}
 .facts dt{margin:0;color:var(--color-muted)}
 .facts dd{margin:0;color:var(--color-ink);font-weight:500;font-variant-numeric:tabular-nums}
 
 /* the key points, numbered in soft badges */
 .ov{list-style:none;padding:var(--space-2xs) var(--space-md);margin:0;counter-reset:o}
-.ov li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:var(--space-sm);padding:var(--space-sm) 0;font-size:var(--fs);line-height:1.55;color:var(--color-ink)}
+.ov li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:var(--space-xs);padding:var(--space-sm) 0;font-size:var(--fs);line-height:1.55;color:var(--color-ink)}
 .ov li+li{border-top:var(--rule-hair) solid var(--color-rule)}
-.ov li::before{counter-increment:o;content:counter(o);width:28px;height:28px;margin-top:var(--space-3xs);border-radius:var(--radius-pill);background:var(--color-accent-soft);color:var(--color-accent-deep);display:grid;place-items:center;font-size:var(--text-sm);font-weight:700;font-variant-numeric:tabular-nums}
+.ov li::before{counter-increment:o;content:counter(o);font-size:var(--text-md);font-weight:700;line-height:1.55;color:var(--color-accent-deep);font-variant-numeric:tabular-nums}
 
 .sec-h{font-size:var(--text-xl);margin:var(--space-xl) 0 var(--space-sm)}
 .toclist{list-style:none;padding:0;margin:0}
 .toclist.panel{padding:var(--space-2xs) 0}
-.toclist a{display:flex;gap:var(--space-sm);align-items:center;padding:var(--space-sm) var(--space-md);color:var(--color-ink);text-decoration:none;min-height:48px;border-radius:var(--radius-input);transition:background-color var(--dur-micro) var(--ease-out)}
-.toclist li+li a{box-shadow:inset 0 var(--rule-hair) 0 var(--color-rule)}
+.toclist a{display:flex;gap:var(--space-sm);align-items:center;padding:var(--space-sm) var(--space-md);color:var(--color-ink);text-decoration:none;min-height:48px;transition:background-color var(--dur-micro) var(--ease-out)}
+.toclist li+li{border-top:var(--rule-hair) solid var(--color-rule)}
 .toclist a:hover{background:var(--color-paper-2)}
 .toclist a:active{background:var(--color-accent-soft)}
 .toclist a span{flex:1}

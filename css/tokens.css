@@ -1,5 +1,5 @@
 /* Hallmark · shape: app screen · genre: playful · theme: Dose (deal 3/3, seed friendly-soft-mobile-reader-c7c1·773fda67·2026-12-15·r0), accent swapped to the user's terracotta and faces to Be Vietnam Pro for Vietnamese · redesign: full
- * nav: kept (top bar, four bottom tabs now a floating tray, contents drawer, bottom sheet) · signature: the bilingual reading page, GOLD's English under each head with the Vietnamese summary in a soft card and every term tappable · states: loading, error, empty search, full
+ * nav: kept (top bar, four bottom tabs docked, contents drawer, bottom sheet) · signature: the bilingual reading page, GOLD's English under each head with the Vietnamese summary in a soft card and every term tappable · states: loading, error, empty search, full
  * axes: light/grotesk-sans/warm · posture: committed · contrast: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, rounded cards fit many readers; kept the GOLD figures as the cards' content and the peach summary card as the one thing this reader is known by */
 /* Hallmark · dismissed 19 · every remaining en dash is a numeric range in clinical notation (mMRC 0–1, 55–60 mmHg, trang 61–64); no dash is used as clause punctuation */
@@ -35,8 +35,7 @@
   --font-display:"Be Vietnam Pro",ui-sans-serif,system-ui,sans-serif;
   --font-body:"Be Vietnam Pro",ui-sans-serif,system-ui,sans-serif;
 
-  --radius-card:16px;--radius-input:12px;--radius-pill:999px;--rule-hair:1px;
-  --shadow-card:0 1px 2px color-mix(in oklab,var(--color-shadow) 10%,transparent),0 12px 28px -16px color-mix(in oklab,var(--color-shadow) 30%,transparent);
+  --radius-card:12px;--radius-input:12px;--radius-pill:999px;--rule-hair:1px;
   --shadow-lift:0 1px 2px color-mix(in oklab,var(--color-shadow) 12%,transparent),0 18px 40px -18px color-mix(in oklab,var(--color-shadow) 38%,transparent);
   --tracking-display:-.02em;
   --fs:17px;
