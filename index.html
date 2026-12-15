@@ -36,11 +36,10 @@
 </header>
 
 <nav class="tabs" aria-label="Chế độ xem">
- <button data-v="summary"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg>Tóm tắt</button>
- <button data-v="read"><svg viewBox="0 0 24 24"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/></svg>Đọc</button>
- <button data-v="charts"><svg viewBox="0 0 24 24"><path d="M9 3h6v5H9zM4 16h6v5H4zM14 16h6v5h-6zM12 8v4M7 12h10M7 12v4M17 12v4"/></svg>Lưu đồ</button>
- <button data-v="gloss"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2zM20 19v2H6M9 7h7M9 11h5"/></svg>Từ điển</button>
- <button data-v="quiz"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.5v.01"/></svg>Ôn tập</button>
+ <button data-v="summary"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg><span>Tóm tắt</span></button>
+ <button data-v="read"><svg viewBox="0 0 24 24"><path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/></svg><span>Đọc</span></button>
+ <button data-v="charts"><svg viewBox="0 0 24 24"><path d="M9 3h6v5H9zM4 16h6v5H4zM14 16h6v5h-6zM12 8v4M7 12h10M7 12v4M17 12v4"/></svg><span>Lưu đồ</span></button>
+ <button data-v="gloss"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h14v16H6a2 2 0 0 0-2 2zM20 19v2H6M9 7h7M9 11h5"/></svg><span>Từ điển</span></button>
 </nav>
 
 <main>
@@ -50,6 +49,7 @@
   <p class="en">Chapter 3: Prevention &amp; Management of COPD</p>
   <p class="lead">Bản tóm tắt tiếng Việt các ý quan trọng nhất của chương. Chạm vào một mục bên dưới để đọc toàn văn.</p>
   <dl class="facts" id="pPages"><div><dt>Chương</dt><dd>3</dd></div><div><dt>Trang</dt><dd>50 đến 91</dd></div></dl>
+  <a class="btn o go-quiz" href="#quiz">Ôn tập 10 câu trắc nghiệm</a>
  </div>
  <ol class="ov panel" id="ov"></ol>
  <h2 class="sec-h">Các mục trong chương</h2>
@@ -267,7 +267,7 @@
 </main>
 
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Mục lục"><h2>Mục lục chương 3</h2><ul class="toclist" id="dToc"></ul></aside>
+<aside class="drawer" id="drawer" aria-label="Mục lục"><h2>Mục lục chương 3</h2><ul class="toclist" id="dToc"></ul><a class="btn o go-quiz" href="#quiz">Ôn tập trắc nghiệm</a></aside>
 <section class="sheet chat" id="chat" role="dialog" aria-modal="true" aria-labelledby="chatH">
   <div class="grab"></div>
   <div class="chat-top"><h3 id="chatH">Hỏi đáp nhanh</h3><button class="ib" data-close aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>

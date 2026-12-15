@@ -3,7 +3,6 @@ import { closeAll } from './sheet.js';
 
 const views = ['summary', 'read', 'charts', 'gloss', 'quiz'];
 
-export { views };
 
 export function show(v, noScroll) {
   if (!views.includes(v)) v = 'summary';

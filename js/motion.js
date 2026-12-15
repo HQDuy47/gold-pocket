@@ -1,6 +1,5 @@
 import { $, $$ } from './util.js';
 import { closeAll } from './sheet.js';
-import { views } from './router.js';
 
 export const buzz = p => { if (navigator.vibrate) navigator.vibrate(p); };
 
@@ -59,8 +58,9 @@ function tabSwipe() {
     const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
     if (Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.6 || Date.now() - t0 > 600) return;
     if (getSelection().toString()) return;
-    const cur = views.indexOf(($('.view.on') || {}).id), next = cur + (dx < 0 ? 1 : -1);
-    if (cur >= 0 && next >= 0 && next < views.length) location.hash = views[next];
+    const tabs = $('nav.tabs button').map(b => b.dataset.v);
+    const cur = tabs.indexOf(($('.view.on') || {}).id), next = cur + (dx < 0 ? 1 : -1);
+    if (cur >= 0 && next >= 0 && next < tabs.length) location.hash = tabs[next];
   }, { passive: true });
 }
 
