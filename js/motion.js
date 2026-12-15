@@ -81,7 +81,7 @@ function reveal() {
 }
 
 export function initMotion() {
-  draggable($('#sheet'), 'y', e => !!e.target.closest('.grab') || $('#sheet').scrollTop <= 0, 1);
+  draggable($('#sheet'), 'y', e => !!e.target.closest('.grab') || ($('#sheet').scrollTop <= 0 && !e.target.closest('textarea')), 1);
   draggable($('#chat'), 'y', e => !!e.target.closest('.grab,.chat-top') || (!!e.target.closest('.chat-log') && $('#chatLog').scrollTop <= 0), 1);
   draggable($('#drawer'), 'x', () => true, -1);
   tabSwipe();

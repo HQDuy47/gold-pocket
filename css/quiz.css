@@ -37,8 +37,8 @@
 .qz-ans{color:var(--color-ink-2);font-size:var(--text-sm)}
 
 /* the source link reuses the chat's pill */
-.qz .cite{font-size:var(--text-xs);font-weight:600;color:var(--color-accent-deep);background:var(--color-paper-2);border-radius:var(--radius-pill);padding:1px var(--space-2xs);white-space:nowrap}
-.qz .cite:hover{background:var(--color-accent-soft);text-decoration:none}
+.qz .cite,.calc-out .cite{font-size:var(--text-xs);font-weight:600;color:var(--color-accent-deep);background:var(--color-paper-2);border-radius:var(--radius-pill);padding:1px var(--space-2xs);white-space:nowrap}
+.qz .cite:hover,.calc-out .cite:hover{background:var(--color-accent-soft);text-decoration:none}
 
 
 /* motion: transform and opacity only */
@@ -56,3 +56,6 @@
 .qz-streak{animation:qz-in 340ms var(--ease-out) both}
 .qz-end .qz-score{animation:qz-pop 700ms var(--ease-out) 280ms}
 .qz-rev li:nth-child(2){animation-delay:80ms}.qz-rev li:nth-child(3){animation-delay:170ms}.qz-rev li:nth-child(n+4){animation-delay:250ms}
+
+/* đánh dấu câu được hỏi lại vì từng sai */
+.qz-again{display:inline-block;max-width:100%;margin:0 0 var(--space-xs);padding:var(--space-2xs) var(--space-sm);border-radius:var(--radius-input);background:var(--color-accent-soft);color:var(--color-accent-deep);font-size:var(--text-sm);font-weight:600}

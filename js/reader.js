@@ -37,6 +37,7 @@ export function renderDoc() {
       secId = b.id;
       const vt = V.titles[b.id] || '', tag = 'h' + b.l, sm = V.sum[b.id];
       h += '<' + tag + ' id="h-' + b.id + '">' + esc(b.x) + (vt ? '<span class="vt">' + esc(vt) + '</span>' : '') + '</' + tag + '>';
+      h += '<div class="sec-acts" data-sec="' + b.id + '"><button class="sa" data-act="mark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span>Đánh dấu</span></button><button class="sa" data-act="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13 7l4 4"/></svg><span>Ghi chú</span></button><button class="sa" data-act="share"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v6h14v-6"/></svg><span>Chia sẻ</span></button></div><p class="mynote" hidden></p>';
       if (sm) h += sumHTML(sm, 'Tóm tắt tiếng Việt', true);
       const fig = FIG[b.id];
       if (fig) h += '<a class="figref" href="#' + fig[0] + '">Xem lưu đồ: ' + esc(fig[1]) + '</a>';

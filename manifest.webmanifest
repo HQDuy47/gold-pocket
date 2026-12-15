@@ -1,0 +1,16 @@
+{
+  "name": "Sổ tay GOLD 2026, Chương 3",
+  "short_name": "GOLD 2026",
+  "description": "Sổ tay đọc GOLD 2026 Chương 3: toàn văn, tóm tắt tiếng Việt, lưu đồ, từ điển và ôn tập.",
+  "lang": "vi",
+  "start_url": "./#summary",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fbf4e9",
+  "theme_color": "#fbf4e9",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

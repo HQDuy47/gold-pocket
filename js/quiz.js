@@ -4,6 +4,10 @@ import { buzz } from './motion.js';
 
 const ROUND = 10;
 let Q = [], deck = [], n = 0, score = 0, streak = 0, best = 0, wrong = [], picked = false;
+// Câu từng trả lời sai: { chỉ số câu trong quiz.json: số lần sai }; trả lời đúng thì bỏ khỏi danh sách
+// shortcut: khoá theo vị trí câu trong quiz.json, nếu sắp xếp lại file thì danh sách cũ lệch câu; khi đó đổi sang id riêng cho từng câu
+let miss = {};
+const AGAIN = 5; // tối đa số câu hỏi lại trong một lượt
 
 // Fisher-Yates; đáp án đúng luôn là o[0] trong dữ liệu, nên phải xáo khi hiển thị
 export function shuffle(a) {
@@ -16,7 +20,9 @@ const title = id => (state.V && state.V.titles[id]) || id;
 const cite = id => '<a class="cite" href="#s-' + id + '">' + esc(title(id)) + '</a>';
 
 function start() {
-  deck = shuffle(Q).slice(0, ROUND).map(x => ({ ...x, opts: shuffle(x.o.map((t, i) => ({ t, ok: i === 0 }))) }));
+  const again = shuffle(Object.keys(miss).map(Number).filter(i => Q[i])).slice(0, AGAIN);
+  const rest = shuffle(Q.map((_, i) => i).filter(i => !again.includes(i))).slice(0, ROUND - again.length);
+  deck = shuffle([...again, ...rest]).map(i => ({ ...Q[i], idx: i, again: again.includes(i), opts: shuffle(Q[i].o.map((t, k) => ({ t, ok: k === 0 }))) }));
   n = 0; score = 0; streak = 0; wrong = [];
   ask();
 }
@@ -30,6 +36,7 @@ function ask() {
   $('#qz').innerHTML =
     '<div class="qz-bar">' + barHTML() + '</div>' +
     '<div class="qz-prog"><i style="transform:scaleX(' + (n / deck.length) + ')"></i></div>' +
+    (c.again ? '<p class="qz-again">Câu bạn từng trả lời sai</p>' : '') +
     '<h2 class="qz-q">' + esc(c.q) + '</h2>' +
     '<ol class="qz-opts">' + c.opts.map((o, i) => '<li style="--d:' + (i + 1) + '"><button data-i="' + i + '"><kbd>' + (i + 1) + '</kbd><span>' + esc(o.t) + '</span></button></li>').join('') + '</ol>' +
     '<div class="qz-fb" id="qzFb" aria-live="polite"></div>';
@@ -40,7 +47,8 @@ function pick(i) {
   if (picked) return;
   picked = true;
   const c = deck[n], ok = c.opts[i].ok;
-  if (ok) { score++; streak++; buzz(12); } else { streak = 0; wrong.push(c); buzz([30, 50, 30]); }
+  if (ok) { score++; streak++; buzz(12); delete miss[c.idx]; } else { streak = 0; wrong.push(c); buzz([30, 50, 30]); miss[c.idx] = (miss[c.idx] || 0) + 1; }
+  store.set('quizMiss', miss);
   document.querySelectorAll('.qz-opts button').forEach((b, j) => {
     b.setAttribute('aria-disabled', 'true');
     if (c.opts[j].ok) b.classList.add('ok');
@@ -65,6 +73,7 @@ function finish() {
   $('#qz').innerHTML =
     '<div class="qz-end"><p class="qz-score"><b>' + score + '</b>/' + deck.length + '</p><p>' + msg + '</p>' +
     '<p class="cap">' + (nb ? 'Kỷ lục mới!' : 'Kỷ lục của bạn: ' + best + '/' + ROUND) + '</p>' +
+    (nMiss() ? '<p class="cap">Còn ' + nMiss() + ' câu cần ôn lại; lượt sau sẽ hỏi lại.</p>' : '') +
     '<button class="btn" data-start>Chơi lại</button></div>' +
     (wrong.length ? '<h3 class="qz-h">Các câu trả lời sai</h3><ul class="qz-rev">' + wrong.map(c =>
       '<li><p>' + esc(c.q) + '</p><p class="qz-ans">Đáp án: <b>' + esc(c.o[0]) + '</b></p><p>' + cite(c.s) + '</p></li>').join('') + '</ul>' : '');
@@ -77,14 +86,18 @@ function finish() {
   requestAnimationFrame(tick);
 }
 
+const nMiss = () => Object.keys(miss).filter(i => Q[i]).length;
+
 function intro() {
   $('#qz').innerHTML = '<div class="qz-start"><p>' + ROUND + ' câu trắc nghiệm ngẫu nhiên từ ' + Q.length + ' câu về dự phòng và điều trị COPD. Mỗi câu có giải thích và link tới mục gốc.</p>' +
     (best ? '<p class="cap">Kỷ lục của bạn: ' + best + '/' + ROUND + '</p>' : '') +
+    (nMiss() ? '<p class="qz-again">Có ' + nMiss() + ' câu bạn từng trả lời sai. Lượt này sẽ hỏi lại ' + Math.min(nMiss(), AGAIN) + ' câu trong số đó.</p>' : '') +
     '<button class="btn" data-start>Bắt đầu</button></div>';
 }
 
 export function initQuiz() {
   best = store.get('quizBest', 0);
+  miss = store.get('quizMiss', {});
   const box = $('#qz');
   fetch('data/quiz.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(q => { Q = q; intro(); })

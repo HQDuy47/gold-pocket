@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+ <rect width="512" height="512" fill="#b04c26"/>
+ <g fill="none" stroke="#fbf4e9" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 170c45-15 90-15 136 15 46-30 91-30 136-15v190c-45-15-90-15-136 15-46-30-91-30-136-15z"/>
+  <path d="M256 185v190"/>
+ </g>
+ <text x="256" y="138" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="64" fill="#fbf4e9">GOLD</text>
+</svg>

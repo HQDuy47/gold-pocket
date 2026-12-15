@@ -11,6 +11,8 @@ import { initProgress } from './progress.js';
 import { initChat } from './chat.js';
 import { initQuiz } from './quiz.js';
 import { initMotion } from './motion.js';
+import { initCalc } from './calc.js';
+import { initMarks } from './marks.js';
 
 applyPrefs();
 initOverlays();
@@ -22,6 +24,10 @@ initGlossaryView();
 initProgress();
 initChat();
 initQuiz();
+initCalc();
+
+// Cài lên màn hình chính và đọc khi mất mạng
+if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('sw.js').catch(() => {});
 $('#bToc').onclick = openDrawer;
 
 // Nút trong bottom sheet: [data-close] đóng, [data-go] mở một kết quả tìm kiếm
@@ -44,6 +50,7 @@ Promise.all(['ch3.json', 'ch3_vi.json', 'glossary.json'].map(load)).then(([b, v,
   $('#dToc').innerHTML = tocHTML();
   renderDoc();
   renderGl();
+  initMarks();
   route();
   initMotion();
 }).catch(err => {

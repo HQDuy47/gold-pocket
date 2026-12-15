@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sổ tay GOLD 2026</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#fbf4e9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="GOLD 2026">
 <meta name="description" content="Sổ tay đọc GOLD 2026 Chương 3 trên điện thoại: toàn văn tiếng Anh, tóm tắt tiếng Việt từng mục, lưu đồ dựng lại và từ điển thuật ngữ Anh–Việt.">
 <meta name="claude:search" content="Sổ tay đọc tài liệu y khoa trên điện thoại: toàn văn tiếng Anh theo chương, tóm tắt tiếng Việt từng mục, chạm vào thuật ngữ để xem nghĩa, tìm kiếm không dấu và lưu đồ dựng lại. Giao diện đọc kiểu e-reader với thanh tab dưới, mục lục ngăn kéo và từ điển thuật ngữ Anh–Việt.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,6 +70,21 @@
  <p class="lead">Các hình trong PDF là ảnh nên bản chữ không có. Các thẻ dưới đây được dựng lại từ nội dung chữ của chương. Hãy đối chiếu với trang gốc khi cần độ chính xác tuyệt đối.</p>
  <div class="chips" id="chips"></div>
 
+ <article class="card calc" id="f-calc">
+  <h2>Xếp nhóm và thuốc khởi đầu</h2>
+  <p class="src">Nhập dữ liệu của người bệnh, kết quả hiện ngay bên dưới</p>
+  <form class="calc-f" id="calc">
+   <fieldset><legend>Đợt cấp vừa trong năm qua (không nhập viện)</legend><div class="seg"><label><input type="radio" name="ex" value="0"><span>0</span></label><label><input type="radio" name="ex" value="1"><span>1</span></label><label><input type="radio" name="ex" value="2"><span>Từ 2</span></label></div></fieldset>
+   <fieldset><legend>Có đợt cấp phải nhập viện</legend><div class="seg"><label><input type="radio" name="hosp" value="0"><span>Không</span></label><label><input type="radio" name="hosp" value="1"><span>Có</span></label></div></fieldset>
+   <fieldset><legend>Điểm mMRC</legend><div class="seg"><label><input type="radio" name="mmrc" value="0"><span>0</span></label><label><input type="radio" name="mmrc" value="1"><span>1</span></label><label><input type="radio" name="mmrc" value="2"><span>2</span></label><label><input type="radio" name="mmrc" value="3"><span>3</span></label><label><input type="radio" name="mmrc" value="4"><span>4</span></label></div></fieldset>
+   <div class="calc-nums">
+    <label class="fld"><span>Điểm CAAT™, nếu có</span><input class="inp" type="number" name="cat" min="0" max="40" inputmode="numeric"></label>
+    <label class="fld"><span>Bạch cầu ái toan máu (/µL), nếu có</span><input class="inp" type="number" name="eos" min="0" max="5000" step="10" inputmode="numeric"></label>
+   </div>
+   <button class="btn o" type="reset">Nhập lại</button>
+  </form>
+  <div class="calc-out" id="calcOut" aria-live="polite"></div>
+ </article>
  <article class="card" id="f-abe">
   <h2>Phân nhóm GOLD ABE</h2>
   <p class="src">Theo Chương 2 GOLD, dùng để chọn thuốc khởi đầu</p>
@@ -267,7 +288,7 @@
 </main>
 
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Mục lục"><h2>Mục lục chương 3</h2><ul class="toclist" id="dToc"></ul><a class="btn o go-quiz" href="#quiz">Ôn tập trắc nghiệm</a></aside>
+<aside class="drawer" id="drawer" aria-label="Mục lục"><h2>Mục lục chương 3</h2><div class="marks" id="dMarks" hidden></div><ul class="toclist" id="dToc"></ul><a class="btn o go-quiz" href="#quiz">Ôn tập trắc nghiệm</a></aside>
 <section class="sheet chat" id="chat" role="dialog" aria-modal="true" aria-labelledby="chatH">
   <div class="grab"></div>
   <div class="chat-top"><h3 id="chatH">Hỏi đáp nhanh</h3><button class="ib" data-close aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>

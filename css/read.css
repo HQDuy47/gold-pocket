@@ -36,3 +36,15 @@ mark{background:var(--color-flash);color:inherit;border-radius:3px}
 .figref{display:inline-flex;align-items:center;margin:0 0 var(--space-md);min-height:44px;font-size:var(--text-sm);font-weight:600;color:var(--color-accent-deep);text-decoration:underline;text-decoration-color:color-mix(in oklab,var(--color-accent) 45%,transparent);text-underline-offset:.25em}
 .figref:hover{text-decoration-color:var(--color-accent)}
 .figref:active{color:var(--color-accent)}
+
+/* dưới mỗi tiêu đề mục: đánh dấu, ghi chú, chia sẻ; nhỏ và nhạt để không tranh với chữ */
+.sec-acts{display:flex;flex-wrap:wrap;gap:var(--space-2xs);margin:var(--space-2xs) 0 0 calc(var(--space-xs) * -1)}
+.sa{display:inline-flex;align-items:center;gap:var(--space-2xs);min-height:40px;padding:0 var(--space-xs);border-radius:var(--radius-pill);font-size:var(--text-sm);font-weight:500;color:var(--color-muted);
+  transition:background-color var(--dur-micro) var(--ease-out),color var(--dur-micro) var(--ease-out),transform 220ms var(--ease-out)}
+.sa svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sa:hover{background:var(--color-paper-2);color:var(--color-ink)}
+.sa:active{transform:scale(.94)}
+.sa[aria-pressed=true]{color:var(--color-accent-deep)}
+.sa[aria-pressed=true] svg{fill:currentColor}
+.mynote{margin:var(--space-xs) 0 0;padding:var(--space-sm) var(--space-md);border:var(--rule-hair) solid var(--color-rule);background:var(--color-paper-2);border-radius:var(--radius-input);
+  font-size:var(--text-sm);color:var(--color-ink);white-space:pre-wrap}
