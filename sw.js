@@ -1,5 +1,5 @@
 // Dùng không cần mạng: có mạng thì lấy bản mới rồi cất vào bộ nhớ đệm; mất mạng thì trả bản đã cất.
-const CACHE = 'gold-pocket-v1';
+const CACHE = 'gold-pocket-v2';
 // shortcut: danh sách file viết tay; thêm file css, js, data mới thì thêm vào đây, nếu không file đó chỉ có khi mở lúc có mạng
 const SHELL = [
   './',
@@ -23,6 +23,8 @@ const SHELL = [
   "data/glossary.json",
   "data/quiz.json",
   "icons/apple-touch-icon.png",
+  "icons/favicon-32.png",
+  "icons/icon.svg",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "js/calc.js",
